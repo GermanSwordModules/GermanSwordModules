@@ -185,6 +185,10 @@ OSIS GenBook modules in ancient Greek with Strong's G-numbers and Robinson morph
 In addition, 1284 books and 9 reading plans from lesekammer.de, see details [here](Lesekammer.md).
 
 
+# Swahili
+
+| swUtley | Fasiri ya Biblia Isiyogharimiwa – Dr. Bob Utley's Study Guide Commentary in Swahili (Gen, Deut, Isa, Matt, Mark, John, Acts, Rom–Phlm except Gal/Thess, Heb, 1–2 Pet, 1–3 John, Rev) | https://www.freebiblecommentary.org/swahili_bible_study.htm |    ✓    | KJV v11n; license stated on https://www.ibiblio.org/freebiblecommentary/; generator in alpha/comments/swUtley/tools | CC BY-NC-ND 3.0 |
+
 # Beta
 
 
