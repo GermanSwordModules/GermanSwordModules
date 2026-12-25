@@ -53,6 +53,7 @@ This repository contains a build script (``buildAll.sh``) which builds all modul
 | deuMacDonaldKommentar | Kommentar zum Alten und Neuen Testament (William MacDonald)| CrossLoad                                        |    ✓    |  | CC BY-NC-ND  |
 | deuGaebeleinAltesTestament | Kommentar zum Alten Testament(Arno C. Gaebelein) | CrossLoad                                        |        | Only OT | CC BY-NC-ND  |
 | deuMacArthurKommentar | Kommentar (John F. MacArthur) | CrossLoad                                        |        | Only some Letters | CC BY-NC-ND  |
+| deuLange | Lange: Theologisch-homiletisches Bibelwerk (NT) | archive.org | | Complete NT (27 books); OCR from Fraktur, not proofread, unconfirmed Greek marked `x-ocr-unverified` for correction help wanted | Public Domain |
 
 
 
@@ -184,6 +185,9 @@ OSIS GenBook modules in ancient Greek with Strong's G-numbers and Robinson morph
 
 In addition, 1284 books and 9 reading plans from lesekammer.de, see details [here](Lesekammer.md).
 
+# Farsi
+
+| faMacDonald | Believers Bible Commentary in Farsi (William MacDonald) | -                                        |    ✓    |  | CC BY-NC-ND  |
 
 # Swahili
 
