@@ -1,6 +1,8 @@
 #!/bin/bash
 
-REPOFOLDER=../gerstrongmodules.github.io/
+# Upload staging folder: copy its alpha/ and beta/ to sword.luki.org
+REPOFOLDER=../sword.luki.org/
+mkdir -p $REPOFOLDER/alpha $REPOFOLDER/beta
 # Create folders
 mkdir -p build/alpha/sword/modules/genbook/rawgenbook
 mkdir -p build/alpha/sword/mods.d
