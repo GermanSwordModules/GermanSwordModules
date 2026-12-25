@@ -70,7 +70,39 @@ for i in alpha/comments/**/*.conf; do # Whitespace-safe and recursive
     cp $i build/alpha/sword/mods.d
     # osis2mod
     cd build/alpha/sword/modules/comments/zcom/$base_name
-    timeout 10 osis2mod . - < ../../../../../../../$xml_file   -v German
+    # Versification comes from the module's own .conf, not a hardcoded value.
+    # Every conf in this repo declares Versification=Luther while this line
+    # used to build with -v German, and the two differ in 258 chapters -- so
+    # the data layout disagreed with what the conf tells a reader, and verse
+    # lookups landed on the wrong text wherever the systems diverge.
+    v11n=$(grep -i '^Versification' "$home/$i" | head -1 | cut -d= -f2 | tr -d ' \r')
+    v11n=${v11n:-KJV}
+    # osis2mod is chatty: it prints one INFO(LINK) line per verse it links into
+    # a range, which for a commentary with many ranged sections is tens of
+    # thousands of lines (21,257 for deuKeilDelitzsch). Sent to a per-module
+    # log so the console shows progress instead of a wall of text that looks
+    # like a hang. Errors and warnings are echoed back.
+    #
+    # 15s, per user preference. Every module that builds at all does so in 0-1s
+    # (deuKeilDelitzsch, the largest at 33 MB, takes 1 second), so this is ample
+    # headroom while keeping the build quick when a module hangs.
+    #
+    # Four modules DO hang indefinitely in osis2mod and are cut off here:
+    # deuEvangeliumsLieder, deuGaebeleinAltesTestament, deuMacArthurKommentar,
+    # deuMacDonaldKommentar. That is not the timeout's fault -- they hang with
+    # any versification, tested. The difference from the former `timeout 10` is
+    # that the failure is now REPORTED instead of leaving a half-written module
+    # that looked like a successful build. Likely cause: heavily overlapping
+    # annotateRef values (709 of 1807 refs overlap in deuEvangeliumsLieder);
+    # kd_report.py in the KeilDelitzsch project counts them, and
+    # kd_verse.assign_disjoint() is the fix.
+    log="$home/build/osis2mod-$base_name.log"
+    if timeout 15 osis2mod . - < "$home/$xml_file" -v "$v11n" > "$log" 2>&1; then
+        grep -iE "warning|error|fatal" "$log" | grep -v "INFO" | head -5 || true
+        echo "    ok ($v11n, $(wc -l < "$log") lines logged)"
+    else
+        echo "    FAILED or timed out -- see $log" >&2
+    fi
     cd -
     # copy figures 
     cp alpha/comments/$base_name/*.png build/alpha/sword/modules/comments/zcom/$base_name/
@@ -97,7 +129,16 @@ for i in alpha/texts/**/*.conf; do # Whitespace-safe and recursive
     cp $i build/alpha/sword/mods.d
     # osis2mod
     cd build/alpha/sword/modules/texts/ztext/$base_name
-    timeout 10 osis2mod . - < ../../../../../../../$xml_file   -v German >/dev/null
+    # same fix as for the commentaries above: versification from the conf, and
+    # no timeout that silently truncates a large module
+    v11n=$(grep -i '^Versification' "$home/$i" | head -1 | cut -d= -f2 | tr -d ' \r')
+    v11n=${v11n:-KJV}
+    log="$home/build/osis2mod-$base_name.log"
+    if timeout 15 osis2mod . - < "$home/$xml_file" -v "$v11n" > "$log" 2>&1; then
+        echo "    ok ($v11n)"
+    else
+        echo "    FAILED or timed out -- see $log" >&2
+    fi
     cd -
     # copy figures 
     cp alpha/texts/$base_name/*.png build/alpha/sword/texts/ztext/$base_name/
