@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="sweSjuDagar" osisRefWork="Bible" xml:lang="sv">
+<header><work osisWork="sweSjuDagar"><title>Sju dagar med den tidiga kyrkan</title></work></header>
+
+<div type="x-phos-liturgy" osisID="Woche"><title>Vecka</title>
+  <div osisID="Sonntag"><title>Söndag – Kristus är uppstånden</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>I dag är den första dagen. På den började Gud skapa världen. På den fann kvinnor en tom grav. Därför samlades de första kristna på söndagen. Innan du presterar något är allt redan fullbordat.</p>
+      <p type="x-rubric">Tre lugna andetag.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Kristus är uppstånden.</l><l type="x-all">Han är sannerligen uppstånden.</l></lg>
+      <p type="x-rubric">Psalm 118:14, 17, 24</p>
+      <lg><l type="x-leader">Herren är min styrka och min lovsång, han har blivit min räddning.</l><l type="x-all">Jag skall inte dö, utan leva och berätta vad Herren har gjort.</l><l type="x-leader">Detta är den dag som Herren har gjort.</l><l type="x-all">Låt oss jubla och glädjas över den.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Läsning <reference osisRef="Luke.24.1-Luke.24.6">Luk 24:1–6</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <lg><l>Var söker jag liv där inget finns?</l><l>Vad förändras om Jesus lever i dag?</l></lg>
+      <p type="x-rubric">Två minuters stillhet.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Didache 9–10)</p>
+      <lg><l type="x-leader">Vi tackar dig, vår Fader, för livet och kunskapen som du har gett oss genom Jesus.</l><l type="x-all">Din är äran i evighet.</l></lg>
+      <lg><l type="x-leader">Du, allas Herre, har skapat allt. Du ger människorna mat och dryck. Men oss har du genom Jesus gett det eviga livet.</l><l type="x-all">Din är äran i evighet.</l></lg>
+      <lg><l type="x-leader">Som säden låg utströdd på kullarna och blev till ett bröd, så samla din kyrka från jordens ändar in i ditt rike.</l><l type="x-all">Din är äran i evighet.</l></lg>
+      <lg><l type="x-leader">Tänk, Herre, på din kyrka. Befria den från allt ont och fullkomna den i din kärlek.</l><l type="x-all">Må din nåd komma. Maranata, kom, Herre Jesus! Amen.<note type="study">Originaltext: Didache 9:3–4 och 10:3, 5–6 (grekiska)<lb />9,3 Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ζωῆς καὶ γνώσεως, ἧς ἐγνώρισας ἡμῖν διὰ Ἰησοῦ τοῦ παιδός σου. σοὶ ἡ δόξα εἰς τοὺς αἰῶνας. 9,4 ὥσπερ ἦν τοῦτο τὸ κλάσμα διεσκορπισμένον ἐπάνω τῶν ὀρέων καὶ συναχθὲν ἐγένετο ἕν, οὕτω συναχθήτω σου ἡ ἐκκλησία ἀπὸ τῶν περάτων τῆς γῆς εἰς τὴν σὴν βασιλείαν. ὅτι σοῦ ἐστιν ἡ δόξα καὶ ἡ δύναμις διὰ Ἰησοῦ Χριστοῦ εἰς τοὺς αἰῶνας.<lb />10,3 σύ, δέσποτα παντοκράτορ, ἔκτισας τὰ πάντα ἕνεκεν τοῦ ὀνόματός σου, τροφήν τε καὶ ποτὸν ἔδωκας τοῖς ἀνθρώποις εἰς ἀπόλαυσιν, ἵνα σοι εὐχαριστήσωσιν, ἡμῖν δὲ ἐχαρίσω πνευματικὴν τροφὴν καὶ ποτὸν καὶ ζωὴν αἰώνιον διὰ τοῦ παιδός σου. 10,5 μνήσθητι, κύριε, τῆς ἐκκλησίας σου, τοῦ ῥύσασθαι αὐτὴν ἀπὸ παντὸς πονηροῦ καὶ τελειῶσαι αὐτὴν ἐν τῇ ἀγάπῃ σου, καὶ σύναξον αὐτὴν ἀπὸ τῶν τεσσάρων ἀνέμων, τὴν ἁγιασθεῖσαν, εἰς τὴν σὴν βασιλείαν, ἣν ἡτοίμασας αὐτῇ· ὅτι σοῦ ἐστιν ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. 10,6 ἐλθέτω χάρις καὶ παρελθέτω ὁ κόσμος οὗτος. Ὡσαννὰ τῷ θεῷ Δαυείδ. εἴ τις ἅγιός ἐστιν, ἐρχέσθω· εἴ τις οὐκ ἔστι, μετανοείτω· μαρὰν ἀθά· ἀμήν.<lb />Ordagrant: 9:3 Vi tackar dig, vår Fader, för livet och kunskapen som du har kungjort för oss genom Jesus, din tjänare. Dig tillhör äran i evighet. 9:4 Liksom detta brutna bröd var utstrött på bergen och, sedan det samlats ihop, blev ett, så må din kyrka samlas ihop från jordens ändar in i ditt rike. Ty din är äran och makten genom Jesus Kristus i evighet. 10:3 Du, allsmäktige Härskare, har skapat allt för ditt namns skull. Mat och dryck har du gett människorna att njuta av, för att de skall tacka dig. Men oss har du skänkt andlig mat och andlig dryck och evigt liv genom din tjänare. 10:5 Tänk, Herre, på din kyrka, så att du räddar den från allt ont och fullkomnar den i din kärlek, och samla den, den helgade, från de fyra vindarna in i ditt rike, som du har berett åt den. Ty din är makten och äran i evighet. 10:6 Må nåden komma och denna värld förgå. Hosianna Davids Gud. Är någon helig, så må han komma; är han det inte, så må han omvända sig. Maranata. Amen.<lb />Ändrat i versionen ovan: ordningen omkastad; ”andlig mat och dryck” och inbjudan i 10:6 saknas, eftersom de hör till måltiden.</note></l></lg>
+      <p type="x-rubric">Bekännelse (efter den gammalromerska bekännelsen, en förform till den apostoliska trosbekännelsen)</p>
+      <lg><l>Jag tror på Gud Fadern, den allsmäktige,</l><l>och på Kristus Jesus, hans ende Son, vår Herre,</l><l>född av den helige Ande och jungfrun Maria,</l><l>korsfäst under Pontius Pilatus och begraven,</l><l>på tredje dagen uppstånden från de döda,</l><l>uppstigen till himmelen, han sitter på Faderns högra sida.</l><l>Därifrån skall han komma för att döma levande och döda.</l><l>Och på den helige Ande, den heliga kyrkan,</l><l>syndernas förlåtelse, köttets uppståndelse. Amen.<note type="study">Originaltext: Den gammalromerska bekännelsen enligt Rufinus (latin)<lb />Credo in deum patrem omnipotentem; et in Christum Iesum filium eius unicum, dominum nostrum, qui natus est de Spiritu sancto et Maria virgine, qui sub Pontio Pilato crucifixus est et sepultus, tertia die resurrexit a mortuis, ascendit in caelos, sedet ad dexteram patris, unde venturus est iudicare vivos et mortuos; et in Spiritum sanctum, sanctam ecclesiam, remissionem peccatorum, carnis resurrectionem.<lb />Ordagrant: som ovan. Vissa utgåvor läser ”ex Maria virgine” (av jungfrun Maria) i stället för ”et”. ”Amen” är tillagt.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Tacka Gud för tre saker från den gångna veckan. Be för din församling och för alla som i dag för evangeliet vidare.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse (efter Hebreerbrevet 13:20–21)</p>
+      <p>Fridens Gud har fört vår Herre Jesus upp från de döda. Må han göra oss redo för allt gott och verka i oss det som behagar honom.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+  </div>
+  <div osisID="Montag"><title>Måndag – Gud skapar och formar</title>
+    <div osisID="Morgens"><title>Måndag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>En ny vecka börjar. Kanske väntar redan en lång lista. Innan du sätter igång, kom ihåg: Gud har arbetat längre. Och du själv är hans verk.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Herre, öppna mina läppar.</l><l type="x-all">Min mun skall förkunna ditt lov.</l></lg>
+      <p type="x-rubric">Psalm 90:14, 17</p>
+      <lg><l type="x-leader">Mätta oss om morgonen med din nåd.</l><l type="x-all">Då skall vi jubla och glädjas i alla våra dagar.</l><l type="x-leader">Herren, vår Gud, vare oss nådig.</l><l type="x-all">Ja, främja du våra händers verk!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Läsning <reference osisRef="Eph.2.8-Eph.2.10">Ef 2:8–10</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Vad vill jag bevisa i dag? Vad har jag redan fått?</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter de apostoliska konstitutionerna VIII 38)</p>
+      <p>Gud, ingen är som du, och ingenting fattas dig. Du har gett solen dagen, månen och stjärnorna natten. Se nådigt på oss och ta emot vårt morgontack. Genom Kristus har du gett oss livet. Ge oss genom honom också det eviga livet.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: De apostoliska konstitutionerna VIII 38 (grekiska)<lb />Ὁ Θεὸς τῶν πνευμάτων καὶ πάσης σαρκός, ὁ ἀσύγκριτος καὶ ἀπροσδεής, ὁ δοὺς τὸν ἥλιον εἰς ἐξουσίαν τῆς ἡμέρας, τὴν δὲ σελήνην καὶ τὰ ἄστρα εἰς ἐξουσίαν τῆς νυκτός· αὐτὸς καὶ νῦν ἔπιδε ἐφ’ ἡμᾶς εὐμενέσιν ὀφθαλμοῖς καὶ πρόσδεξαι τὰς ἑωθινὰς ἡμῶν εὐχαριστίας καὶ ἐλέησον ἡμᾶς· οὐ γὰρ διεπετάσαμεν τὰς χεῖρας ἡμῶν πρὸς θεὸν ἀλλότριον· οὐ γὰρ ἔστιν ἐν ἡμῖν θεὸς πρόσφατος, ἀλλὰ σὺ ὁ αἰώνιος καὶ ἀτελεύτητος· ὁ τὸ εἶναι ἡμῖν διὰ Χριστοῦ παρασχόμενος καὶ τὸ εὖ εἶναι δι’ αὐτοῦ δωρησάμενος, αὐτὸς ἡμᾶς δι’ αὐτοῦ καταξίωσον καὶ τῆς αἰωνίου ζωῆς, δι’ οὗ σοὶ δόξα, τιμὴ καὶ σέβας ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb />Ordagrant: Andarnas och allt kötts Gud, du ojämförlige och oberoende, som har gett solen att härska över dagen, månen och stjärnorna att härska över natten: se också nu på oss med välvilliga ögon, ta emot våra morgontacksägelser och förbarma dig över oss. Ty vi har inte sträckt ut våra händer till en främmande gud. Ty bland oss finns ingen ny gud, utan du, den evige och oändlige. Du har genom Kristus gett oss att vara och genom honom skänkt oss att leva väl; gör oss genom honom också värdiga det eviga livet. Genom honom tillhör dig ära, härlighet och tillbedjan i den helige Ande i evighet. Amen.<lb />Ändrat i versionen ovan: förkortat; meningen om den främmande guden saknas.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Nämn för Gud dagens uppgifter. Be för de människor du arbetar med.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Gå in i denna dag som Guds verk, inte som ditt eget. Må Herren främja det dina händer gör.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Måndag middag</title>
+      <p type="x-rubric">Lägg ifrån dig det du håller i handen.</p>
+      <p type="x-phos-reading" subType="x-psalm">Bibelord <reference osisRef="Ps.100.3">Ps 100:3</reference></p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Irenaeus, Mot heresierna IV 39:2)</p>
+      <p>Inte du gör Gud, Gud gör dig. Är du hans verk, så vänta på din konstnärs hand. Han gör allt i rätt tid. Håll fram åt honom ett mjukt och formbart hjärta.<note type="study">Originaltext: Irenaeus, Mot heresierna IV 39:2 (latin)<lb />Non enim tu Deum facis, sed Deus te facit. Si ergo opera Dei es, manum artificis tui expecta, opportune omnia facientem: opportune autem, quantum ad te attinet, qui efficeris. Praesta autem ei cor tuum molle et tractabile, et custodi figuram, qua te figuravit artifex, habens in temetipso humorem, ne induratus amittas vestigia digitorum ejus.<lb />Ordagrant: Ty inte du gör Gud, utan Gud gör dig. Om du alltså är Guds verk, vänta då på din konstnärs hand, som gör allt i rätt tid: i rätt tid för dig, som blir gjord. Håll fram ditt hjärta åt honom mjukt och följsamt och bevara den gestalt som konstnären har gett dig. Behåll fukten i dig, så att du inte hårdnar och förlorar spåren av hans fingrar.<lb />Obs: Irenaeus skrev på grekiska. Hela verket finns bevarat endast i en gammal latinsk översättning.</note></p>
+      <p type="x-rubric">En minuts stillhet med öppna händer.</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, där jag har blivit hård i dag, gör mig mjuk. Forma mig vidare.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Måndag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Arbetet vilar, även om inte allt är färdigt. Du får sluta. Gud slutar inte att sörja för dig.</p>
+      <p type="x-rubric">Psalm 121:1–4</p>
+      <lg><l type="x-leader">Jag lyfter mina ögon upp till bergen. Varifrån skall min hjälp komma?</l><l type="x-all">Min hjälp kommer från Herren, som har gjort himmel och jord.</l><l type="x-leader">Han låter inte din fot slinta, han som bevarar dig slumrar inte.</l><l type="x-all">Se, Israels väktare slumrar inte och sover inte.</l></lg>
+      <p type="x-rubric">Tillbakablick i stillhet</p>
+      <lg><l>Vad har lyckats i dag? Vad är jag tacksam för?</l><l>Vad blev liggande? Jag lämnar det till Gud.</l><l>Var har jag gjort fel? Jag säger det öppet till honom.</l></lg>
+      <p type="x-rubric">Tröst: 1 Joh 1:9</p>
+      <p>Om vi bekänner våra synder är Gud trofast och rättfärdig. Han förlåter oss synderna och renar oss från all orättfärdighet.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter de apostoliska konstitutionerna VIII 37)</p>
+      <p>Gud, du har gjort dagen för arbete i ljuset och natten till vila för oss svaga människor. Din är dagen, och din är natten. Du har lett oss genom denna dag. Bevara oss genom Kristus. Ge oss en stilla kväll, en natt utan synd och det eviga livet.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: De apostoliska konstitutionerna VIII 37 (grekiska)<lb />Ὁ ἄναρχος Θεὸς καὶ ἀτελεύτητος, ὁ τῶν ὅλων ποιητὴς διὰ Χριστοῦ καὶ κηδεμών, πρὸ δὲ πάντων αὐτοῦ Θεὸς καὶ Πατήρ, ὁ τοῦ Πνεύματος Κύριος καὶ τῶν νοητῶν καὶ αἰσθητῶν βασιλεύς, ὁ ποιήσας ἡμέραν πρὸς ἔργα φωτὸς καὶ νύκτα εἰς ἀνάπαυσιν τῆς ἀσθενείας ἡμῶν· «Σὴ γάρ ἐστιν ἡ ἡμέρα καὶ σή ἐστιν ἡ νύξ, σὺ κατηρτίσω φαῦσιν καὶ ἥλιον». Αὐτὸς καὶ νῦν, δέσποτα φιλάνθρωπε καὶ πανάγαθε, εὐμενῶς πρόσδεξαι τὴν ἑσπερινὴν εὐχαριστίαν ἡμῶν ταύτην. Ὁ διαγαγὼν ἡμᾶς τὸ μῆκος τῆς ἡμέρας καὶ ἀγαγὼν ἐπὶ τὰς ἀρχὰς τῆς νυκτός, φύλαξον ἡμᾶς διὰ τοῦ Χριστοῦ σου· εἰρηνικὴν παράσχου τὴν ἑσπέραν καὶ τὴν νύκτα ἀναμάρτητον καὶ ἀφαντασίαστον καὶ καταξίωσον ἡμᾶς τῆς αἰωνίου ζωῆς διὰ τοῦ Χριστοῦ σου, δι’ οὗ σοι δόξα, τιμὴ καὶ κράτος ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb />Ordagrant: Gud utan begynnelse och utan slut, allt skapats skapare genom Kristus och dess försörjare, men framför allt hans Gud och Fader, Andens Herre och konung över det andliga och det förnimbara, du som har gjort dagen för ljusets verk och natten till vederkvickelse för vår svaghet: ”Din är dagen och din är natten, du har berett ljuset och solen.” Ta också nu, människoälskande och allgode Härskare, nådigt emot denna vår aftontacksägelse. Du har lett oss genom dagens längd och fört oss till nattens början: bevara oss genom din Kristus. Skänk en fridfull kväll och en natt utan synd och utan bländverk, och gör oss värdiga det eviga livet genom din Kristus. Genom honom tillhör dig ära, härlighet och makt i den helige Ande i evighet. Amen.<lb />Ändrat i versionen ovan: den långa åkallan och bönen om att tacket skall tas emot är förkortade.</note></l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Herren bevare dig från allt ont. Han bevare ditt liv, från nu och till evig tid.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Dienstag"><title>Tisdag – Gud söker mig</title>
+    <div osisID="Morgens"><title>Tisdag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Vissa dagar börjar med oro. Augustinus kände till det. Han sökte länge, tills han märkte: Gud hade sökt honom sedan länge. Du behöver inte kalla hit Gud i morse. Han är här.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Herre, jag söker ditt ansikte.</l><l type="x-all">Göm dig inte för mig.</l></lg>
+      <p type="x-rubric">Psalm 63:2–4</p>
+      <lg><l type="x-leader">Gud, du är min Gud, dig söker jag.</l><l type="x-all">Min själ törstar efter dig som torrt land utan vatten.</l><l type="x-leader">Din nåd är bättre än liv.</l><l type="x-all">Mina läppar skall prisa dig.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Läsning <reference osisRef="Luke.15.3-Luke.15.7">Luk 15:3–7</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Var söker jag vila? Var låter jag mig bli funnen?</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Augustinus, Bekännelser I 1)</p>
+      <p>Stor är du, Herre, och högt lovad. En människa vill lova dig, en liten del av din skapelse, som bär sin dödlighet och sin synd med sig. Du själv väcker i henne glädjen att lova dig. Ty du har skapat oss till dig, och vårt hjärta är oroligt tills det finner vila i dig.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Augustinus, Bekännelser I 1 (latin)<lb />Magnus es, domine, et laudabilis valde: magna virtus tua, et sapientiae tuae non est numerus. et laudare te vult homo, aliqua portio creaturae tuae, et homo circumferens mortalitatem suam, circumferens testimonium peccati sui et testimonium, quia superbis resistis: et tamen laudare te vult homo, aliqua portio creaturae tuae. tu excitas, ut laudare te delectet, quia fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te.<lb />Ordagrant: Stor är du, Herre, och mycket lovvärd. Stor är din kraft, och din vishet är utan tal. Och en människa vill lova dig, en del av din skapelse, en människa som bär omkring sin dödlighet, som bär omkring vittnesbördet om sin synd och vittnesbördet om att du står emot de högmodiga. Och ändå vill en människa lova dig, en del av din skapelse. Du väcker henne, så att hon gläds åt att lova dig. Ty du har skapat oss till dig, och oroligt är vårt hjärta tills det vilar i dig.<lb />Ändrat i versionen ovan: förkortat; vittnesbördet mot de högmodiga saknas. ”Amen” är tillagt.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Säg till Gud vad som gör dig orolig. Be för en människa som ännu inte känner honom.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Den gode herden går före dig och följer efter dig. Hos honom må ditt hjärta finna vila.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Tisdag middag</title>
+      <p type="x-rubric">Andas ut. Låt axlarna sjunka.</p>
+      <p type="x-rubric">Psalm 62:6–7</p>
+      <p>Var stilla inför Gud, min själ, från honom kommer mitt hopp. Han är min klippa, min hjälp och min borg.</p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Augustinus, Bekännelser X 29)</p>
+      <p>Hela mitt hopp är din stora barmhärtighet. Ge det du fordrar, och fordra sedan vad du vill.<note type="study">Originaltext: Augustinus, Bekännelser X 29 (latin)<lb />Et tota spes mea non nisi in magna misericordia tua. da quod iubes et iube quod vis.<lb />Ordagrant: Och hela mitt hopp vilar endast på din stora barmhärtighet. Ge det du befaller, och befall vad du vill.</note></p>
+      <p type="x-rubric">En minuts stillhet.</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, det du vill av mig i dag, ge mig det också.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Tisdag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Dagen var full av röster. Nu blir det tystare. En röst finns kvar, som kallar dig vid namn.</p>
+      <p type="x-rubric">Psalm 139:1–3, 23–24</p>
+      <lg><l type="x-leader">Herre, du rannsakar mig och känner mig.</l><l type="x-all">Om jag sitter eller står, du vet det.</l><l type="x-leader">Rannsaka mig, Gud, och känn mitt hjärta.</l><l type="x-all">Se om jag är på fel väg, och led mig på den eviga vägen.</l></lg>
+      <p type="x-rubric">Tillbakablick i stillhet</p>
+      <lg><l>Var var Gud nära mig i dag?</l><l>Var har jag gått förbi honom?</l><l>Vad skall han förlåta mig?</l></lg>
+      <p type="x-rubric">Tröst: Jesaja 43:1</p>
+      <p>Frukta inte, ty jag har friköpt dig. Jag har kallat dig vid ditt namn, du är min.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Augustinus, Bekännelser X 27)</p>
+      <p>Sent har jag älskat dig, du skönhet så gammal och så ny, sent har jag älskat dig. Du var i mig, och jag var utanför och sökte dig där. Du var hos mig, men jag var inte hos dig. Du ropade och bröt igenom min dövhet. Du lyste och drev bort min blindhet. Du rörde vid mig, och jag längtar efter din frid.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Augustinus, Bekännelser X 27 (latin)<lb />Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi! et ecce intus eras et ego foris, et ibi te quaerebam, et in ista formosa, quae fecisti, deformis inruebam. mecum eras, et tecum non eram. ea me tenebant longe a te, quae si in te non essent, non essent. vocasti et clamasti et rupisti surditatem meam: coruscasti, splenduisti et fugasti caecitatem meam: fragrasti, et duxi spiritum, et anhelo tibi, gustavi et esurio et sitio, tetigisti me, et exarsi in pacem tuam.<lb />Ordagrant: Sent har jag älskat dig, skönhet så gammal och så ny, sent har jag älskat dig! Och se, du var inne och jag ute, och där sökte jag dig, och över det sköna som du har gjort kastade jag mig, jag vanskapte. Du var hos mig, och jag var inte hos dig. Långt från dig höll mig de ting som inte skulle finnas, om de inte vore i dig. Du ropade och skrek och slet sönder min dövhet. Du blixtrade, du lyste och jagade bort min blindhet. Du doftade, jag drog in andan, och nu flämtar jag efter dig. Jag smakade, och nu hungrar och törstar jag. Du rörde vid mig, och jag brann efter din frid.<lb />Ändrat i versionen ovan: meningarna om de sköna tingen, doften och smaken saknas. ”Amen” är tillagt.</note></l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Herren har sökt dig och funnit dig. Somna i hans frid.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Mittwoch"><title>Onsdag – Be för andra</title>
+    <div osisID="Morgens"><title>Onsdag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Mitt i veckan. I dag vänds blicken bort från dig. En av kristenhetens äldsta böner efter Nya testamentet är en lång förbön från Rom. Du stämmer in.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Herre, hör min bön.</l><l type="x-all">Låt mitt rop komma till dig.</l></lg>
+      <p type="x-rubric">Psalm 67:2–4</p>
+      <lg><l type="x-leader">Gud vare oss nådig och välsigne oss.</l><l type="x-all">Han låte sitt ansikte lysa över oss.</l><l type="x-leader">Så att man på jorden känner din väg och bland alla folk din frälsning.</l><l type="x-all">Folken skall tacka dig, Gud, alla folk skall tacka dig.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Läsning <reference osisRef="1Tim.2.1-1Tim.2.6">1 Tim 2:1–6</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Vem behöver min bön i dag? Låt ansikten komma utan att leta.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Första Klemensbrevet 59)</p>
+      <lg><l type="x-leader">Herre, du har genom Jesus Kristus kallat oss ut ur mörkret in i ljuset. Du har öppnat vårt hjärtas ögon, så att vi känner dig.</l><l type="x-all">Vi ber dig, var vår hjälp.</l></lg>
+      <lg><l type="x-leader">Rädda dem som är i nöd. Res upp dem som har fallit.</l><l type="x-all">Vi ber dig, var vår hjälp.</l></lg>
+      <lg><l type="x-leader">Visa dig för dem som ber. Bota de sjuka. För tillbaka dem som har gått vilse.</l><l type="x-all">Vi ber dig, var vår hjälp.</l></lg>
+      <lg><l type="x-leader">Mätta de hungriga. Befria de fångna. Trösta de modlösa.</l><l type="x-all">Alla folk skall känna: Du ensam är Gud, och Jesus Kristus är din Son. Amen.<note type="study">Originaltext: Första Klemensbrevet 59:2–4 i utdrag (grekiska)<lb />59,2 … διὰ τοῦ ἠγαπημένου παιδὸς αὐτοῦ Ἰησοῦ Χριστοῦ, δι’ οὗ ἐκάλεσεν ἡμᾶς ἀπὸ σκότους εἰς φῶς, ἀπὸ ἀγνωσίας εἰς ἐπίγνωσιν δόξης ὀνόματος αὐτοῦ, 59,3 … ἐλπίζειν ἐπὶ τὸ ἀρχεγόνον πάσης κτίσεως ὄνομά σου, ἀνοίξας τοὺς ὀφθαλμοὺς τῆς καρδίας ἡμῶν εἰς τὸ γινώσκειν σε …<lb />59,4 ἀξιοῦμέν σε, δέσποτα, βοηθὸν γενέσθαι καὶ ἀντιλήπτορα ἡμῶν. τοὺς ἐν θλίψει ἡμῶν σῶσον, τοὺς ταπεινοὺς ἐλέησον, τοὺς πεπτωκότας ἔγειρον, τοῖς δεομένοις ἐπιφάνηθι, τοὺς ἀσθενεῖς ἴασαι, τοὺς πλανωμένους τοῦ λαοῦ σου ἐπίστρεψον· χόρτασον τοὺς πεινῶντας, λύτρωσαι τοὺς δεσμίους ἡμῶν, ἐξανάστησον τοὺς ἀσθενοῦντας, παρακάλεσον τοὺς ὀλιγοψυχοῦντας· γνώτωσάν σε ἅπαντα τὰ ἔθνη, ὅτι σὺ εἶ ὁ θεὸς μόνος καὶ Ἰησοῦς Χριστὸς ὁ παῖς σου καὶ ἡμεῖς λαός σου καὶ πρόβατα τῆς νομῆς σου.<lb />Ordagrant: 59:2 … genom sin älskade tjänare Jesus Kristus, genom vilken han har kallat oss från mörker till ljus, från okunnighet till kunskap om hans namns härlighet, 59:3 … att hoppas på ditt namn, all skapelses ursprung. Du har öppnat vårt hjärtas ögon för att vi skall känna dig … 59:4 Vi ber dig, Härskare, bli vår hjälpare och beskyddare. Rädda dem bland oss som är i trångmål; förbarma dig över de ringa; res upp de fallna; visa dig för dem som ber; bota de sjuka; för tillbaka de vilsegångna av ditt folk. Mätta de hungrande, friköp våra fångar, res upp de svaga, trösta de modfällda. Alla folk skall känna dig, att du ensam är Gud och Jesus Kristus din tjänare och vi ditt folk och fåren i din hjord.<lb />Ändrat i versionen ovan: det återkommande ropet ”var vår hjälp” är bildat av första meningen i 59:4. Det grekiska ordet pais betyder tjänare eller barn; ovan står ”Son”.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Nämn tre människor vid namn. Be för förföljda kristna.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Gud välsigne dig och göre dig i dag till en välsignelse för någon.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Onsdag middag</title>
+      <p type="x-rubric">Se dig omkring. Vem finns i din närhet just nu?</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelord <reference osisRef="Gal.6.2">Gal 6:2</reference></p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Första Klemensbrevet 59)</p>
+      <p>Hjälpare i faran, räddare för de hopplösa, du ser vad människor gör.<note type="study">Originaltext: Första Klemensbrevet 59:3 i utdrag (grekiska)<lb />… τὸν ἐπόπτην ἀνθρωπίνων ἔργων, τὸν τῶν κινδυνευόντων βοηθόν, τὸν τῶν ἀπηλπισμένων σωτῆρα …<lb />Ordagrant: … den som ser på människornas gärningar, hjälparen för dem i fara, räddaren för de hopplösa …</note></p>
+      <p type="x-rubric">En minuts stillhet. Tänk på en människa som har det svårt i dag.</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, var hos henne. Och om jag kan hjälpa, visa mig hur.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Onsdag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Du har tänkt på andra i dag. Nu får du släppa dem. Du är inte deras räddare. De har en.</p>
+      <p type="x-rubric">Psalm 130:1–5</p>
+      <lg><l type="x-leader">Ur djupen ropar jag, Herre, till dig.</l><l type="x-all">Herre, hör min röst.</l><l type="x-leader">Om du vill tillräkna synder, Herre, vem kan då bestå?</l><l type="x-all">Men hos dig finns förlåtelse. Jag hoppas på Herren och väntar på hans ord.</l></lg>
+      <p type="x-rubric">Tillbakablick i stillhet</p>
+      <lg><l>Vem har gjort mig gott i dag?</l><l>Vem står jag i skuld till?</l><l>Med vem behöver jag frid?</l></lg>
+      <p type="x-rubric">Tröst: Kolosserbrevet 2:14</p>
+      <p>Gud har strukit ut skuldsedeln som talade emot oss och spikat fast den på korset.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Första Klemensbrevet 60)</p>
+      <p>Barmhärtige Gud, förlåt oss det vi har gjort fel och försummat. Tillräkna oss inte våra synder, utan rena oss genom din sanning. Led våra steg, så att vi gör det som är gott och behagar dig. Låt ditt ansikte lysa över oss och skydda oss med din starka hand. Ge oss och alla som bor på jorden endräkt och frid.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Första Klemensbrevet 60:1–4 i utdrag (grekiska)<lb />60,1 … ἐλεῆμον καὶ οἰκτίρμον, ἄφες ἡμῖν τὰς ἀνομίας ἡμῶν καὶ τὰς ἀδικίας καὶ τὰ παραπτώματα καὶ πλημμελείας. 60,2 μὴ λογίσῃ πᾶσαν ἁμαρτίαν δούλων σου καὶ παιδισκῶν, ἀλλὰ καθάρισον ἡμᾶς τὸν καθαρισμὸν τῆς σῆς ἀληθείας, καὶ κατεύθυνον τὰ διαβήματα ἡμῶν ἐν ὁσιότητι καρδίας πορεύεσθαι καὶ ποιεῖν τὰ καλὰ καὶ εὐάρεστα ἐνώπιόν σου καὶ ἐνώπιον τῶν ἀρχόντων ἡμῶν. 60,3 ναί, δέσποτα, ἐπίφανον τὸ πρόσωπόν σου ἐφ’ ἡμᾶς εἰς ἀγαθὰ ἐν εἰρήνῃ, εἰς τὸ σκεπασθῆναι ἡμᾶς τῇ χειρί σου τῇ κραταιᾷ καὶ ῥυσθῆναι ἀπὸ πάσης ἁμαρτίας τῷ βραχίονί σου τῷ ὑψηλῷ, καὶ ῥῦσαι ἡμᾶς ἀπὸ τῶν μισούντων ἡμᾶς ἀδίκως. 60,4 δὸς ὁμόνοιαν καὶ εἰρήνην ἡμῖν τε καὶ πᾶσιν τοῖς κατοικοῦσιν τὴν γῆν …<lb />Ordagrant: 60:1 … du barmhärtige och medlidsamme, förlåt oss våra laglösheter och orättfärdigheter, felsteg och förseelser. 60:2 Tillräkna inte någon synd hos dina tjänare och tjänarinnor, utan rena oss med din sannings rening. Led våra steg, så att vi vandrar i hjärtats helighet och gör det som är gott och välbehagligt inför dig och inför dem som styr oss. 60:3 Ja, Härskare, låt ditt ansikte lysa över oss till det goda i frid, så att vi beskyddas av din starka hand och räddas från all synd genom din upplyfta arm. Och rädda oss från dem som hatar oss utan skäl. 60:4 Ge endräkt och frid åt oss och åt alla som bor på jorden …<lb />Ändrat i versionen ovan: hänvisningen till de styrande och bönen om räddning från dem som hatar saknas.</note></l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Herren låte sitt ansikte lysa över dig och över alla som du har bett för.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Donnerstag"><title>Torsdag – Tro med mod</title>
+    <div osisID="Morgens"><title>Torsdag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Polykarpos var en gammal man när han ställdes inför rätta. Han skulle avsäga sig Kristus och blev kvar hos honom. Hans sista bön var ett tack. Din dag kräver nog mindre. Men du har samme Herre.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Herren är mitt ljus och min frälsning.</l><l type="x-all">För vem skulle jag frukta?</l></lg>
+      <p type="x-rubric">Psalm 27:1, 13–14</p>
+      <lg><l type="x-leader">Herren är mitt livs värn.</l><l type="x-all">För vem skulle jag bäva?</l><l type="x-leader">Jag tror att jag skall se Herrens godhet i de levandes land.</l><l type="x-all">Hoppas på Herren, var stark, ditt hjärta fatte mod!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Läsning <reference osisRef="Rom.8.31-Rom.8.39">Rom 8:31–39</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Vad är jag rädd för i dag? Vad säger Guds ord om det?</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Polykarpos bön, Polykarpos martyrium 14)</p>
+      <p>Herre, allsmäktige Gud, din älskade Son Jesu Kristi Fader, genom vilken vi känner dig: Jag prisar dig för denna dag och denna stund. Du håller det du lovar, du sanne Gud. Ta emot mig i dag, med allt det jag är. För allt lovar jag dig, genom Jesus Kristus, den evige översteprästen. Dig tillhör äran med honom och den helige Ande, nu och i evighet.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Polykarpos martyrium 14 (grekiska)<lb />14,1 … Κύριε ὁ θεὸς ὁ παντοκράτωρ, ὁ τοῦ ἀγαπητοῦ καὶ εὐλογητοῦ παιδός σου Ἰησοῦ Χριστοῦ πατήρ, δι’ οὗ τὴν περὶ σοῦ ἐπίγνωσιν εἰλήφαμεν, ὁ θεὸς ἀγγέλων καὶ δυνάμεων καὶ πάσης τῆς κτίσεως παντός τε τοῦ γένους τῶν δικαίων, οἳ ζῶσιν ἐνώπιόν σου· 14,2 εὐλογῶ σε, ὅτι ἠξίωσάς με τῆς ἡμέρας καὶ ὥρας ταύτης, τοῦ λαβεῖν με μέρος ἐν ἀριθμῷ τῶν μαρτύρων ἐν τῷ ποτηρίῳ τοῦ Χριστοῦ σου εἰς ἀνάστασιν ζωῆς αἰωνίου ψυχῆς τε καὶ σώματος ἐν ἀφθαρσίᾳ πνεύματος ἁγίου· ἐν οἷς προσδεχθείην ἐνώπιόν σου σήμερον ἐν θυσίᾳ πίονι καὶ προσδεκτῇ, καθὼς προητοίμασας καὶ προεφανέρωσας καὶ ἐπλήρωσας, ὁ ἀψευδὴς καὶ ἀληθινὸς θεός. 14,3 διὰ τοῦτο καὶ περὶ πάντων σὲ αἰνῶ, σὲ εὐλογῶ, σὲ δοξάζω διὰ τοῦ αἰωνίου καὶ ἐπουρανίου ἀρχιερέως Ἰησοῦ Χριστοῦ, ἀγαπητοῦ σου παιδός, δι’ οὗ σοὶ σὺν αὐτῷ καὶ πνεύματι ἁγίῳ δόξα καὶ νῦν καὶ εἰς τοὺς μέλλοντας αἰῶνας. ἀμήν.<lb />Ordagrant: 14:1 Herre, Gud, allsmäktige, din älskade och välsignade tjänare Jesu Kristi Fader, genom vilken vi har fått kunskapen om dig, änglarnas och makternas och hela skapelsens och hela de rättfärdigas släktes Gud, de som lever inför dig: 14:2 Jag prisar dig för att du har aktat mig värdig denna dag och denna stund, att få del i martyrernas skara i din Kristi kalk, till uppståndelse till evigt liv för själ och kropp i den helige Andes oförgänglighet. Bland dem må jag i dag bli mottagen inför dig som ett rikt och välbehagligt offer, så som du har berett och i förväg uppenbarat och fullbordat, du osvikligt sanne Gud. 14:3 Därför lovar jag dig också för allt, jag prisar dig, jag förhärligar dig genom den evige och himmelske översteprästen Jesus Kristus, din älskade tjänare. Genom honom tillhör dig med honom och den helige Ande äran nu och i de kommande tiderna. Amen.<lb />Ändrat i versionen ovan: Polykarpos ber omedelbart före sin avrättning. Martyrer, kalk och offer saknas ovan, så att bönen passar en vanlig dag.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Be om mod inför ett visst samtal. Be för kristna som lider för sin tro.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Var stark och modig. Herren, din Gud, är med dig vart du än går.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Torsdag middag</title>
+      <p type="x-rubric">Ställ dig upprätt, med båda fötterna stadigt på marken.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelord <reference osisRef="1Pet.3.15">1 Petr 3:15</reference></p>
+      <p type="x-rubric">Den tidiga kyrkans röst (Polykarpos inför rätta, efter Polykarpos martyrium 9)</p>
+      <p>Åttiosex år har jag tjänat honom, och han har aldrig gjort mig orätt. Hur skulle jag kunna häda min konung, som har frälst mig?<note type="study">Originaltext: Polykarpos martyrium 9:3 i utdrag (grekiska)<lb />Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ, καὶ οὐδέν με ἠδίκησεν· καὶ πῶς δύναμαι βλασφημῆσαι τὸν βασιλέα μου τὸν σώσαντά με;<lb />Ordagrant: Åttiosex år tjänar jag honom, och han har inte gjort mig något orätt. Och hur kan jag häda min konung, som har frälst mig?</note></p>
+      <p type="x-rubric">En minuts stillhet. Var har Kristus varit trofast mot dig?</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, du är trofast mot mig. Gör mig trofast i det som nu kommer.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Torsdag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Det blir mörkt. De första kristna bar vid den här tiden in ett ljus och tackade för Kristus, ljuset som inte slocknar.</p>
+      <p type="x-rubric">Den som vill tänder ett ljus.</p>
+      <p type="x-rubric">Psalm 18:29, 31</p>
+      <lg><l type="x-leader">Ja, Herre, du låter min lampa lysa.</l><l type="x-all">Min Gud lyser upp mitt mörker.</l><l type="x-leader">Guds väg är fullkomlig, hans ord håller i varje prövning.</l><l type="x-all">Han är en sköld för alla som söker skydd hos honom.</l></lg>
+      <p type="x-rubric">Tillbakablick i stillhet</p>
+      <lg><l>Var var jag modig i dag?</l><l>Var teg jag, fast jag borde ha talat?</l><l>Vad skall Gud förlåta mig?</l></lg>
+      <p type="x-rubric">Tröst: 2 Tim 1:7</p>
+      <p>Gud har inte gett oss en modlöshetens ande, utan kraftens, kärlekens och självbehärskningens.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter ljustacksägelsen i Traditio Apostolica)</p>
+      <p>Vi tackar dig, Gud, genom din Son Jesus Kristus, vår Herre. Genom honom har du upplyst oss och visat oss ljuset som inte förgår. Dagen är fullbordad, natten börjar. Dagsljuset som du har skapat har mättat oss. Och inte heller nu på kvällen saknar vi ditt ljus. Därför lovar och ärar vi dig, genom Jesus Kristus.</p>
+      <lg><l type="x-all">Amen.<note type="study">Källtext: ljustacksägelsen i Traditio Apostolica (finns endast på engelska)<lb />We give thee thanks, O God, because thou hast enlightened us by revealing the incorruptible light. So we, having finished the length of a day, and being come to the beginning of the night, satisfied with the light of the day that thou hast created for our satisfaction; and now, since by thy grace we lack not a light for the evening, we sanctify thee and we glorify thee. Through thine only Son our Lord Jesus Christ, through whom be to thee with him glory and might and honour with [the] Holy Spirit, now, etc.<lb />Ordagrant från engelskan: Vi tackar dig, Gud, för att du har upplyst oss genom att uppenbara det oförgängliga ljuset. Så har vi fullbordat en dags längd och kommit till nattens början, mättade av dagens ljus, som du har skapat till vår mättnad. Och eftersom vi nu genom din nåd inte saknar ljus för kvällen, helgar och förhärligar vi dig genom din ende Son, vår Herre Jesus Kristus. Genom honom tillhör dig med honom ära och makt och heder med den helige Ande, nu osv.<lb />Obs: Detta avsnitt finns bevarat endast på etiopiska; en grekisk eller latinsk ordalydelse saknas. Ovan står Burton Scott Eastons översättning (1934).</note></l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Kristus, världens ljus, lyse över dig också i denna natt.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Freitag"><title>Fredag – Kristus för oss</title>
+    <div osisID="Morgens"><title>Fredag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>En fredag dog Jesus. Redan tidigt höll de kristna denna dag särskilt. I dag räknas inte vad du gör för Gud. I dag räknas vad han har gjort för dig.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Se Guds Lamm,</l><l type="x-all">som tar bort världens synd.</l></lg>
+      <p type="x-rubric">Jesaja 53:4–6</p>
+      <lg><l type="x-leader">Han bar våra sjukdomar och lade på sig våra smärtor.</l><l type="x-all">Han blev genomborrad för våra överträdelser.</l><l type="x-leader">Straffet lades på honom, för att vi skulle ha frid.</l><l type="x-all">Genom hans sår är vi helade.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Läsning <reference osisRef="2Cor.5.17-2Cor.5.21">2 Kor 5:17–21</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Vad bär jag fortfarande själv, fast Kristus har burit det?</p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Brevet till Diognetos 9)</p>
+      <p>När måttet av vår skuld var fullt, hatade Gud oss inte och stötte inte bort oss. Han hade tålamod och tog själv våra synder på sig. Han gav sin egen Son som lösen för oss: den helige för de skyldiga, den rättfärdige för de orättfärdiga, den odödlige för de dödliga. Vad annat kunde skyla våra synder än hans rättfärdighet?<note type="study">Originaltext: Brevet till Diognetos 9:2–3 (grekiska)<lb />9,2 ἐπεὶ δὲ πεπλήρωτο μὲν ἡ ἡμετέρα ἀδικία καὶ τελείως πεφανέρωτο, ὅτι ὁ μισθὸς αὐτῆς κόλασις καὶ θάνατος προσεδοκᾶτο, ἦλθε δὲ ὁ καιρός, ὃν θεὸς προέθετο λοιπὸν φανερῶσαι τὴν ἑαυτοῦ χρηστότητα καὶ δύναμιν (ὢ τῆς ὑπερβαλλούσης φιλανθρωπίας καὶ ἀγάπης τοῦ θεοῦ), οὐκ ἐμίσησεν ἡμᾶς οὐδὲ ἀπώσατο οὐδὲ ἐμνησικάκησεν, ἀλλὰ ἐμακροθύμησεν, ἠνέσχετο, ἐλεῶν αὐτὸς τὰς ἡμετέρας ἁμαρτίας ἀνεδέξατο, αὐτὸς τὸν ἴδιον υἱὸν ἀπέδοτο λύτρον ὑπὲρ ἡμῶν, τὸν ἅγιον ὑπὲρ ἀνόμων, τὸν ἄκακον ὑπὲρ τῶν κακῶν, τὸν δίκαιον ὑπὲρ τῶν ἀδίκων, τὸν ἄφθαρτον ὑπὲρ τῶν φθαρτῶν, τὸν ἀθάνατον ὑπὲρ τῶν θνητῶν. 9,3 τί γὰρ ἄλλο τὰς ἁμαρτίας ἡμῶν ἠδυνήθη καλύψαι ἢ ἐκείνου δικαιοσύνη;<lb />Ordagrant: 9:2 Men när vår orättfärdighet hade blivit fullbordad och det hade blivit helt uppenbart att straff och död var att vänta som dess lön, och den tid kom som Gud hade bestämt för att nu visa sin godhet och makt (o Guds överväldigande människokärlek och kärlek!), då hatade han oss inte, stötte inte bort oss och bar inte agg, utan var långmodig och fördrog. Av barmhärtighet tog han själv våra synder på sig, han gav själv sin egen Son som lösen för oss: den helige för de laglösa, den oskyldige för de onda, den rättfärdige för de orättfärdiga, den oförgänglige för de förgängliga, den odödlige för de dödliga. 9:3 Ty vad annat kunde skyla våra synder än hans rättfärdighet?<lb />Ändrat i versionen ovan: förkortat; av de fem motsatsparen står tre ovan.</note></p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre Jesus Kristus, du har tagit min plats. Jag bär fram min skuld till dig och tar emot din rättfärdighet. Tack.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Tacka Jesus med egna ord för korset. Be för människor som inte kan förlåta sig själva sin skuld.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Den frid som Kristus har vunnit på korset bevare ditt hjärta och dina tankar.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Fredag middag</title>
+      <p type="x-rubric">Stanna upp. Vid middagstid blev det mörkt över Golgata.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelord <reference osisRef="Rom.5.8">Rom 5:8</reference></p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Brevet till Diognetos 9)</p>
+      <p>Vilket ljuvligt utbyte! Mångas skuld skyls av en rättfärdig, och den Enes rättfärdighet gör många syndare rättfärdiga.<note type="study">Originaltext: Brevet till Diognetos 9:5 (grekiska)<lb />ὢ τῆς γλυκείας ἀνταλλαγῆς, ὢ τῆς ἀνεξιχνιάστου δημιουργίας, ὢ τῶν ἀπροσδοκήτων εὐεργεσιῶν· ἵνα ἀνομία μὲν πολλῶν ἐν δικαίῳ ἑνὶ κρυβῇ, δικαιοσύνη δὲ ἑνὸς πολλοὺς ἀνόμους δικαιώσῃ.<lb />Ordagrant: O ljuva utbyte, o outrannsakliga verk, o oväntade välgärningar: att mångas laglöshet skulle döljas i en rättfärdig, och att en endas rättfärdighet skulle göra många laglösa rättfärdiga.</note></p>
+      <p type="x-rubric">En minuts stillhet.</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, jag har ingenting att bära fram utom mig själv. Du har gett allt.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Fredag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Dagen går mot sitt slut. ”Det är fullbordat”, sade Jesus. Också över din dag får detta ord stå.</p>
+      <p type="x-rubric">Psalm 51:3–4, 12</p>
+      <lg><l type="x-leader">Gud, var mig nådig efter din godhet.</l><l type="x-all">Utplåna min skuld efter din stora barmhärtighet.</l><l type="x-leader">Två mig ren från min synd.</l><l type="x-all">Skapa i mig, Gud, ett rent hjärta och ge mig en ny, frimodig ande.</l></lg>
+      <p type="x-rubric">Tillbakablick i stillhet</p>
+      <lg><l>Vilken skuld lägger jag i dag vid korset?</l><l>Vem vill jag förlåta, eftersom jag själv är förlåten?</l><l>Vad är jag tacksam för?</l></lg>
+      <p type="x-rubric">Tröst: Romarbrevet 8:1</p>
+      <p>Så finns det nu ingen fördömelse för dem som är i Kristus Jesus.</p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Brevet till Diognetos 7)</p>
+      <p>Gud sände inte sin Son för att härska och sprida fruktan. Han sände honom i godhet, som en kung sänder sin son. Han ville rädda och övertyga, inte tvinga. Ty tvång är inte Guds sätt. Han sände honom för att älska, inte för att döma.<note type="study">Originaltext: Brevet till Diognetos 7:3–6 (grekiska)<lb />7,3 ἆρά γε, ὡς ἀνθρώπων ἄν τις λογίσαιτο, ἐπὶ τυραννίδι καὶ φόβῳ καὶ καταπλήξει; 7,4 οὐ μὲν οὖν· ἀλλ’ ἐν ἐπιεικείᾳ καὶ πραΰτητι ὡς βασιλεὺς πέμπων υἱὸν βασιλέα ἔπεμψεν, ὡς θεὸν ἔπεμψεν, ὡς ἄνθρωπον πρὸς ἀνθρώπους ἔπεμψεν, ὡς σώζων ἔπεμψεν, ὡς πείθων, οὐ βιαζόμενος· βία γὰρ οὐ πρόσεστι τῷ θεῷ. 7,5 ἔπεμψεν ὡς καλῶν, οὐ διώκων· ἔπεμψεν ὡς ἀγαπῶν, οὐ κρίνων. 7,6 πέμψει γὰρ αὐτὸν κρίνοντα· καὶ τίς αὐτοῦ τὴν παρουσίαν ὑποστήσεται; …<lb />Ordagrant: 7:3 Kanske, som en människa skulle kunna tro, till tyranni, fruktan och skräck? 7:4 Ingalunda! Utan i mildhet och saktmod sände han honom, som en kung sänder sin son, en kung. Som Gud sände han honom, som människa till människor sände han honom, som räddare sände han honom, som en som övertygar, inte som en som tvingar; ty tvång tillhör inte Gud. 7:5 Han sände honom som en som kallar, inte som en som förföljer; han sände honom som en som älskar, inte som en som dömer. 7:6 Ty en gång skall han sända honom som domare; och vem skall bestå vid hans ankomst? …<lb />Ändrat i versionen ovan: förkortat; ”som Gud” och ”som människa till människor” saknas. Domen i 7:6 tas upp i den följande bönen.</note></p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre Jesus, du skall komma igen och döma. Men jag tillhör dig och behöver inte vara rädd. I dina händer lägger jag denna dag och mitt liv.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Vår Herre Jesu Kristi nåd och Guds kärlek och den helige Andes gemenskap vare med oss alla.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Samstag"><title>Lördag – Vila och hoppas</title>
+    <div osisID="Morgens"><title>Lördag morgon</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Lördagen ligger mellan långfredagen och påsken. Jesus låg i graven, och ingen kunde göra något. Också du får i dag slippa att behöva göra något. Hoppet hänger inte på dig.</p>
+      <p type="x-rubric">Inledning</p>
+      <lg><l type="x-leader">Kom till mig, alla ni som är trötta och tyngda av bördor.</l><l type="x-all">Jag skall ge er vila, säger Herren.</l></lg>
+      <p type="x-rubric">Psalm 16:8–11</p>
+      <lg><l type="x-leader">Jag har alltid Herren för ögonen.</l><l type="x-all">Han står vid min sida, därför vacklar jag inte.</l><l type="x-leader">Du lämnar mig inte åt döden.</l><l type="x-all">Du visar mig vägen till livet, inför dig är glädje till fullhet.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Läsning <reference osisRef="John.11.25-John.11.26">Joh 11:25–26</reference></p>
+      <p type="x-rubric">Stillhet</p>
+      <p>Jesus frågar också mig: Tror du detta?</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Makrinas dödsbön, upptecknad av hennes bror Gregorios av Nyssa)</p>
+      <p>Herre, du har tagit ifrån oss rädslan för döden. Slutet på detta liv har du gjort till början på det sanna livet. Du låter vår kropp vila en tid och väcker den igen när den sista basunen ljuder. Det du har format av jord anförtror du åt jorden. En gång hämtar du tillbaka det och kläder det i oförgänglighet. Du har befriat oss från förbannelse och synd och öppnat för oss vägen till uppståndelsen.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Gregorios av Nyssa, Makrinas liv, dödsbönen, första delen (grekiska)<lb />Σύ, φησίν, ἔλυσας ἡμῖν, κύριε, «τοῦ θανάτου τὸν φόβον». Σὺ ζωῆς ἀληθινῆς ἀρχὴν ἡμῖν ἐποίησας τὸ τέλος τῆς ἐνταῦθα ζωῆς. Σὺ πρὸς καιρὸν ἡμῶν ὕπνῳ διαναπαύεις τὰ σώματα καὶ πάλιν ἀφυπνίζεις «ἐν τῇ ἐσχάτῃ σάλπιγγι». Σὺ δίδως παρακαταθήκην τῇ γῇ τὴν ἡμετέραν γῆν, ἣν ταῖς σαῖς χερσὶ διεμόρφωσας, καὶ πάλιν ἀνακωμίζῃ ὃ ἔδωκας, ἀφθαρσίᾳ καὶ χάριτι μεταμορφώσας τὸ θνητὸν ἡμῶν καὶ ἄσχημον. Σὺ ἐρρύσω ἡμᾶς ἐκ τῆς κατάρας καὶ τῆς ἁμαρτίας, ἀμφότερα ὑπὲρ ἡμῶν γενόμενος. Σὺ «συνέθλασας τὰς κεφαλὰς τοῦ δράκοντος» τοῦ διὰ τοῦ χάσματος τῆς παρακοῆς τῷ λαιμῷ διαλαβόντος τὸν ἄνθρωπον. Σὺ ὡδοποίησας ἡμῖν τὴν ἀνάστασιν, συντρίψας τὰς πύλας τοῦ ᾅδου καὶ «καταργήσας τὸν τὸ κράτος ἔχοντα τοῦ θανάτου». Σὺ «ἔδωκας τοῖς φοβουμένοις σε σημείωσιν» τὸν τύπον τοῦ ἁγίου σταυροῦ εἰς καθαίρεσιν τοῦ ἀντικειμένου καὶ ἀσφάλειαν τῆς ἡμετέρας ζωῆς.<lb />Ordagrant: Du, sade hon, Herre, har löst oss från ”dödens fruktan”. Du har gjort slutet på livet här till början på det sanna livet för oss. Du låter våra kroppar vila en tid i sömn och väcker dem igen ”vid den sista basunen”. Du ger jorden vår jord, som du har format med dina händer, som anförtrott gods, och hämtar åter det du har gett, och förvandlar det dödliga och oansenliga hos oss genom oförgänglighet och nåd. Du har räddat oss från förbannelsen och synden genom att bli båda för oss. Du ”har krossat drakens huvuden”, han som genom olydnadens avgrund hade gripit människan med sitt gap. Du har banat oss vägen till uppståndelsen genom att bryta sönder dödsrikets portar och ”göra honom maktlös som hade döden i sitt våld”. Du ”har gett dem som fruktar dig ett tecken”, det heliga korsets gestalt, till motståndarens förintelse och till trygghet för vårt liv.<lb />Ändrat i versionen ovan: draken, dödsrikets portar och korstecknet saknas. ”Amen” är tillagt.</note></l></lg>
+      <p type="x-rubric">Fri bön</p>
+      <p>Be för sörjande och sjuka. Tacka Gud för det hopp du har.</p>
+      <p type="x-phos-intercession">Förbön</p>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Hoppets Gud fylle dig med glädje och frid i tron.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Lördag middag</title>
+      <p type="x-rubric">Sätt dig. Du behöver inte gå någonstans nu.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelord <reference osisRef="Heb.4.9-Heb.4.10">Hebr 4:9–10</reference></p>
+      <p type="x-rubric">Den tidiga kyrkans röst (efter Augustinus, Bekännelser XIII 35)</p>
+      <p>Herre Gud, ge oss frid, ty allt har du gett oss. Ge oss vilans frid, sabbatens frid, friden utan kväll.<note type="study">Originaltext: Augustinus, Bekännelser XIII 35 (latin)<lb />Domine deus, pacem da nobis — omnia enim praestitisti nobis — pacem quietis, pacem sabbati, pacem sine vespera.<lb />Ordagrant: Herre, Gud, ge oss frid – ty allt har du skänkt oss –, vilans frid, sabbatens frid, friden utan kväll.</note></p>
+      <p type="x-rubric">En minuts stillhet.</p>
+      <p type="x-rubric">Bön</p>
+      <p>Herre, lär mig att sluta.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Lördag kväll</title>
+      <p type="x-rubric">Att komma fram</p>
+      <p>Veckan är slut. I morgon är uppståndelsens dag. Lägg av det som har varit, och vänta på morgonen.</p>
+      <p type="x-rubric">Psalm 4:8–9</p>
+      <lg><l type="x-leader">Du lägger större glädje i mitt hjärta än andra har när skörden är rik.</l><l type="x-all">I frid vill jag lägga mig ner och sova.</l><l type="x-leader">Ty du ensam, Herre,</l><l type="x-all">låter mig bo i trygghet.</l></lg>
+      <p type="x-rubric">Tillbakablick på veckan i stillhet</p>
+      <lg><l>Vad var det vackraste den här veckan?</l><l>Vad var svårt?</l><l>Vad tar jag inte med mig in i den nya veckan?</l></lg>
+      <p type="x-rubric">Tröst: Klagovisorna 3:22–23</p>
+      <p>Herrens nåd är inte slut, hans barmhärtighet upphör inte. Den är ny varje morgon, och din trofasthet är stor.</p>
+      <p type="x-rubric">Be med den tidiga kyrkan (efter Makrinas dödsbön, förkortad)</p>
+      <p>Herre, du öppnade paradiset för mannen som korsfästes bredvid dig och bad om förbarmande. Tänk också på mig i ditt rike. Förlåt mig det jag har syndat av svaghet, i ord, gärningar och tankar. Ingenting skall skilja mig från dig. Ta emot mitt liv ur din hand i din hand.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Gregorios av Nyssa, Makrinas liv, dödsbönen, andra delen (grekiska)<lb />… σύ μοι παρακατάστησον φωτεινὸν ἄγγελον τὸν χειραγωγοῦντά με πρὸς τὸν τόπον τῆς ἀναψύξεως, ὅπου «τὸ ὕδωρ τῆς ἀναπαύσεως», παρὰ τοὺς κόλπους τῶν ἁγίων πατέρων. Ὁ διακόψας τὴν φλόγα τῆς πυρίνης ῥομφαίας, καὶ ἀποδοὺς τῷ παραδείσῳ τὸν ἄνθρωπον τὸν συσταυρωθέντα σοι καὶ ὑποπεσόντα τοῖς οἰκτιρμοῖς σου, κἀμοῦ «μνήσθητι ἐν τῇ βασιλείᾳ σου», ὅτι κἀγὼ σοὶ συνεσταυρώθην, «καθηλώσασα ἐκ τοῦ φόβου σου τὰς σάρκας μου καὶ ἀπὸ τῶν κριμάτων σου φοβηθεῖσα». Μὴ διαχωρισάτω με τὸ χάσμα τὸ φοβερὸν ἀπὸ τῶν ἐκλεκτῶν σου, μηδὲ ἀντιστήτω ὁ βάσκανος τῇ ὁδῷ μου μηδὲ εὑρεθείη κατενώπιον τῶν ὀφθαλμῶν σου ἡ ἁμαρτία μου, εἴ τι σφαλεῖσα διὰ τὴν ἀσθένειαν τῆς φύσεως ἡμῶν ἐν λόγῳ ἢ ἐν ἔργῳ ἢ κατὰ διάνοιαν ἥμαρτον. Ὁ ἔχων ἐπὶ γῆς ἐξουσίαν ἀφιέναι ἁμαρτίας, «ἄνες μοι, ἵνα ἀναψύξω» καὶ εὑρεθῶ ἐνώπιόν σου «ἐν τῇ ἀπεκδύσει τοῦ σώματός» μου «μὴ ἔχουσα σπίλον ἢ ῥυτίδα» ἐν τῇ μορφῇ τῆς ψυχῆς μου, ἀλλ’ ἄμωμος καὶ ἀκηλίδωτος προσδεχθείη ἡ ψυχή μου ἐν ταῖς χερσί σου «ὡς θυμίαμα ἐνώπιόν σου».<lb />Ordagrant: … Ställ vid min sida en ljus ängel, som leder mig vid handen till vederkvickelsens plats, där ”vilans vatten” finns, i de heliga fädernas sköte. Du har klyvt det flammande svärdets låga och gett paradiset tillbaka åt människan som korsfästes med dig och överlät sig åt din barmhärtighet: ”Tänk” också på mig ”i ditt rike”. Ty också jag är korsfäst med dig, jag ”har av fruktan för dig spikat fast mitt kött och fruktat för dina domar”. Den förfärliga avgrunden skilje mig inte från dina utvalda. Avundsmannen träde inte i min väg. Min synd må inte bli funnen inför dina ögon, om jag genom vår naturs svaghet har snavat och syndat i ord, gärning eller tanke. Du har makt på jorden att förlåta synder: ”Förlåt mig, så att jag får andas ut” och bli funnen inför dig ”när jag lägger av min kropp”, ”utan fläck eller skrynkla” i min själs gestalt. Oklanderlig och fläckfri må min själ tas emot i dina händer ”som rökelse inför dig”.<lb />Ändrat i versionen ovan: ängeln, fädernas sköte, avgrunden och avundsmannen saknas. ”Ur din hand i din hand” är fritt formulerat.</note></l></lg>
+      <p type="x-rubric">Herrens bön</p>
+      <lg><l type="x-all">Fader vår, som är i himlen. Låt ditt namn bli helgat.</l><l type="x-all">Låt ditt rike komma.</l><l type="x-all">Låt din vilja ske, på jorden så som i himlen.</l><l type="x-all">Ge oss i dag vårt dagliga bröd.</l><l type="x-all">Och förlåt oss våra skulder, liksom vi har förlåtit dem som står i skuld till oss.</l><l type="x-all">Och utsätt oss inte för prövning, utan rädda oss från det onda.</l><l type="x-all">Ditt är riket, din är makten och äran i evighet. Amen.</l></lg>
+      <p type="x-rubric">Välsignelse</p>
+      <p>Herren skänke dig en stilla natt och väcke dig till uppståndelsens dag.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+</div>
+</osisText>
+</osis>

@@ -1,0 +1,357 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="swhSikuSaba" osisRefWork="Bible" xml:lang="sw">
+<header><work osisWork="swhSikuSaba"><title>Siku Saba pamoja na Kanisa la Kwanza</title></work></header>
+
+<div type="x-phos-liturgy" osisID="Woche"><title>Wiki</title>
+  <div osisID="Sonntag"><title>Jumapili – Kristo amefufuka</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Leo ni siku ya kwanza. Siku hii Mungu alianza kuumba ulimwengu. Siku hii wanawake waliliona kaburi tupu. Ndiyo sababu Wakristo wa kwanza walikusanyika Jumapili. Kabla hujafanya chochote, yote yamekwisha kutimizwa.</p>
+      <p type="x-rubric">Pumua kwa utulivu mara tatu.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Kristo amefufuka.</l><l type="x-all">Amefufuka kweli kweli.</l></lg>
+      <p type="x-rubric">Zaburi 118:14, 17, 24</p>
+      <lg><l type="x-leader">Bwana ni nguvu zangu na wimbo wangu, naye amekuwa wokovu wangu.</l><l type="x-all">Sitakufa, bali nitaishi, nami nitasimulia matendo ya Bwana.</l><l type="x-leader">Hii ndiyo siku aliyoifanya Bwana.</l><l type="x-all">Tutashangilia na kuifurahia.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Somo <reference osisRef="Luke.24.1-Luke.24.6">Luka 24:1–6</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <lg><l>Ninatafuta uzima wapi, mahali usipokuwepo?</l><l>Nini kinabadilika ikiwa Yesu yu hai leo?</l></lg>
+      <p type="x-rubric">Dakika mbili za ukimya.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Didache 9–10)</p>
+      <lg><l type="x-leader">Tunakushukuru, Baba yetu, kwa ajili ya uzima na maarifa uliyotupa kwa njia ya Yesu.</l><l type="x-all">Utukufu ni wako milele.</l></lg>
+      <lg><l type="x-leader">Wewe, Bwana wa vyote, umeviumba vyote. Unawapa wanadamu chakula na kinywaji. Lakini sisi umetupa uzima wa milele kwa njia ya Yesu.</l><l type="x-all">Utukufu ni wako milele.</l></lg>
+      <lg><l type="x-leader">Kama nafaka ilivyotawanyika juu ya vilima ikawa mkate mmoja, vivyo hivyo likusanye kanisa lako kutoka miisho ya dunia katika ufalme wako.</l><l type="x-all">Utukufu ni wako milele.</l></lg>
+      <lg><l type="x-leader">Ulikumbuke, Bwana, kanisa lako. Liokoe na kila ovu na ulikamilishe katika upendo wako.</l><l type="x-all">Neema yako na ije. Maranatha, njoo, Bwana Yesu! Amina.<note type="study">Maandishi asilia: Didache 9:3–4 na 10:3, 5–6 (Kigiriki)<lb />9,3 Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ζωῆς καὶ γνώσεως, ἧς ἐγνώρισας ἡμῖν διὰ Ἰησοῦ τοῦ παιδός σου. σοὶ ἡ δόξα εἰς τοὺς αἰῶνας. 9,4 ὥσπερ ἦν τοῦτο τὸ κλάσμα διεσκορπισμένον ἐπάνω τῶν ὀρέων καὶ συναχθὲν ἐγένετο ἕν, οὕτω συναχθήτω σου ἡ ἐκκλησία ἀπὸ τῶν περάτων τῆς γῆς εἰς τὴν σὴν βασιλείαν. ὅτι σοῦ ἐστιν ἡ δόξα καὶ ἡ δύναμις διὰ Ἰησοῦ Χριστοῦ εἰς τοὺς αἰῶνας.<lb />10,3 σύ, δέσποτα παντοκράτορ, ἔκτισας τὰ πάντα ἕνεκεν τοῦ ὀνόματός σου, τροφήν τε καὶ ποτὸν ἔδωκας τοῖς ἀνθρώποις εἰς ἀπόλαυσιν, ἵνα σοι εὐχαριστήσωσιν, ἡμῖν δὲ ἐχαρίσω πνευματικὴν τροφὴν καὶ ποτὸν καὶ ζωὴν αἰώνιον διὰ τοῦ παιδός σου. 10,5 μνήσθητι, κύριε, τῆς ἐκκλησίας σου, τοῦ ῥύσασθαι αὐτὴν ἀπὸ παντὸς πονηροῦ καὶ τελειῶσαι αὐτὴν ἐν τῇ ἀγάπῃ σου, καὶ σύναξον αὐτὴν ἀπὸ τῶν τεσσάρων ἀνέμων, τὴν ἁγιασθεῖσαν, εἰς τὴν σὴν βασιλείαν, ἣν ἡτοίμασας αὐτῇ· ὅτι σοῦ ἐστιν ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. 10,6 ἐλθέτω χάρις καὶ παρελθέτω ὁ κόσμος οὗτος. Ὡσαννὰ τῷ θεῷ Δαυείδ. εἴ τις ἅγιός ἐστιν, ἐρχέσθω· εἴ τις οὐκ ἔστι, μετανοείτω· μαρὰν ἀθά· ἀμήν.<lb />Neno kwa neno: 9:3 Tunakushukuru, Baba yetu, kwa ajili ya uzima na maarifa uliyotujulisha kwa njia ya Yesu, mtumishi wako. Utukufu ni wako milele. 9:4 Kama mkate huu uliomegwa ulivyotawanyika juu ya milima, na baada ya kukusanywa ukawa mmoja, vivyo hivyo kanisa lako likusanywe kutoka miisho ya dunia katika ufalme wako. Kwa maana utukufu na nguvu ni zako kwa njia ya Yesu Kristo milele. 10:3 Wewe, Bwana Mwenyezi, uliumba vitu vyote kwa ajili ya jina lako. Umewapa wanadamu chakula na kinywaji wavifurahie, ili wakushukuru. Lakini sisi umetukirimia chakula na kinywaji cha kiroho na uzima wa milele kwa njia ya mtumishi wako. 10:5 Ulikumbuke, Bwana, kanisa lako, ulikomboe na kila ovu na kulikamilisha katika upendo wako, ulikusanye kutoka pepo nne, likiwa limetakaswa, katika ufalme wako uliloliandalia. Kwa maana nguvu na utukufu ni vyako milele. 10:6 Neema na ije, na ulimwengu huu upite. Hosana kwa Mungu wa Daudi. Mtu akiwa mtakatifu, na aje; asipokuwa hivyo, na atubu. Maranatha. Amina.<lb />Kilichobadilishwa katika maandishi hapo juu: mpangilio umebadilishwa; "chakula na kinywaji cha kiroho" na mwaliko wa 10:6 vimeachwa, kwa sababu ni sehemu ya chakula cha Bwana.</note></l></lg>
+      <p type="x-rubric">Ukiri (kwa kufuata Kanuni ya Imani ya kale ya Roma, aina ya mwanzo ya Kanuni ya Imani ya Mitume)</p>
+      <lg><l>Namwamini Mungu Baba Mwenyezi,</l><l>na Kristo Yesu, Mwanawe wa pekee, Bwana wetu,</l><l>aliyezaliwa kwa Roho Mtakatifu na Bikira Maria,</l><l>akasulubiwa chini ya Pontio Pilato, akazikwa,</l><l>siku ya tatu akafufuka katika wafu,</l><l>akapaa mbinguni, ameketi mkono wa kuume wa Baba.</l><l>Kutoka huko atakuja kuwahukumu walio hai na waliokufa.</l><l>Na Roho Mtakatifu, Kanisa takatifu,</l><l>ondoleo la dhambi, ufufuo wa mwili. Amina.<note type="study">Maandishi asilia: Kanuni ya Imani ya kale ya Roma kwa mujibu wa Rufino (Kilatini)<lb />Credo in deum patrem omnipotentem; et in Christum Iesum filium eius unicum, dominum nostrum, qui natus est de Spiritu sancto et Maria virgine, qui sub Pontio Pilato crucifixus est et sepultus, tertia die resurrexit a mortuis, ascendit in caelos, sedet ad dexteram patris, unde venturus est iudicare vivos et mortuos; et in Spiritum sanctum, sanctam ecclesiam, remissionem peccatorum, carnis resurrectionem.<lb />Neno kwa neno: kama hapo juu. Baadhi ya machapisho yanasoma "ex Maria virgine" (kutoka kwa Bikira Maria) badala ya "et". Neno "Amina" limeongezwa.</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Mshukuru Mungu kwa mambo matatu ya wiki iliyopita. Omba kwa ajili ya kanisa lako na kwa ajili ya wote wanaoeneza Injili leo.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka (kwa kufuata Waebrania 13:20–21)</p>
+      <p>Mungu wa amani alimrudisha Bwana wetu Yesu kutoka kwa wafu. Na atuandae kwa kila jambo jema na kutenda ndani yetu yale yanayompendeza.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+  </div>
+  <div osisID="Montag"><title>Jumatatu – Mungu anaumba na kufinyanga</title>
+    <div osisID="Morgens"><title>Jumatatu asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Wiki mpya inaanza. Labda orodha ndefu inakusubiri tayari. Kabla hujaanza kazi, kumbuka: Mungu amekuwa akifanya kazi muda mrefu zaidi. Na wewe mwenyewe ni kazi yake.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Bwana, uifungue midomo yangu.</l><l type="x-all">Na kinywa changu kitazitangaza sifa zako.</l></lg>
+      <p type="x-rubric">Zaburi 90:14, 17</p>
+      <lg><l type="x-leader">Utushibishe asubuhi kwa fadhili zako.</l><l type="x-all">Ndipo tutashangilia na kufurahi siku zetu zote.</l><l type="x-leader">Neema ya Bwana, Mungu wetu, iwe juu yetu.</l><l type="x-all">Naam, uithibitishe kazi ya mikono yetu!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Somo <reference osisRef="Eph.2.8-Eph.2.10">Waefeso 2:8–10</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Leo ninataka kuthibitisha nini? Nimekwisha kupewa nini?</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Kanuni za Mitume VIII 38)</p>
+      <p>Mungu, hakuna aliye kama wewe, wala hupungukiwi na kitu. Umelipa jua mchana, na mwezi na nyota usiku. Utuangalie kwa wema na upokee shukrani zetu za asubuhi. Kwa njia ya Kristo umetupa uzima. Kwa njia yake utupe pia uzima wa milele.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Kanuni za Mitume VIII 38 (Kigiriki)<lb />Ὁ Θεὸς τῶν πνευμάτων καὶ πάσης σαρκός, ὁ ἀσύγκριτος καὶ ἀπροσδεής, ὁ δοὺς τὸν ἥλιον εἰς ἐξουσίαν τῆς ἡμέρας, τὴν δὲ σελήνην καὶ τὰ ἄστρα εἰς ἐξουσίαν τῆς νυκτός· αὐτὸς καὶ νῦν ἔπιδε ἐφ’ ἡμᾶς εὐμενέσιν ὀφθαλμοῖς καὶ πρόσδεξαι τὰς ἑωθινὰς ἡμῶν εὐχαριστίας καὶ ἐλέησον ἡμᾶς· οὐ γὰρ διεπετάσαμεν τὰς χεῖρας ἡμῶν πρὸς θεὸν ἀλλότριον· οὐ γὰρ ἔστιν ἐν ἡμῖν θεὸς πρόσφατος, ἀλλὰ σὺ ὁ αἰώνιος καὶ ἀτελεύτητος· ὁ τὸ εἶναι ἡμῖν διὰ Χριστοῦ παρασχόμενος καὶ τὸ εὖ εἶναι δι’ αὐτοῦ δωρησάμενος, αὐτὸς ἡμᾶς δι’ αὐτοῦ καταξίωσον καὶ τῆς αἰωνίου ζωῆς, δι’ οὗ σοὶ δόξα, τιμὴ καὶ σέβας ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb />Neno kwa neno: Mungu wa roho na wa wote wenye mwili, usiye na kifani wala mahitaji, uliyelipa jua kutawala mchana, na mwezi na nyota kutawala usiku: utuangalie hata sasa kwa macho ya wema, upokee shukrani zetu za asubuhi na utuhurumie. Kwa maana hatukunyosha mikono yetu kwa mungu mgeni. Kwa maana kati yetu hakuna mungu mpya, ila wewe, wa milele usiye na mwisho. Kwa njia ya Kristo umetupa kuwepo, na kwa njia yake umetukirimia hali njema; kwa njia yake utustahilishe pia uzima wa milele. Kwa njia yake utukufu, heshima na ibada viwe kwako katika Roho Mtakatifu milele. Amina.<lb />Kilichobadilishwa katika maandishi hapo juu: yamefupishwa; sentensi kuhusu mungu mgeni imeachwa.</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Mweleze Mungu kazi za siku hii. Omba kwa ajili ya watu unaofanya kazi pamoja nao.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Ingia katika siku hii kama kazi ya Mungu, si kama kazi yako mwenyewe. Bwana aithibitishe kazi ya mikono yako.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Jumatatu mchana</title>
+      <p type="x-rubric">Weka chini kile ulichoshika mkononi.</p>
+      <p type="x-phos-reading" subType="x-psalm">Neno la Biblia <reference osisRef="Ps.100.3">Zaburi 100:3</reference></p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Ireneo, Dhidi ya Uzushi IV 39:2)</p>
+      <p>Si wewe unayemfanya Mungu; Mungu ndiye anayekufanya wewe. Ikiwa wewe ni kazi yake, basi ungojee mkono wa fundi wako. Yeye hufanya kila jambo kwa wakati wake. Mpe moyo laini unaoweza kufinyangwa.<note type="study">Maandishi asilia: Ireneo, Dhidi ya Uzushi IV 39:2 (Kilatini)<lb />Non enim tu Deum facis, sed Deus te facit. Si ergo opera Dei es, manum artificis tui expecta, opportune omnia facientem: opportune autem, quantum ad te attinet, qui efficeris. Praesta autem ei cor tuum molle et tractabile, et custodi figuram, qua te figuravit artifex, habens in temetipso humorem, ne induratus amittas vestigia digitorum ejus.<lb />Neno kwa neno: Kwa maana si wewe unayemfanya Mungu, bali Mungu ndiye anayekufanya wewe. Basi ikiwa wewe ni kazi ya Mungu, ungojee mkono wa fundi wako, unaofanya kila jambo kwa wakati unaofaa: kwa wakati unaofaa kwako wewe unayefanywa. Mpe moyo wako ukiwa laini na mtiifu, ukaihifadhi sura ambayo fundi amekufinyanga nayo. Ihifadhi unyevu ndani yako, usije ukawa mgumu na kupoteza alama za vidole vyake.<lb />Maelezo: Ireneo aliandika kwa Kigiriki. Kitabu chote kimehifadhiwa tu katika tafsiri ya kale ya Kilatini.</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya, mikono ikiwa wazi.</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, pale nilipokuwa mgumu leo, unifanye laini. Endelea kunifinyanga.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Jumatatu jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Kazi inapumzika, hata kama si yote yamekamilika. Unaruhusiwa kuacha. Mungu haachi kukutunza.</p>
+      <p type="x-rubric">Zaburi 121:1–4</p>
+      <lg><l type="x-leader">Nitayainua macho yangu niitazame milima. Msaada wangu utatoka wapi?</l><l type="x-all">Msaada wangu u katika Bwana, aliyezifanya mbingu na nchi.</l><l type="x-leader">Hatauacha mguu wako uteleze; yeye akulindaye hatasinzia.</l><l type="x-all">Tazama, mlinzi wa Israeli hatasinzia wala hatalala usingizi.</l></lg>
+      <p type="x-rubric">Kutafakari kwa ukimya</p>
+      <lg><l>Nini kimefanikiwa leo? Ninashukuru kwa ajili ya nini?</l><l>Nini kimebaki bila kufanywa? Ninamkabidhi Mungu.</l><l>Nimekosa wapi? Ninamwambia waziwazi.</l></lg>
+      <p type="x-rubric">Faraja: 1 Yohana 1:9</p>
+      <p>Tukiziungama dhambi zetu, Mungu ni mwaminifu na wa haki. Hutusamehe dhambi zetu na kutusafisha na udhalimu wote.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Kanuni za Mitume VIII 37)</p>
+      <p>Mungu, umeufanya mchana kwa ajili ya kazi nuruni, na usiku uwe pumziko kwetu sisi wanadamu dhaifu. Mchana ni wako, na usiku ni wako. Umetuongoza katika siku hii. Utulinde kwa njia ya Kristo. Utupe jioni tulivu, usiku usio na dhambi, na uzima wa milele.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Kanuni za Mitume VIII 37 (Kigiriki)<lb />Ὁ ἄναρχος Θεὸς καὶ ἀτελεύτητος, ὁ τῶν ὅλων ποιητὴς διὰ Χριστοῦ καὶ κηδεμών, πρὸ δὲ πάντων αὐτοῦ Θεὸς καὶ Πατήρ, ὁ τοῦ Πνεύματος Κύριος καὶ τῶν νοητῶν καὶ αἰσθητῶν βασιλεύς, ὁ ποιήσας ἡμέραν πρὸς ἔργα φωτὸς καὶ νύκτα εἰς ἀνάπαυσιν τῆς ἀσθενείας ἡμῶν· «Σὴ γάρ ἐστιν ἡ ἡμέρα καὶ σή ἐστιν ἡ νύξ, σὺ κατηρτίσω φαῦσιν καὶ ἥλιον». Αὐτὸς καὶ νῦν, δέσποτα φιλάνθρωπε καὶ πανάγαθε, εὐμενῶς πρόσδεξαι τὴν ἑσπερινὴν εὐχαριστίαν ἡμῶν ταύτην. Ὁ διαγαγὼν ἡμᾶς τὸ μῆκος τῆς ἡμέρας καὶ ἀγαγὼν ἐπὶ τὰς ἀρχὰς τῆς νυκτός, φύλαξον ἡμᾶς διὰ τοῦ Χριστοῦ σου· εἰρηνικὴν παράσχου τὴν ἑσπέραν καὶ τὴν νύκτα ἀναμάρτητον καὶ ἀφαντασίαστον καὶ καταξίωσον ἡμᾶς τῆς αἰωνίου ζωῆς διὰ τοῦ Χριστοῦ σου, δι’ οὗ σοι δόξα, τιμὴ καὶ κράτος ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb />Neno kwa neno: Mungu usiye na mwanzo wala mwisho, Muumba wa vitu vyote kwa njia ya Kristo na mtunzaji wake, lakini zaidi ya yote Mungu wake na Baba yake, Bwana wa Roho na Mfalme wa yaliyo ya kiroho na yanayoonekana, uliyeufanya mchana kwa ajili ya kazi za nuru na usiku kwa kuburudisha udhaifu wetu: "Mchana ni wako, na usiku ni wako; wewe umeiandaa nuru na jua." Hata sasa, Bwana mpenda wanadamu na mwema kabisa, uipokee kwa neema shukrani yetu hii ya jioni. Umetuongoza katika urefu wa mchana na kutufikisha mwanzo wa usiku: utulinde kwa njia ya Kristo wako. Utujalie jioni ya amani na usiku usio na dhambi wala maono ya udanganyifu, na utustahilishe uzima wa milele kwa njia ya Kristo wako. Kwa njia yake utukufu, heshima na nguvu viwe kwako katika Roho Mtakatifu milele. Amina.<lb />Kilichobadilishwa katika maandishi hapo juu: maneno marefu ya mwanzo na ombi la kupokea shukrani yamefupishwa.</note></l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Bwana akulinde na mabaya yote. Na aulinde uhai wako, tangu sasa na hata milele.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+  <div osisID="Dienstag"><title>Jumanne – Mungu ananitafuta</title>
+    <div osisID="Morgens"><title>Jumanne asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Siku nyingine huanza kwa wasiwasi. Augustino alilijua hilo. Alitafuta kwa muda mrefu, mpaka akatambua: Mungu alikuwa akimtafuta tangu zamani. Asubuhi hii huhitaji kumwita Mungu aje. Yupo hapa.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Bwana, nauutafuta uso wako.</l><l type="x-all">Usinifiche uso wako.</l></lg>
+      <p type="x-rubric">Zaburi 63:1–3</p>
+      <lg><l type="x-leader">Ee Mungu, wewe ni Mungu wangu, nakutafuta.</l><l type="x-all">Nafsi yangu inakuonea kiu kama nchi kavu isiyo na maji.</l><l type="x-leader">Fadhili zako ni bora kuliko uhai.</l><l type="x-all">Midomo yangu itakusifu.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Somo <reference osisRef="Luke.15.3-Luke.15.7">Luka 15:3–7</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Ninatafuta pumziko wapi? Ninakubali kupatikana wapi?</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Augustino, Maungamo I 1)</p>
+      <p>U mkuu, Ee Bwana, na wastahili kusifiwa sana. Mwanadamu anataka kukusifu, sehemu ndogo ya uumbaji wako, anayebeba hali yake ya kufa na dhambi yake. Wewe mwenyewe unaamsha ndani yake furaha ya kukusifu. Kwa maana umetuumba kwa ajili yako, na moyo wetu hauna utulivu mpaka upate pumziko ndani yako.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Augustino, Maungamo I 1 (Kilatini)<lb />Magnus es, domine, et laudabilis valde: magna virtus tua, et sapientiae tuae non est numerus. et laudare te vult homo, aliqua portio creaturae tuae, et homo circumferens mortalitatem suam, circumferens testimonium peccati sui et testimonium, quia superbis resistis: et tamen laudare te vult homo, aliqua portio creaturae tuae. tu excitas, ut laudare te delectet, quia fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te.<lb />Neno kwa neno: U mkuu, Ee Bwana, na wastahili sifa nyingi. Nguvu zako ni kuu, na hekima yako haihesabiki. Na mwanadamu anataka kukusifu, sehemu fulani ya uumbaji wako, mwanadamu anayebeba kila mahali hali yake ya kufa, anayebeba ushuhuda wa dhambi yake na ushuhuda kwamba unawapinga wenye kiburi. Hata hivyo mwanadamu anataka kukusifu, sehemu fulani ya uumbaji wako. Wewe unamwamsha, ili afurahi kukusifu. Kwa maana umetufanya tuelekee kwako, na moyo wetu hauna utulivu mpaka upumzike ndani yako.<lb />Kilichobadilishwa katika maandishi hapo juu: yamefupishwa; ushuhuda dhidi ya wenye kiburi umeachwa. Neno "Amina" limeongezwa.</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Mwambie Mungu kinachokufanya ukose utulivu. Omba kwa ajili ya mtu ambaye bado hamjui.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Mchungaji mwema anakutangulia na kukufuata. Moyo wako na upate pumziko kwake.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Jumanne mchana</title>
+      <p type="x-rubric">Pumua nje. Acha mabega yashuke.</p>
+      <p type="x-rubric">Zaburi 62:5–6</p>
+      <p>Nafsi yangu, nyamaza mbele za Mungu; tumaini langu latoka kwake. Yeye ni mwamba wangu, msaada wangu na ngome yangu.</p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Augustino, Maungamo X 29)</p>
+      <p>Tumaini langu lote ni rehema yako kuu. Nipe unachokiagiza, kisha uagize unachotaka.<note type="study">Maandishi asilia: Augustino, Maungamo X 29 (Kilatini)<lb />Et tota spes mea non nisi in magna misericordia tua. da quod iubes et iube quod vis.<lb />Neno kwa neno: Na tumaini langu lote linategemea tu rehema yako kuu. Nipe unachokiamuru, na uamuru unachotaka.</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya.</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, kile unachotaka kwangu leo, unipe pia.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Jumanne jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Siku ilijaa sauti. Sasa kunakuwa kimya zaidi. Sauti moja inabaki, inayokuita kwa jina lako.</p>
+      <p type="x-rubric">Zaburi 139:1–3, 23–24</p>
+      <lg><l type="x-leader">Bwana, umenichunguza na kunijua.</l><l type="x-all">Nikiketi au nikisimama, wewe unajua.</l><l type="x-leader">Unichunguze, Ee Mungu, uujue moyo wangu.</l><l type="x-all">Uone kama niko katika njia mbaya, ukaniongoze katika njia ya milele.</l></lg>
+      <p type="x-rubric">Kutafakari kwa ukimya</p>
+      <lg><l>Mungu alikuwa karibu nami wapi leo?</l><l>Nimempita wapi bila kumwona?</l><l>Anisamehe nini?</l></lg>
+      <p type="x-rubric">Faraja: Isaya 43:1</p>
+      <p>Usiogope, kwa maana nimekukomboa. Nimekuita kwa jina lako, wewe ni wangu.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Augustino, Maungamo X 27)</p>
+      <p>Nimekupenda kwa kuchelewa, ewe uzuri wa kale na mpya, nimekupenda kwa kuchelewa. Ulikuwa ndani yangu, nami nilikuwa nje nikakutafuta huko. Ulikuwa pamoja nami, lakini mimi sikuwa pamoja nawe. Uliita na kuuvunja uziwi wangu. Uling'aa na kuufukuza upofu wangu. Ulinigusa, nami natamani amani yako.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Augustino, Maungamo X 27 (Kilatini)<lb />Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi! et ecce intus eras et ego foris, et ibi te quaerebam, et in ista formosa, quae fecisti, deformis inruebam. mecum eras, et tecum non eram. ea me tenebant longe a te, quae si in te non essent, non essent. vocasti et clamasti et rupisti surditatem meam: coruscasti, splenduisti et fugasti caecitatem meam: fragrasti, et duxi spiritum, et anhelo tibi, gustavi et esurio et sitio, tetigisti me, et exarsi in pacem tuam.<lb />Neno kwa neno: Nimekupenda kwa kuchelewa, uzuri wa kale na mpya, nimekupenda kwa kuchelewa! Na tazama, ulikuwa ndani nami nilikuwa nje, na huko nilikutafuta, na juu ya vitu vizuri ulivyoviumba nilijitupa, mimi niliyeharibika sura. Ulikuwa pamoja nami, nami sikuwa pamoja nawe. Vitu vilinizuia mbali nawe, ambavyo visingekuwepo kama visingekuwa ndani yako. Uliita na kupiga kelele na kuupasua uziwi wangu. Ulimeta, uling'aa na kuufukuza upofu wangu. Ulinukia, nikavuta pumzi, na sasa ninakuonea shauku. Nilionja, na sasa nina njaa na kiu. Ulinigusa, nami nikawaka kwa ajili ya amani yako.<lb />Kilichobadilishwa katika maandishi hapo juu: sentensi kuhusu vitu vizuri, harufu nzuri na ladha zimeachwa. Neno "Amina" limeongezwa.</note></l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Bwana amekutafuta na kukupata. Lala usingizi katika amani yake.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+  <div osisID="Mittwoch"><title>Jumatano – Kuwaombea wengine</title>
+    <div osisID="Morgens"><title>Jumatano asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Katikati ya wiki. Leo macho yanaelekea mbali nawe. Moja ya sala za kale kabisa za Kikristo baada ya Agano Jipya ni maombezi marefu kutoka Roma. Unajiunga nayo.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Bwana, usikie sala yangu.</l><l type="x-all">Kilio changu na kikufikie.</l></lg>
+      <p type="x-rubric">Zaburi 67:1–3</p>
+      <lg><l type="x-leader">Mungu atufadhili na kutubariki.</l><l type="x-all">Atuangazie uso wake.</l><l type="x-leader">Ili njia yako ijulikane duniani, na wokovu wako kati ya mataifa yote.</l><l type="x-all">Mataifa na wakushukuru, Ee Mungu, mataifa yote na wakushukuru.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Somo <reference osisRef="1Tim.2.1-1Tim.2.6">1 Timotheo 2:1–6</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Nani anahitaji maombi yangu leo? Acha nyuso zije akilini bila kuzitafuta.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Waraka wa 1 wa Klementi 59)</p>
+      <lg><l type="x-leader">Bwana, kwa njia ya Yesu Kristo umetuita kutoka gizani tuingie nuruni. Umeyafungua macho ya mioyo yetu, ili tukujue.</l><l type="x-all">Tunakuomba, uwe msaada wetu.</l></lg>
+      <lg><l type="x-leader">Uwaokoe walio katika shida. Uwainue walioanguka.</l><l type="x-all">Tunakuomba, uwe msaada wetu.</l></lg>
+      <lg><l type="x-leader">Ujionyeshe kwa wanaokuomba. Uwaponye wagonjwa. Uwarudishe waliopotea.</l><l type="x-all">Tunakuomba, uwe msaada wetu.</l></lg>
+      <lg><l type="x-leader">Uwashibishe wenye njaa. Uwaweke huru wafungwa. Uwafariji waliokata tamaa.</l><l type="x-all">Mataifa yote yajue: Wewe peke yako ndiwe Mungu, na Yesu Kristo ni Mwana wako. Amina.<note type="study">Maandishi asilia: Waraka wa 1 wa Klementi 59:2–4, sehemu (Kigiriki)<lb />59,2 … διὰ τοῦ ἠγαπημένου παιδὸς αὐτοῦ Ἰησοῦ Χριστοῦ, δι’ οὗ ἐκάλεσεν ἡμᾶς ἀπὸ σκότους εἰς φῶς, ἀπὸ ἀγνωσίας εἰς ἐπίγνωσιν δόξης ὀνόματος αὐτοῦ, 59,3 … ἐλπίζειν ἐπὶ τὸ ἀρχεγόνον πάσης κτίσεως ὄνομά σου, ἀνοίξας τοὺς ὀφθαλμοὺς τῆς καρδίας ἡμῶν εἰς τὸ γινώσκειν σε …<lb />59,4 ἀξιοῦμέν σε, δέσποτα, βοηθὸν γενέσθαι καὶ ἀντιλήπτορα ἡμῶν. τοὺς ἐν θλίψει ἡμῶν σῶσον, τοὺς ταπεινοὺς ἐλέησον, τοὺς πεπτωκότας ἔγειρον, τοῖς δεομένοις ἐπιφάνηθι, τοὺς ἀσθενεῖς ἴασαι, τοὺς πλανωμένους τοῦ λαοῦ σου ἐπίστρεψον· χόρτασον τοὺς πεινῶντας, λύτρωσαι τοὺς δεσμίους ἡμῶν, ἐξανάστησον τοὺς ἀσθενοῦντας, παρακάλεσον τοὺς ὀλιγοψυχοῦντας· γνώτωσάν σε ἅπαντα τὰ ἔθνη, ὅτι σὺ εἶ ὁ θεὸς μόνος καὶ Ἰησοῦς Χριστὸς ὁ παῖς σου καὶ ἡμεῖς λαός σου καὶ πρόβατα τῆς νομῆς σου.<lb />Neno kwa neno: 59:2 … kwa njia ya mtumishi wake mpendwa Yesu Kristo, ambaye kwa yeye alituita kutoka gizani kwenda nuruni, kutoka ujinga kwenda kwenye kuujua utukufu wa jina lake, 59:3 … kulitumainia jina lako, chanzo cha uumbaji wote. Umeyafungua macho ya mioyo yetu ili tukujue … 59:4 Tunakuomba, Bwana, uwe msaidizi na mlinzi wetu. Uwaokoe walio katika dhiki kati yetu; uwahurumie wanyonge; uwainue walioanguka; ujionyeshe kwa wanaoomba; uwaponye wagonjwa; uwarudishe waliopotea wa watu wako. Uwashibishe wenye njaa, uwakomboe wafungwa wetu, uwainue walio dhaifu, uwafariji waliovunjika moyo. Mataifa yote na yakujue, kwamba wewe peke yako ndiwe Mungu, na Yesu Kristo ni mtumishi wako, na sisi ni watu wako na kondoo wa malisho yako.<lb />Kilichobadilishwa katika maandishi hapo juu: itikio linalorudiwa "uwe msaada wetu" limetokana na sentensi ya kwanza ya 59:4. Neno la Kigiriki pais lina maana ya mtumishi au mtoto; hapo juu limeandikwa "Mwana".</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Taja watu watatu kwa majina. Omba kwa ajili ya Wakristo wanaoteswa.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Mungu akubariki na akufanye leo kuwa baraka kwa mtu fulani.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Jumatano mchana</title>
+      <p type="x-rubric">Tazama kando yako. Nani yuko karibu nawe sasa hivi?</p>
+      <p type="x-phos-reading" subType="x-nt">Neno la Biblia <reference osisRef="Gal.6.2">Wagalatia 6:2</reference></p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Waraka wa 1 wa Klementi 59)</p>
+      <p>Msaidizi katika hatari, Mwokozi wa wasio na tumaini, wewe unaona yale wanayofanya wanadamu.<note type="study">Maandishi asilia: Waraka wa 1 wa Klementi 59:3, sehemu (Kigiriki)<lb />… τὸν ἐπόπτην ἀνθρωπίνων ἔργων, τὸν τῶν κινδυνευόντων βοηθόν, τὸν τῶν ἀπηλπισμένων σωτῆρα …<lb />Neno kwa neno: … yeye anayezitazama kazi za wanadamu, msaidizi wa walio hatarini, mwokozi wa wasio na tumaini …</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya. Mfikirie mtu anayepitia wakati mgumu leo.</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, uwe pamoja naye. Na ikiwa naweza kusaidia, unionyeshe jinsi gani.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Jumatano jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Leo umewafikiria wengine. Sasa unaruhusiwa kuwaachilia. Wewe si mwokozi wao. Wanaye mmoja.</p>
+      <p type="x-rubric">Zaburi 130:1–5</p>
+      <lg><l type="x-leader">Kutoka vilindini nakulilia, Ee Bwana.</l><l type="x-all">Bwana, uisikie sauti yangu.</l><l type="x-leader">Kama ungehesabu maovu, Bwana, ni nani angesimama?</l><l type="x-all">Lakini kwako kuna msamaha. Namngoja Bwana na kulitumainia neno lake.</l></lg>
+      <p type="x-rubric">Kutafakari kwa ukimya</p>
+      <lg><l>Nani amenitendea mema leo?</l><l>Nani bado ninamdai deni la upendo?</l><l>Ninahitaji amani na nani?</l></lg>
+      <p type="x-rubric">Faraja: Wakolosai 2:14</p>
+      <p>Mungu ameifuta hati ya deni iliyotushitaki na kuipigilia msalabani.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata Waraka wa 1 wa Klementi 60)</p>
+      <p>Mungu wa rehema, utusamehe tuliyoyakosea na tuliyoyaacha bila kuyafanya. Usituhesabie dhambi zetu, bali utusafishe kwa kweli yako. Uziongoze hatua zetu, ili tufanye yaliyo mema na yanayokupendeza. Uangazishe uso wako juu yetu na utulinde kwa mkono wako wenye nguvu. Utupe sisi na wote wanaokaa duniani umoja na amani.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Waraka wa 1 wa Klementi 60:1–4, sehemu (Kigiriki)<lb />60,1 … ἐλεῆμον καὶ οἰκτίρμον, ἄφες ἡμῖν τὰς ἀνομίας ἡμῶν καὶ τὰς ἀδικίας καὶ τὰ παραπτώματα καὶ πλημμελείας. 60,2 μὴ λογίσῃ πᾶσαν ἁμαρτίαν δούλων σου καὶ παιδισκῶν, ἀλλὰ καθάρισον ἡμᾶς τὸν καθαρισμὸν τῆς σῆς ἀληθείας, καὶ κατεύθυνον τὰ διαβήματα ἡμῶν ἐν ὁσιότητι καρδίας πορεύεσθαι καὶ ποιεῖν τὰ καλὰ καὶ εὐάρεστα ἐνώπιόν σου καὶ ἐνώπιον τῶν ἀρχόντων ἡμῶν. 60,3 ναί, δέσποτα, ἐπίφανον τὸ πρόσωπόν σου ἐφ’ ἡμᾶς εἰς ἀγαθὰ ἐν εἰρήνῃ, εἰς τὸ σκεπασθῆναι ἡμᾶς τῇ χειρί σου τῇ κραταιᾷ καὶ ῥυσθῆναι ἀπὸ πάσης ἁμαρτίας τῷ βραχίονί σου τῷ ὑψηλῷ, καὶ ῥῦσαι ἡμᾶς ἀπὸ τῶν μισούντων ἡμᾶς ἀδίκως. 60,4 δὸς ὁμόνοιαν καὶ εἰρήνην ἡμῖν τε καὶ πᾶσιν τοῖς κατοικοῦσιν τὴν γῆν …<lb />Neno kwa neno: 60:1 … wewe mwenye rehema na huruma, utusamehe uasi wetu na udhalimu wetu, makosa yetu na kasoro zetu. 60:2 Usihesabu dhambi yoyote ya watumishi wako wa kiume na wa kike, bali utusafishe kwa utakaso wa kweli yako. Uziongoze hatua zetu, ili tutembee katika utakatifu wa moyo na kufanya yaliyo mema na yanayopendeza mbele zako na mbele ya wanaotutawala. 60:3 Naam, Bwana, uangazishe uso wako juu yetu kwa mema katika amani, ili tukingwe na mkono wako wenye nguvu na kuokolewa na kila dhambi kwa mkono wako ulioinuliwa. Na utuokoe na wale wanaotuchukia bila haki. 60:4 Utupe umoja na amani sisi na wote wanaokaa duniani …<lb />Kilichobadilishwa katika maandishi hapo juu: kutajwa kwa watawala na ombi la kuokolewa na wanaochukia vimeachwa.</note></l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Bwana akuangazie uso wake, wewe na wote uliowaombea.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+  <div osisID="Donnerstag"><title>Alhamisi – Kuamini kwa ujasiri</title>
+    <div osisID="Morgens"><title>Alhamisi asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Polikarpo alikuwa mzee aliposhitakiwa mahakamani. Alitakiwa amkane Kristo, lakini akadumu naye. Sala yake ya mwisho ilikuwa shukrani. Huenda siku yako itadai kidogo zaidi. Lakini una Bwana yule yule.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Bwana ni nuru yangu na wokovu wangu.</l><l type="x-all">Nimwogope nani?</l></lg>
+      <p type="x-rubric">Zaburi 27:1, 13–14</p>
+      <lg><l type="x-leader">Bwana ni ngome ya uzima wangu.</l><l type="x-all">Nimhofu nani?</l><l type="x-leader">Naamini kwamba nitauona wema wa Bwana katika nchi ya walio hai.</l><l type="x-all">Umngoje Bwana, uwe hodari, moyo wako upate ujasiri!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Somo <reference osisRef="Rom.8.31-Rom.8.39">Warumi 8:31–39</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Leo ninaogopa nini? Neno la Mungu linasema nini juu ya hilo?</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata sala ya Polikarpo, Kifo cha Kishahidi cha Polikarpo 14)</p>
+      <p>Bwana, Mungu Mwenyezi, Baba wa Mwanao mpendwa Yesu Kristo, ambaye kwa yeye tunakujua: Nakusifu kwa ajili ya siku hii na saa hii. Unatimiza unachoahidi, wewe Mungu wa kweli. Unipokee leo, pamoja na yote niliyo. Kwa ajili ya yote nakusifu, kwa njia ya Yesu Kristo, Kuhani Mkuu wa milele. Utukufu ni wako pamoja naye na Roho Mtakatifu, sasa na hata milele.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Kifo cha Kishahidi cha Polikarpo 14 (Kigiriki)<lb />14,1 … Κύριε ὁ θεὸς ὁ παντοκράτωρ, ὁ τοῦ ἀγαπητοῦ καὶ εὐλογητοῦ παιδός σου Ἰησοῦ Χριστοῦ πατήρ, δι’ οὗ τὴν περὶ σοῦ ἐπίγνωσιν εἰλήφαμεν, ὁ θεὸς ἀγγέλων καὶ δυνάμεων καὶ πάσης τῆς κτίσεως παντός τε τοῦ γένους τῶν δικαίων, οἳ ζῶσιν ἐνώπιόν σου· 14,2 εὐλογῶ σε, ὅτι ἠξίωσάς με τῆς ἡμέρας καὶ ὥρας ταύτης, τοῦ λαβεῖν με μέρος ἐν ἀριθμῷ τῶν μαρτύρων ἐν τῷ ποτηρίῳ τοῦ Χριστοῦ σου εἰς ἀνάστασιν ζωῆς αἰωνίου ψυχῆς τε καὶ σώματος ἐν ἀφθαρσίᾳ πνεύματος ἁγίου· ἐν οἷς προσδεχθείην ἐνώπιόν σου σήμερον ἐν θυσίᾳ πίονι καὶ προσδεκτῇ, καθὼς προητοίμασας καὶ προεφανέρωσας καὶ ἐπλήρωσας, ὁ ἀψευδὴς καὶ ἀληθινὸς θεός. 14,3 διὰ τοῦτο καὶ περὶ πάντων σὲ αἰνῶ, σὲ εὐλογῶ, σὲ δοξάζω διὰ τοῦ αἰωνίου καὶ ἐπουρανίου ἀρχιερέως Ἰησοῦ Χριστοῦ, ἀγαπητοῦ σου παιδός, δι’ οὗ σοὶ σὺν αὐτῷ καὶ πνεύματι ἁγίῳ δόξα καὶ νῦν καὶ εἰς τοὺς μέλλοντας αἰῶνας. ἀμήν.<lb />Neno kwa neno: 14:1 Bwana, Mungu Mwenyezi, Baba wa mtumishi wako mpendwa na mbarikiwa Yesu Kristo, ambaye kwa yeye tumepokea kukujua, Mungu wa malaika na mamlaka na wa uumbaji wote na wa kizazi chote cha wenye haki wanaoishi mbele zako: 14:2 Nakubariki kwa kuwa umenistahilisha siku hii na saa hii, kupata sehemu katika hesabu ya mashahidi katika kikombe cha Kristo wako, kwa ufufuo wa uzima wa milele wa roho na mwili katika kutoharibika kwa Roho Mtakatifu. Kati yao nipokewe mbele zako leo kama dhabihu nono na yenye kukubalika, kama ulivyoandaa, ukafunua mapema na kutimiza, wewe Mungu usiye na udanganyifu na wa kweli. 14:3 Kwa hiyo nakusifu pia kwa ajili ya yote, nakubariki, nakutukuza kwa njia ya Kuhani Mkuu wa milele na wa mbinguni Yesu Kristo, mtumishi wako mpendwa. Kwa njia yake utukufu uwe kwako pamoja naye na Roho Mtakatifu sasa na katika nyakati zijazo. Amina.<lb />Kilichobadilishwa katika maandishi hapo juu: Polikarpo anaomba muda mfupi kabla ya kuuawa. Mashahidi, kikombe na dhabihu vimeachwa hapo juu, ili sala ifae siku ya kawaida.</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Omba ujasiri kwa ajili ya mazungumzo fulani. Omba kwa ajili ya Wakristo wanaoteseka kwa ajili ya imani yao.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Uwe hodari na moyo wa ushujaa. Bwana, Mungu wako, yu pamoja nawe kila uendako.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Alhamisi mchana</title>
+      <p type="x-rubric">Simama wima, miguu yote miwili imara ardhini.</p>
+      <p type="x-phos-reading" subType="x-nt">Neno la Biblia <reference osisRef="1Pet.3.15">1 Petro 3:15</reference></p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (Polikarpo mahakamani, kwa kufuata Kifo cha Kishahidi cha Polikarpo 9)</p>
+      <p>Miaka themanini na sita nimemtumikia, wala hajanitendea ubaya kamwe. Ningewezaje kumkufuru Mfalme wangu aliyeniokoa?<note type="study">Maandishi asilia: Kifo cha Kishahidi cha Polikarpo 9:3, sehemu (Kigiriki)<lb />Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ, καὶ οὐδέν με ἠδίκησεν· καὶ πῶς δύναμαι βλασφημῆσαι τὸν βασιλέα μου τὸν σώσαντά με;<lb />Neno kwa neno: Miaka themanini na sita ninamtumikia, wala hajanitendea ubaya wowote. Basi nawezaje kumkufuru Mfalme wangu aliyeniokoa?</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya. Kristo amekuwa mwaminifu kwako wapi?</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, wewe ni mwaminifu kwangu. Unifanye mwaminifu katika yale yanayokuja sasa.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Alhamisi jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Giza linaingia. Wakati huu Wakristo wa kwanza waliingiza taa na kumshukuru Mungu kwa ajili ya Kristo, nuru isiyozimika.</p>
+      <p type="x-rubric">Ukipenda, washa mshumaa.</p>
+      <p type="x-rubric">Zaburi 18:28, 30</p>
+      <lg><l type="x-leader">Naam, Bwana, wewe unaiwasha taa yangu.</l><l type="x-all">Mungu wangu huliangaza giza langu.</l><l type="x-leader">Njia ya Mungu ni kamilifu; neno lake husimama katika kila jaribu.</l><l type="x-all">Yeye ni ngao kwa wote wanaomkimbilia.</l></lg>
+      <p type="x-rubric">Kutafakari kwa ukimya</p>
+      <lg><l>Nilikuwa jasiri wapi leo?</l><l>Nilinyamaza wapi, ingawa nilipaswa kusema?</l><l>Mungu anisamehe nini?</l></lg>
+      <p type="x-rubric">Faraja: 2 Timotheo 1:7</p>
+      <p>Mungu hakutupa roho ya woga, bali ya nguvu, ya upendo na ya kiasi.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata shukrani ya taa katika Mapokeo ya Mitume)</p>
+      <p>Tunakushukuru, Mungu, kwa njia ya Mwanao Yesu Kristo, Bwana wetu. Kwa njia yake umetuangazia na kutuonyesha nuru isiyofifia. Mchana umekwisha, usiku unaanza. Nuru ya mchana uliyoiumba imetushibisha. Na hata sasa jioni hatukosi nuru yako. Kwa hiyo tunakusifu na kukutukuza, kwa njia ya Yesu Kristo.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi ya chanzo: shukrani ya taa katika Mapokeo ya Mitume (yanapatikana kwa Kiingereza tu)<lb />We give thee thanks, O God, because thou hast enlightened us by revealing the incorruptible light. So we, having finished the length of a day, and being come to the beginning of the night, satisfied with the light of the day that thou hast created for our satisfaction; and now, since by thy grace we lack not a light for the evening, we sanctify thee and we glorify thee. Through thine only Son our Lord Jesus Christ, through whom be to thee with him glory and might and honour with [the] Holy Spirit, now, etc.<lb />Neno kwa neno kutoka Kiingereza: Tunakushukuru, Ee Mungu, kwa sababu umetuangazia kwa kuifunua nuru isiyoharibika. Basi sisi, tukiwa tumemaliza urefu wa siku na kufika mwanzo wa usiku, tumeshiba nuru ya mchana uliyoiumba kwa ajili ya kutushibisha; na sasa, kwa kuwa kwa neema yako hatukosi nuru kwa ajili ya jioni, tunakutakasa na kukutukuza. Kwa njia ya Mwanao wa pekee Bwana wetu Yesu Kristo, ambaye kwa yeye utukufu na nguvu na heshima viwe kwako pamoja naye na Roho Mtakatifu, sasa n.k.<lb />Maelezo: Sehemu hii imehifadhiwa kwa Kiethiopia tu; hakuna maandishi ya Kigiriki wala ya Kilatini. Hapo juu ni tafsiri ya Burton Scott Easton (1934).</note></l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Kristo, nuru ya ulimwengu, akuangazie pia usiku huu.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+  <div osisID="Freitag"><title>Ijumaa – Kristo kwa ajili yetu</title>
+    <div osisID="Morgens"><title>Ijumaa asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Yesu alikufa siku ya Ijumaa. Tangu zamani Wakristo waliiheshimu siku hii kwa namna ya pekee. Leo haihesabiwi unachomfanyia Mungu. Leo inahesabiwa kile alichokufanyia yeye.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Tazama, Mwana-Kondoo wa Mungu,</l><l type="x-all">aichukuaye dhambi ya ulimwengu.</l></lg>
+      <p type="x-rubric">Isaya 53:4–6</p>
+      <lg><l type="x-leader">Alichukua ugonjwa wetu na kujitwika maumivu yetu.</l><l type="x-all">Alichomwa kwa ajili ya makosa yetu.</l><l type="x-leader">Adhabu ilikuwa juu yake, ili sisi tupate amani.</l><l type="x-all">Kwa kupigwa kwake sisi tumepona.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Somo <reference osisRef="2Cor.5.17-2Cor.5.21">2 Wakorintho 5:17–21</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Ninabeba nini bado mwenyewe, ingawa Kristo amekwisha kukibeba?</p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Barua kwa Diognetus 9)</p>
+      <p>Kipimo cha hatia yetu kilipojaa, Mungu hakutuchukia wala hakututupa. Alikuwa mvumilivu, akajitwika dhambi zetu mwenyewe. Alimtoa Mwanawe mwenyewe kuwa fidia kwa ajili yetu: Mtakatifu kwa ajili ya wenye hatia, Mwenye haki kwa ajili ya wasio haki, Asiyekufa kwa ajili ya wanaokufa. Ni nini kingine kingeweza kufunika dhambi zetu, ila haki yake?<note type="study">Maandishi asilia: Barua kwa Diognetus 9:2–3 (Kigiriki)<lb />9,2 ἐπεὶ δὲ πεπλήρωτο μὲν ἡ ἡμετέρα ἀδικία καὶ τελείως πεφανέρωτο, ὅτι ὁ μισθὸς αὐτῆς κόλασις καὶ θάνατος προσεδοκᾶτο, ἦλθε δὲ ὁ καιρός, ὃν θεὸς προέθετο λοιπὸν φανερῶσαι τὴν ἑαυτοῦ χρηστότητα καὶ δύναμιν (ὢ τῆς ὑπερβαλλούσης φιλανθρωπίας καὶ ἀγάπης τοῦ θεοῦ), οὐκ ἐμίσησεν ἡμᾶς οὐδὲ ἀπώσατο οὐδὲ ἐμνησικάκησεν, ἀλλὰ ἐμακροθύμησεν, ἠνέσχετο, ἐλεῶν αὐτὸς τὰς ἡμετέρας ἁμαρτίας ἀνεδέξατο, αὐτὸς τὸν ἴδιον υἱὸν ἀπέδοτο λύτρον ὑπὲρ ἡμῶν, τὸν ἅγιον ὑπὲρ ἀνόμων, τὸν ἄκακον ὑπὲρ τῶν κακῶν, τὸν δίκαιον ὑπὲρ τῶν ἀδίκων, τὸν ἄφθαρτον ὑπὲρ τῶν φθαρτῶν, τὸν ἀθάνατον ὑπὲρ τῶν θνητῶν. 9,3 τί γὰρ ἄλλο τὰς ἁμαρτίας ἡμῶν ἠδυνήθη καλύψαι ἢ ἐκείνου δικαιοσύνη;<lb />Neno kwa neno: 9:2 Lakini udhalimu wetu ulipokwisha kutimia na ikawa wazi kabisa kwamba adhabu na kifo vilitarajiwa kuwa mshahara wake, na ulipofika wakati ambao Mungu aliuweka kuonyesha sasa wema wake na nguvu zake (ee upendo mkuu kupita kiasi wa Mungu kwa wanadamu!), hakutuchukia, wala hakutukataa, wala hakutuwekea kinyongo, bali alivumilia na kustahimili. Kwa rehema alijitwika dhambi zetu mwenyewe, yeye mwenyewe alimtoa Mwanawe mwenyewe kuwa fidia kwa ajili yetu: Mtakatifu kwa ajili ya waasi, Asiye na hila kwa ajili ya waovu, Mwenye haki kwa ajili ya wasio haki, Asiyeharibika kwa ajili ya wanaoharibika, Asiyekufa kwa ajili ya wanaokufa. 9:3 Kwa maana ni nini kingine kingeweza kufunika dhambi zetu, ila haki yake?<lb />Kilichobadilishwa katika maandishi hapo juu: yamefupishwa; kati ya jozi tano za tofauti, tatu zimo hapo juu.</note></p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana Yesu Kristo, umechukua mahali pangu. Nakuletea hatia yangu na kuipokea haki yako. Asante.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Mshukuru Yesu kwa maneno yako mwenyewe kwa ajili ya msalaba. Omba kwa ajili ya watu wasioweza kujisamehe hatia yao.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Amani ambayo Kristo aliipata msalabani ilinde moyo wako na mawazo yako.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Ijumaa mchana</title>
+      <p type="x-rubric">Simama kidogo. Saa ya mchana giza liliingia juu ya Golgotha.</p>
+      <p type="x-phos-reading" subType="x-nt">Neno la Biblia <reference osisRef="Rom.5.8">Warumi 5:8</reference></p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Barua kwa Diognetus 9)</p>
+      <p>Ni badilishano tamu jinsi gani! Hatia ya wengi inafunikwa na mwenye haki mmoja, na haki ya Yule Mmoja inawafanya wenye dhambi wengi kuwa wenye haki.<note type="study">Maandishi asilia: Barua kwa Diognetus 9:5 (Kigiriki)<lb />ὢ τῆς γλυκείας ἀνταλλαγῆς, ὢ τῆς ἀνεξιχνιάστου δημιουργίας, ὢ τῶν ἀπροσδοκήτων εὐεργεσιῶν· ἵνα ἀνομία μὲν πολλῶν ἐν δικαίῳ ἑνὶ κρυβῇ, δικαιοσύνη δὲ ἑνὸς πολλοὺς ἀνόμους δικαιώσῃ.<lb />Neno kwa neno: Ee badilishano tamu, ee kazi isiyochunguzika, ee fadhili zisizotarajiwa: kwamba uasi wa wengi ufichwe katika mwenye haki mmoja, na haki ya mmoja iwafanye waasi wengi kuwa wenye haki.</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya.</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, sina cha kuleta ila nafsi yangu. Wewe umetoa kila kitu.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Ijumaa jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Siku inakwisha. "Imekwisha," Yesu alisema. Neno hili linaweza kusimama juu ya siku yako pia.</p>
+      <p type="x-rubric">Zaburi 51:1–2, 10</p>
+      <lg><l type="x-leader">Ee Mungu, unirehemu kwa fadhili zako.</l><l type="x-all">Uifute hatia yangu kwa wingi wa rehema zako.</l><l type="x-leader">Unioshe kabisa dhambi yangu.</l><l type="x-all">Ee Mungu, uniumbie moyo safi, ukanipe roho mpya iliyo thabiti.</l></lg>
+      <p type="x-rubric">Kutafakari kwa ukimya</p>
+      <lg><l>Ni hatia gani ninaiweka msalabani leo?</l><l>Nimsamehe nani, kwa kuwa mimi nimesamehewa?</l><l>Ninashukuru kwa ajili ya nini?</l></lg>
+      <p type="x-rubric">Faraja: Warumi 8:1</p>
+      <p>Sasa basi hakuna hukumu ya adhabu juu yao walio katika Kristo Yesu.</p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Barua kwa Diognetus 7)</p>
+      <p>Mungu hakumtuma Mwanawe ili atawale na kueneza hofu. Alimtuma kwa wema, kama mfalme amtumavyo mwanawe. Alitaka kuokoa na kushawishi, si kulazimisha. Kwa maana kulazimisha si njia ya Mungu. Alimtuma ili apende, si ili ahukumu.<note type="study">Maandishi asilia: Barua kwa Diognetus 7:3–6 (Kigiriki)<lb />7,3 ἆρά γε, ὡς ἀνθρώπων ἄν τις λογίσαιτο, ἐπὶ τυραννίδι καὶ φόβῳ καὶ καταπλήξει; 7,4 οὐ μὲν οὖν· ἀλλ’ ἐν ἐπιεικείᾳ καὶ πραΰτητι ὡς βασιλεὺς πέμπων υἱὸν βασιλέα ἔπεμψεν, ὡς θεὸν ἔπεμψεν, ὡς ἄνθρωπον πρὸς ἀνθρώπους ἔπεμψεν, ὡς σώζων ἔπεμψεν, ὡς πείθων, οὐ βιαζόμενος· βία γὰρ οὐ πρόσεστι τῷ θεῷ. 7,5 ἔπεμψεν ὡς καλῶν, οὐ διώκων· ἔπεμψεν ὡς ἀγαπῶν, οὐ κρίνων. 7,6 πέμψει γὰρ αὐτὸν κρίνοντα· καὶ τίς αὐτοῦ τὴν παρουσίαν ὑποστήσεται; …<lb />Neno kwa neno: 7:3 Je, kama mtu anavyoweza kudhani, kwa ajili ya udhalimu, hofu na vitisho? 7:4 Hasha! Bali kwa upole na unyenyekevu alimtuma, kama mfalme amtumavyo mwanawe aliye mfalme. Kama Mungu alimtuma, kama mwanadamu kwa wanadamu alimtuma, kama mwokozi alimtuma, kama mtu anayeshawishi, si kama anayelazimisha; kwa maana kulazimisha si tabia ya Mungu. 7:5 Alimtuma kama anayeita, si kama anayefuatia; alimtuma kama anayependa, si kama anayehukumu. 7:6 Kwa maana siku moja atamtuma kama hakimu; na ni nani atakayestahimili kuja kwake? …<lb />Kilichobadilishwa katika maandishi hapo juu: yamefupishwa; "kama Mungu" na "kama mwanadamu kwa wanadamu" vimeachwa. Hukumu ya 7:6 inachukuliwa na sala inayofuata.</note></p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana Yesu, utakuja tena kuhukumu. Lakini mimi ni wako, wala sihitaji kuogopa. Mikononi mwako naiweka siku hii na maisha yangu.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Neema ya Bwana wetu Yesu Kristo, na pendo la Mungu, na ushirika wa Roho Mtakatifu, ukae nasi sote.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+  <div osisID="Samstag"><title>Jumamosi – Kupumzika na kutumaini</title>
+    <div osisID="Morgens"><title>Jumamosi asubuhi</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Jumamosi iko kati ya Ijumaa Kuu na Pasaka. Yesu alilala kaburini, na hakuna mtu aliyeweza kufanya lolote. Hata wewe leo huhitaji kulazimika kufanya kitu. Tumaini halitegemei wewe.</p>
+      <p type="x-rubric">Ufunguzi</p>
+      <lg><l type="x-leader">Njooni kwangu, ninyi nyote msumbukao na wenye kulemewa na mizigo.</l><l type="x-all">Nami nitawapumzisha, asema Bwana.</l></lg>
+      <p type="x-rubric">Zaburi 16:8–11</p>
+      <lg><l type="x-leader">Nimemweka Bwana mbele yangu daima.</l><l type="x-all">Yuko upande wangu, kwa hiyo sitatikisika.</l><l type="x-leader">Hutaniacha nife.</l><l type="x-all">Unanionyesha njia ya uzima; mbele zako kuna furaha tele.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Somo <reference osisRef="John.11.25-John.11.26">Yohana 11:25–26</reference></p>
+      <p type="x-rubric">Ukimya</p>
+      <p>Yesu ananiuliza nami pia: Je, unaamini hili?</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata sala ya kufa ya Makrina, iliyoandikwa na kaka yake Gregori wa Nisa)</p>
+      <p>Bwana, umetuondolea hofu ya kifo. Mwisho wa maisha haya umeufanya mwanzo wa uzima wa kweli. Unaiacha miili yetu ipumzike kwa muda, na utaiamsha tena tarumbeta ya mwisho itakapolia. Ulichokiumba kwa udongo unakikabidhi kwa udongo. Siku moja utakirudisha na kukivika kutoharibika. Umetuweka huru kutoka laana na dhambi na kutufungulia njia ya ufufuo.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Gregori wa Nisa, Maisha ya Makrina, sala ya kufa, sehemu ya kwanza (Kigiriki)<lb />Σύ, φησίν, ἔλυσας ἡμῖν, κύριε, «τοῦ θανάτου τὸν φόβον». Σὺ ζωῆς ἀληθινῆς ἀρχὴν ἡμῖν ἐποίησας τὸ τέλος τῆς ἐνταῦθα ζωῆς. Σὺ πρὸς καιρὸν ἡμῶν ὕπνῳ διαναπαύεις τὰ σώματα καὶ πάλιν ἀφυπνίζεις «ἐν τῇ ἐσχάτῃ σάλπιγγι». Σὺ δίδως παρακαταθήκην τῇ γῇ τὴν ἡμετέραν γῆν, ἣν ταῖς σαῖς χερσὶ διεμόρφωσας, καὶ πάλιν ἀνακωμίζῃ ὃ ἔδωκας, ἀφθαρσίᾳ καὶ χάριτι μεταμορφώσας τὸ θνητὸν ἡμῶν καὶ ἄσχημον. Σὺ ἐρρύσω ἡμᾶς ἐκ τῆς κατάρας καὶ τῆς ἁμαρτίας, ἀμφότερα ὑπὲρ ἡμῶν γενόμενος. Σὺ «συνέθλασας τὰς κεφαλὰς τοῦ δράκοντος» τοῦ διὰ τοῦ χάσματος τῆς παρακοῆς τῷ λαιμῷ διαλαβόντος τὸν ἄνθρωπον. Σὺ ὡδοποίησας ἡμῖν τὴν ἀνάστασιν, συντρίψας τὰς πύλας τοῦ ᾅδου καὶ «καταργήσας τὸν τὸ κράτος ἔχοντα τοῦ θανάτου». Σὺ «ἔδωκας τοῖς φοβουμένοις σε σημείωσιν» τὸν τύπον τοῦ ἁγίου σταυροῦ εἰς καθαίρεσιν τοῦ ἀντικειμένου καὶ ἀσφάλειαν τῆς ἡμετέρας ζωῆς.<lb />Neno kwa neno: Wewe, alisema, Bwana, umetufungua kutoka "hofu ya mauti". Umeufanya mwisho wa maisha ya hapa kuwa mwanzo wa uzima wa kweli kwetu. Unaiacha miili yetu ipumzike kwa muda katika usingizi, na kuiamsha tena "wakati wa parapanda ya mwisho". Unaipa ardhi udongo wetu, ulioufinyanga kwa mikono yako, kama amana, na kurudisha tena ulichotoa, ukibadilisha kilicho cha kufa na kisicho na uzuri ndani yetu kwa kutoharibika na neema. Umetuokoa kutoka laana na dhambi, kwa kuwa wewe umekuwa vyote viwili kwa ajili yetu. Wewe "umevunja vichwa vya joka", aliyemkamata mwanadamu kwa kinywa chake kupitia shimo la uasi. Umetufungulia njia ya ufufuo kwa kuvunja malango ya kuzimu na "kumwangamiza yeye aliyekuwa na nguvu za mauti". Wewe "umewapa wakuchao ishara", sura ya msalaba mtakatifu, kwa kuangamiza adui na kwa usalama wa maisha yetu.<lb />Kilichobadilishwa katika maandishi hapo juu: joka, malango ya kuzimu na ishara ya msalaba vimeachwa. Neno "Amina" limeongezwa.</note></l></lg>
+      <p type="x-rubric">Maombi huru</p>
+      <p>Omba kwa ajili ya wanaoomboleza na wagonjwa. Mshukuru Mungu kwa tumaini ulilo nalo.</p>
+      <p type="x-phos-intercession">Maombezi</p>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Mungu wa tumaini akujaze furaha yote na amani katika kuamini.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Jumamosi mchana</title>
+      <p type="x-rubric">Keti chini. Huhitaji kwenda popote sasa.</p>
+      <p type="x-phos-reading" subType="x-nt">Neno la Biblia <reference osisRef="Heb.4.9-Heb.4.10">Waebrania 4:9–10</reference></p>
+      <p type="x-rubric">Sauti ya Kanisa la kwanza (kwa kufuata Augustino, Maungamo XIII 35)</p>
+      <p>Bwana Mungu, utupe amani, kwa maana umetupa kila kitu. Utupe amani ya pumziko, amani ya Sabato, amani isiyo na jioni.<note type="study">Maandishi asilia: Augustino, Maungamo XIII 35 (Kilatini)<lb />Domine deus, pacem da nobis — omnia enim praestitisti nobis — pacem quietis, pacem sabbati, pacem sine vespera.<lb />Neno kwa neno: Bwana, Mungu, utupe amani – kwa maana umetujalia vitu vyote –, amani ya pumziko, amani ya Sabato, amani isiyo na jioni.</note></p>
+      <p type="x-rubric">Dakika moja ya ukimya.</p>
+      <p type="x-rubric">Sala</p>
+      <p>Bwana, unifundishe kuacha.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Jumamosi jioni</title>
+      <p type="x-rubric">Kufika</p>
+      <p>Wiki imekwisha. Kesho ni siku ya ufufuo. Weka chini yaliyopita, ukaingoje asubuhi.</p>
+      <p type="x-rubric">Zaburi 4:7–8</p>
+      <lg><l type="x-leader">Umetia furaha moyoni mwangu kuliko walivyo nayo wengine mavuno yao yakiwa mengi.</l><l type="x-all">Kwa amani nitajilaza na kulala usingizi.</l><l type="x-leader">Kwa maana wewe peke yako, Bwana,</l><l type="x-all">ndiwe unayenijalia kukaa salama.</l></lg>
+      <p type="x-rubric">Kutafakari wiki kwa ukimya</p>
+      <lg><l>Ni jambo gani lilikuwa zuri kuliko yote wiki hii?</l><l>Ni nini kilikuwa kigumu?</l><l>Ni nini sitakichukua pamoja nami katika wiki mpya?</l></lg>
+      <p type="x-rubric">Faraja: Maombolezo 3:22–23</p>
+      <p>Fadhili za Bwana hazikomi, rehema zake hazina mwisho. Ni mpya kila asubuhi, na uaminifu wako ni mkuu.</p>
+      <p type="x-rubric">Kuomba pamoja na Kanisa la kwanza (kwa kufuata sala ya kufa ya Makrina, kwa kifupi)</p>
+      <p>Bwana, ulimfungulia paradiso mtu yule aliyesulubiwa kando yako akaomba rehema. Unikumbuke nami katika ufalme wako. Unisamehe nilichokosa kwa udhaifu, kwa maneno, kwa matendo na kwa mawazo. Kitu chochote kisinitenge nawe. Uyapokee maisha yangu kutoka mkononi mwako hadi mkononi mwako.</p>
+      <lg><l type="x-all">Amina.<note type="study">Maandishi asilia: Gregori wa Nisa, Maisha ya Makrina, sala ya kufa, sehemu ya pili (Kigiriki)<lb />… σύ μοι παρακατάστησον φωτεινὸν ἄγγελον τὸν χειραγωγοῦντά με πρὸς τὸν τόπον τῆς ἀναψύξεως, ὅπου «τὸ ὕδωρ τῆς ἀναπαύσεως», παρὰ τοὺς κόλπους τῶν ἁγίων πατέρων. Ὁ διακόψας τὴν φλόγα τῆς πυρίνης ῥομφαίας, καὶ ἀποδοὺς τῷ παραδείσῳ τὸν ἄνθρωπον τὸν συσταυρωθέντα σοι καὶ ὑποπεσόντα τοῖς οἰκτιρμοῖς σου, κἀμοῦ «μνήσθητι ἐν τῇ βασιλείᾳ σου», ὅτι κἀγὼ σοὶ συνεσταυρώθην, «καθηλώσασα ἐκ τοῦ φόβου σου τὰς σάρκας μου καὶ ἀπὸ τῶν κριμάτων σου φοβηθεῖσα». Μὴ διαχωρισάτω με τὸ χάσμα τὸ φοβερὸν ἀπὸ τῶν ἐκλεκτῶν σου, μηδὲ ἀντιστήτω ὁ βάσκανος τῇ ὁδῷ μου μηδὲ εὑρεθείη κατενώπιον τῶν ὀφθαλμῶν σου ἡ ἁμαρτία μου, εἴ τι σφαλεῖσα διὰ τὴν ἀσθένειαν τῆς φύσεως ἡμῶν ἐν λόγῳ ἢ ἐν ἔργῳ ἢ κατὰ διάνοιαν ἥμαρτον. Ὁ ἔχων ἐπὶ γῆς ἐξουσίαν ἀφιέναι ἁμαρτίας, «ἄνες μοι, ἵνα ἀναψύξω» καὶ εὑρεθῶ ἐνώπιόν σου «ἐν τῇ ἀπεκδύσει τοῦ σώματός» μου «μὴ ἔχουσα σπίλον ἢ ῥυτίδα» ἐν τῇ μορφῇ τῆς ψυχῆς μου, ἀλλ’ ἄμωμος καὶ ἀκηλίδωτος προσδεχθείη ἡ ψυχή μου ἐν ταῖς χερσί σου «ὡς θυμίαμα ἐνώπιόν σου».<lb />Neno kwa neno: … Uniwekee kando yangu malaika wa nuru, aniongoze kwa mkono hadi mahali pa kuburudika, ambapo kuna "maji ya utulivu", katika kifua cha mababa watakatifu. Wewe uligawanya mwali wa upanga wa moto na kumrudisha paradiso mtu aliyesulubiwa pamoja nawe na kujikabidhi kwa rehema zako: "unikumbuke" nami pia "katika ufalme wako". Kwa maana nami nimesulubiwa pamoja nawe, mimi "nimeupigilia mwili wangu kwa kukuogopa na kuziogopa hukumu zako". Shimo la kutisha lisinitenge na wateule wako. Mwenye wivu asinizuie njiani. Dhambi yangu isionekane mbele ya macho yako, ikiwa kwa udhaifu wa asili yetu nimejikwaa na kutenda dhambi kwa neno, tendo au wazo. Wewe una mamlaka duniani ya kusamehe dhambi: "Uniachilie, nipate kupumua" na nionekane mbele zako "nitakapouvua mwili wangu", "bila waa wala kunyanzi" katika sura ya roho yangu. Roho yangu ipokewe mikononi mwako bila lawama na bila doa "kama uvumba mbele zako".<lb />Kilichobadilishwa katika maandishi hapo juu: malaika, kifua cha mababa, shimo na mwenye wivu vimeachwa. "Kutoka mkononi mwako hadi mkononi mwako" ni maneno huru.</note></l></lg>
+      <p type="x-rubric">Sala ya Bwana</p>
+      <lg><l type="x-all">Baba yetu uliye mbinguni, jina lako litukuzwe.</l><l type="x-all">Ufalme wako uje.</l><l type="x-all">Mapenzi yako yatimizwe, hapa duniani kama huko mbinguni.</l><l type="x-all">Utupe leo riziki yetu.</l><l type="x-all">Utusamehe makosa yetu, kama sisi tunavyowasamehe waliotukosea.</l><l type="x-all">Usitutie katika majaribu, lakini utuokoe na yule mwovu.</l><l type="x-all">Kwa kuwa ufalme ni wako, na nguvu, na utukufu, hata milele. Amina.</l></lg>
+      <p type="x-rubric">Baraka</p>
+      <p>Bwana akupe usiku wa utulivu na akuamshe kwa siku ya ufufuo.</p>
+      <lg><l type="x-all">Amina.</l></lg>
+    </div>
+  </div>
+</div>
+</osisText>
+</osis>

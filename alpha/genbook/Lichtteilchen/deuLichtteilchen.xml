@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="Lichtteilchen" osisRefWork="Bible" xml:lang="de">
+<header><work osisWork="Lichtteilchen"><title>Lichtteilchen Liturgie</title></work></header>
+<div type="x-phos-liturgy" osisID="Woche">
+<title>Woche</title>
+<div osisID="Montag"><title>Montag</title>
+<div osisID="Morgens"><title>Montag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">Mit vielen Fragezeichen stehen wir</l><l type="x-leader">am Anfang dieser Woche.</l><l type="x-leader">Hilf uns, dich nicht aus dem Blick zu verlieren.</l><l type="x-leader">Egal, was diese Woche bringen und nehmen mag.</l><l type="x-leader">Gibt uns Weisheit, Geduld und Demut</l><l type="x-leader">auf der Suche nach den Spuren des Heiligen Geistes.</l><l type="x-leader">Damit wir unser Leben nach deinem Vorbild formen</l><l type="x-leader">und damit unser Wille dem deinem entspricht.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir danken für Gottes Schöpfung und bitten ihn um seine Unterstützung sie zu bewahren.</l><l type="x-leader">Wir beten für die Orte, die betroffen sind von Umweltkatastrophen.</l><l type="x-leader">Wir beten, dass Gott uns hilft verantwortungsbewusst und mündig zu leben.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">Wir gehen jetzt hinaus in diese Welt,</l><l type="x-leader">als Träger deiner Botschaft,</l><l type="x-leader">als Zeugen deiner Liebe.</l><l type="x-leader">Sei an unserer Seite,</l><l type="x-leader">wenn wir uns jetzt hinaus wagen.</l><l type="x-leader">Leuchte in unseren Herzen</l><l type="x-leader">und führe uns zum ewigen Leben.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Montag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">der du liebst, was du geschaffen hast.</l><l type="x-leader">Hilf uns anzunehmen, dass wir in dir und durch dich perfekt sind.</l><l type="x-leader">Hilf uns, uns immer wieder an dir zu orientieren.</l><l type="x-leader">Hilf uns, dich in denen zu suchen, die uns heute begegnen.</l><l type="x-leader">Damit wir dir dienen, in dem wir ihnen gute Kollegen, Nachbarn und Freunde sind.</l></lg>
+<lg><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für alle, die ihr Brot mit der Arbeit ihrer Hände verdienen</l><l type="x-leader">und so für andere ein gutes Leben ermöglichen.</l><l type="x-leader">Wir beten für Künstler, Handwerker, Landwirte, Chirurgen.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Leite uns als deine Hände und Füße auf dieser Erde.</l><l type="x-leader">Als diejenigen, die dein Leben leben</l><l type="x-leader">und dein Licht ausstrahlen.</l><l type="x-leader">Hilf uns das zu teilen,</l><l type="x-leader">was du uns gegeben hast.</l><l type="x-leader">Mit Freude, vollen Händen und guter Absicht.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Montag abends</title><lg><l type="x-leader">Es wird Abend und so</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<lg><l type="x-leader">Wenn wir uns jetzt diesen Tag ansehen,</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<lg><l type="x-leader">Auf der Suche nach Hoffnung für morgen,</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Herr,</l><l type="x-leader">lass den vergangenen Tag und die angebrochene Woche</l><l type="x-leader">eine gute Gelegenheit sein die zu lieben, die uns begegnen.</l><l type="x-leader">So wie du uns zuerst geliebt hast.</l><l type="x-leader">Wir danken dir und loben dich an diesem Abend.</l><l type="x-leader">Und wir legen unser Leben in deine Hände.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater im Himmel,</l><l type="x-leader">wir bitten dich darum, dass deine Nähe auf der ganzen Welt spürbar wird,</l><l type="x-leader">gerade dann, wenn wir die Tage kommen und gehen sehen</l><l type="x-leader">und dass deine Menschen gestärkt vom Glauben wissen,</l><l type="x-leader">dass du ihnen nahe bist.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Montag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist,</l><l type="x-leader">am Anfang der Dunkelheit bitten wir dich,</l><l type="x-leader">dass du uns in die Ruhe begleitest,</l><l type="x-leader">dass wir gut Schlaf finden mögen,</l><l type="x-leader">im Wissen um deine Liebe und deinen Schutz.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist.</l><l type="x-leader">Hilf uns einzuschlafen</l><l type="x-leader">Sicher im Wissen um deine Liebe</l><l type="x-leader">Beschütze unsere Herzen und Gedanken</l><l type="x-leader">Damit wir erholsamen Schlaf finden</l><l type="x-leader">Und wenn wir morgen aufwachen</l><l type="x-leader">bereit sind dir und den Menschen zu dienen,</l><l type="x-leader">denen wir begegnen.</l><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Dienstag"><title>Dienstag</title>
+<div osisID="Morgens"><title>Dienstag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">Du hast uns dazu berufen, für Gerechtigkeit einzustehen.</l><l type="x-leader">Hilf uns ein Leben zu führen, das deine Liebe abbildet</l><l type="x-leader">und deiner Sorge für die Menschen entspricht.</l><l type="x-leader">Leite unsere Wege auf deinen Spuren.</l><l type="x-leader">Öffne unsere Herzen für die, die uns brauchen.</l><l type="x-leader">Damit wir für deine gute Botschaft stehen</l><l type="x-leader">in unseren Worten und durch unsere Taten.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir beten für die Menschen, die sich um all die Vergessenen, Vernachlässigten und Verkümmerten in dieser Welt bemühen.</l><l type="x-leader">Wir beten für eine neue Generation von Prophetinnen und Propheten und Menschen, die Frieden stiften und darum, dass sie nicht durch Angst und Unterdrückung zum Schweigen gebracht werden.</l><l type="x-leader">Wir beten um Mut für die schwierigen Aufgaben, die uns in diesen turbulenten Zeiten bevorstehen.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">Du hast uns in diese Welt hinaus geschickt</l><l type="x-leader">wie Schafe unter die Wölfe.</l><l type="x-leader">Gib uns Stärke,</l><l type="x-leader">damit wir mutig im Glauben unsere Wege gehen</l><l type="x-leader">und deinem Ruf folgen</l><l type="x-leader">wohin auch immer er uns führen mag.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Dienstag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus Christus.</l><l type="x-leader">Du bist uns ein liebevoller Begleiter.</l><l type="x-leader">Lass uns auch Mitgefühl für andere empfinden</l><l type="x-leader">und dort Hilfe und Segen sein,</l><l type="x-leader">wo wir gebraucht werden.</l><l type="x-leader">Damit wir die richtigen Worte finden,</l><l type="x-leader">unsere Ohren achtsam nutzen</l><l type="x-leader">und an der richtigen Stelle anpacken.</l><l type="x-leader">Um deinetwillen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für alle, deren Leben heute ein Kampf und eine Qual ist.</l><l type="x-leader">Für die Schwachen, die Armen, die Bedürftigen, die Trauernden.</l><l type="x-leader">Für die, denen das Lernen schwerfällt und diejenigen, die mit einer physischen Beeinträchtigung lernen müssen neu zu leben.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Mitten am Tag erinnert uns die Sonne an dein Strahlen.</l><l type="x-leader">Sie macht uns noch einmal unseren Auftrag bewusst:</l><l type="x-leader">Lass uns Licht sein in dieser Welt</l><l type="x-leader">und ein Segen für die Menschen zu deiner Ehre.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Dienstag abends</title><lg><l type="x-leader">Es wird Abend und so</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<lg><l type="x-leader">Wenn wir uns jetzt diesen Tag ansehen,</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<lg><l type="x-leader">Auf der Suche nach Hoffnung für morgen,</l><l type="x-all">schauen wir auf dich, Gott.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Gott, der du die Welt geschaffen hast</l><l type="x-leader">und durch den wir das Leben haben,</l><l type="x-leader">gieße deinen Geist aus an diesem Abend und</l><l type="x-leader">gib deiner Schöpfung Frieden.</l><l type="x-leader">Lass uns diesen Tag als einen in Erinnerung behalten,</l><l type="x-leader">der unter deinem Segen stand.</l><l type="x-leader">Und wenn wir uns jetzt erholen,</l><l type="x-leader">nimm uns unsere Ängste und Sorgen.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">am Ende dieses Tages bitten wir für</l><l type="x-leader">alle, die Angst vor der Dunkelheit haben,</l><l type="x-leader">für alle, die einsam den Abend verbringen müssen,</l><l type="x-leader">für alle, die jetzt noch keinen Feierabend haben.</l><l type="x-leader">Gib Trost, Ruhe, Befreiung und Kraft.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Dienstag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist,</l><l type="x-leader">am Anfang der Dunkelheit bitten wir dich,</l><l type="x-leader">dass du uns in die Ruhe begleitest,</l><l type="x-leader">dass wir gut Schlaf finden mögen,</l><l type="x-leader">im Wissen um deine Liebe und deinen Schutz.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist.</l><l type="x-leader">Hilf uns einzuschlafen</l><l type="x-leader">Sicher im Wissen um deine Liebe</l><l type="x-leader">Beschütze unsere Herzen und Gedanken</l><l type="x-leader">Damit wir erholsamen Schlaf finden</l><l type="x-leader">Und wenn wir morgen aufwachen</l><l type="x-leader">bereit sind dir und den Menschen zu dienen,</l><l type="x-leader">denen wir begegnen.</l><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Mittwoch"><title>Mittwoch</title>
+<div osisID="Morgens"><title>Mittwoch morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">In dir finden wir Bedeutung für unser Leben.</l><l type="x-leader">In dir finden wir eine Stimme, wo uns die Sprache fehlt.</l><l type="x-leader">In dir finden wir Hoffnung für die Vergessenen</l><l type="x-leader">Hilf uns in deine Fussspuren zu treten</l><l type="x-leader">und für die Unterdrückten einzustehen,</l><l type="x-leader">für die, deren Leben ein alltäglicher Kampf ist,</l><l type="x-leader">und denen, die von der Gesellschaft ignoriert werden.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir beten für die Organisationen und Verbände, die sich für Obdach- oder Wohnungslose einsetzen.</l><l type="x-leader">Wir beten für die Organisationen und Verbände, die junge Menschen unterstützen, die kein sicheres oder behütetes Zuhause haben.</l><l type="x-leader">Wir beten für die, deren Wohnsitz kein zuhause ist.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">In dir finden wir Ruhe,</l><l type="x-leader">wenn wir jetzt unseren Tag beginnen.</l><l type="x-leader">Lass uns erwartungsvoll sein</l><l type="x-leader">und dir in den Menschen begegnen,</l><l type="x-leader">die wir heute treffen.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Mittwoch mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Heiliger Geist.</l><l type="x-leader">Deine Stärke lässt uns im Glauben wachsen</l><l type="x-leader">und Wahrheit und Gerechtigkeit bezeugen.</l><l type="x-leader">Belebe uns und fordere uns auf,</l><l type="x-leader">ein sinnvolles Leben zu führen.</l><l type="x-leader">Wir brauchen deine Energie.</l><l type="x-leader">Sei bei uns, wenn Sarkasmus, Müdigkeit und Leere uns zu schaffen machen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für alle, die sich für Gerechtigkeit und Frieden einsetzen.</l><l type="x-leader">Wir beten für Anwälte, Pfleger und Sozialarbeiter.</l><l type="x-leader">Wir beten für Visionäre und Propheten unserer Zeit, die beherzt gegen den Strom schwimmen.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Du sendest uns in die Welt,</l><l type="x-leader">ausgerüstet mit dem, was wir brauchen.</l><l type="x-leader">Denn alles was nötig ist, finden wir in dir.</l><l type="x-leader">Hilf uns deine Fußspuren im Dickicht des Lebens zu finden.</l><l type="x-leader">Damit wir auf der Suche nach dir gefunden werden</l><l type="x-leader">und beim Einsatz für einen Wandel in der Welt,</l><l type="x-leader">das Ewige und Unveränderliche in dir entdecken können.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Mittwoch abends</title><lg><l type="x-leader">Himmlischer Vater</l><l type="x-all">Höre diese Worte</l></lg>
+<lg><l type="x-leader">Liebender Sohn</l><l type="x-all">Höre diese Worte</l></lg>
+<lg><l type="x-leader">Geist des Trostes</l><l type="x-all">Höre diese Worte</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Vater im Himmel,</l><l type="x-leader">du tröstest die Einsamen, gibst den Ruhelosen Frieden und stärkst die Schwachen.</l><l type="x-leader">Durch deine Gnade und durch dein Erbarmen, sind wir in der Mitte der Arbeitswoche angelangt.</l><l type="x-leader">Lass uns nun zur Ruhe kommen in der Hoffnung auf erneuerten Trost, Stärke und Frieden.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Himmlischer Vater,</l><l type="x-leader">in der Mitte dieser Woche, schauen wir auf die vielen Möglichkeiten,</l><l type="x-leader">die sich für die Menschen der vielen Gemeinschaften eröffnen, die mit uns verbunden sind.</l><l type="x-leader">Sei bei diesen Menschen, die sich für eine bessere Welt einsetzen.</l><l type="x-leader">Damit dein Reich mehr und mehr sichtbar wird mit jedem Tag.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Mittwoch nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Guter Gott,</l><l type="x-leader">wir kommen zu dir,</l><l type="x-leader">erschöpft und ausgelaugt vom Tag.</l><l type="x-leader">Wir brauchen Erholung.</l><l type="x-leader">Sei mit uns nachsichtig</l><l type="x-leader">wenn wir versuchen dir nachzufolgen.</l><l type="x-leader">Gib uns Mut und Kraft,</l><l type="x-leader">wenn wir müde sind von dem, was auf der Welt passiert.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Himmlischer Vater.</l><l type="x-leader">Hilf uns Ruhe zu finden und das abzulegen, was uns belastet</l><l type="x-leader">Mach uns gewiss, dass du uns niemals alleine lässt</l><l type="x-leader">und ilf uns diese Gewissheit in unseren Herzen zu bewahren,</l><l type="x-leader">auch wenn wir schlafen.</l></lg>
+<lg><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Donnerstag"><title>Donnerstag</title>
+<div osisID="Morgens"><title>Donnerstag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">Sieger in verlorenen geglaubten Kämpfen</l><l type="x-leader">und Erlöser in Ewigkeit.</l><l type="x-leader">Hilf uns an diesem Tag</l><l type="x-leader">mit deinem heiligen Geist Schritt zu halten.</l><l type="x-leader">Damit wir Bedeutung und Sinn in unserem Leben finden</l><l type="x-leader">und damit wir von deiner großartigen Geschichte erzählen.</l><l type="x-leader">In deinen Worten und mit deinen Taten.</l><l type="x-leader">Damit wir ein Segen werden für die,</l><l type="x-leader">denen wir begegnen.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir beten für die, die für Veränderung in ungerechten Systemen eintreten.</l><l type="x-leader">Wir beten für die, die für Gleichberechtigung und einen fairen Umgang eintreten.</l><l type="x-leader">Wir beten für die, die sich an die Seite von Minderheiten stellen und sich für eine gerechtere Gesellschaft einsetzen.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">Wenn wir jetzt in die Welt hinaus gehen,</l><l type="x-leader">bitten wir dich:</l><l type="x-leader">Stärke uns, damit wir an deinem Reich bauen.</l><l type="x-leader">Mach uns Mut, ganz für dich und mit dir zu leben.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Donnerstag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">In deinem Namen begann das Universum.</l><l type="x-leader">In deinen Händen entstand die Schöpfung.</l><l type="x-leader">Es entstanden die unbegreiflichen Tiefen der Meere</l><l type="x-leader">und die unzähligen Sterne.</l><l type="x-leader">Das Glitzern der Meere und das Funkeln der Sterne macht uns dankbar</l><l type="x-leader">und zeigt uns deine Größe.</l></lg>
+<lg><l type="x-all">Heilig bist du, Herr</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für alle, die dazu berufen sind eine Leitungsfunktion einzunehmen.</l><l type="x-leader">Für alle Chefs, Abteilungsleiter und Direktoren.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Drei in einem und einer in drei.</l><l type="x-leader">Gott, in dessen Verantwortung wir stehen.</l><l type="x-leader">Wir freuen uns über die Einheit und Vielfalt, für die du stehst.</l><l type="x-leader">Ermögliche es uns, gebrochen und fragwürdig wie wir sind,</l><l type="x-leader">deinem Vorbild und Auftrag der Einheit zu folgen.</l><l type="x-leader">Damit unser Trotz und Widerspruch</l><l type="x-leader">vom Geschenk deiner Gnade verwandelt wird.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Donnerstag abends</title><lg><l type="x-leader">Himmlischer Vater</l><l type="x-all">Wir treten vor dich</l></lg>
+<lg><l type="x-leader">Liebender Sohn</l><l type="x-all">Wir treten vor dich</l></lg>
+<lg><l type="x-leader">Geist des Trostes</l><l type="x-all">Wir treten vor dich</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Ewiger Gott,</l><l type="x-leader">von dem und durch den und für den alle Dinge im Himmel und auf der Erde gemacht sind.</l><l type="x-leader">Sei mit deinen Menschen an diesem Abend.</l><l type="x-leader">Sei mit uns, wenn wir uns dir im Gebet nähern und erneuere uns in deinem Geist.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater im Himmel,</l><l type="x-leader">wir bitten an diesem Abend, dass die Verantwortlichen in dieser Welt ihre Entscheidungen mit Verantwortungsbewusstsein und Weisheit treffen.</l><l type="x-leader">Dass sie einen konstruktiven und hoffnungsvollen Weg einschlagen.</l><l type="x-leader">Sei denen nahe, die Macht haben und Verantwortung tragen.</l><l type="x-leader">Stärke ihre Entschlossenheit, für eine bessere Welt einzutreten.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Donnerstag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Du Ursprung der Ewigkeit,</l><l type="x-leader">wenn wir dir uns am Ende dieses Tages nähern,</l><l type="x-leader">haben wir eine große Sehnsucht nach deinem Wort.</l><l type="x-leader">Zeigt dich uns, wenn wir jetzt deine Nähe suchen.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Du Ursprung der Ewigkeit,</l><l type="x-leader">Hilf uns zur Ruhe zur finden</l><l type="x-leader">im Bewusstsein, dass du uns liebst</l><l type="x-leader">und hilf uns einzuschlafen,</l><l type="x-leader">mit dem Wissen, dass du der Größte bist.</l><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Freitag"><title>Freitag</title>
+<div osisID="Morgens"><title>Freitag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">du bist gute Botschaft,</l><l type="x-leader">du befreist Menschen,</l><l type="x-leader">du öffnest die Augen</l><l type="x-leader">und heilst.</l><l type="x-leader">Mach auch uns frei,</l><l type="x-leader">damit wir ein Leben</l><l type="x-leader">nach deinem Vorbild leben,</l><l type="x-leader">dir zur Ehre</l><l type="x-leader">und im Sinne eines Dienstes an deinem Reich.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Heute rufen wir uns besonders Gefängnisse und Jugendstrafanstalten in unser Bewusstsein.</l><l type="x-leader">Wir beten für alle Organisationen und Menschen, die sich für Gefangene und Insassen einsetzen und für diejenigen, die in Kürze ein neues Leben ohne verschlossene Türen vor sich haben.</l><l type="x-leader">Wir beten für Verantwortliche in Systemen gesetzlicher Freiheitsentziehung, vor allem dort, wo Korruption, Ideologie und Unrechtsstrukturen herrschen. Wir beten für Menschen, die in Todeszellen auf die Vollstreckung ihres Urteils warten.</l><l type="x-leader">Wir beten für die Menschen, die aufgrund ihrer politischen Einstellung, ihrer Ethnie, ihrer Sexualität oder ihrer Religion in Gefangenschaft sind.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">in Dir ist Freiheit.</l><l type="x-leader">Sei uns gnädig,</l><l type="x-leader">dass wir unsere Tage in deinem Licht leben können</l><l type="x-leader">und hilf uns heute</l><l type="x-leader">Zeuge deines Reiches zu sein</l><l type="x-leader">in allem was wir sagen und tun.</l><l type="x-leader">Wenn sich die Woche nun langsam dem Ende entgegen neigt,</l><l type="x-leader">hilf uns in dir Ruhe und Erholung zu finden.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Freitag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus Christus,</l><l type="x-leader">Sohn eines einfachen Zimmermanns.</l><l type="x-leader">Du bist vertraut mit den Höhen und Tiefen des menschlichen Lebens.</l><l type="x-leader">Du bist eins mit deiner Schöpfung und</l><l type="x-leader">vertraut mit dem, was uns Menschen ausmacht.</l><l type="x-leader">Auch wenn wir unsere Ecken und Kanten haben,</l><l type="x-leader">vergolde unsere Risse und Wunden,</l><l type="x-leader">verwandle unsere Unvollkommenheiten</l><l type="x-leader">und vollende uns in Dir.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für Familien, in welcher Form auch immer sie sich zeigen.</l><l type="x-leader">Für Eltern, Großeltern, Erziehungsbeauftragte, Paten, Schwestern und Brüder.</l><l type="x-leader">Für Mentoren und Musen, Therapeuten und Erzieher.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Wir werden ermutigt und gestärkt</l><l type="x-leader">als Teil deiner Familie.</l><l type="x-leader">Hilf uns unsere Gaben zu entfalten.</l><l type="x-leader">Lass uns als Teil deiner Gemeinschaft</l><l type="x-leader">ein Selbstvertrauen entwickeln,</l><l type="x-leader">das uns mit hochgekrempelten Ärmeln</l><l type="x-leader">wirksamer Teil unserer Gesellschaft werden lässt.</l><l type="x-leader">Lass uns bereit sein für die Arbeit und den Dienst</l><l type="x-leader">an deinem Reich.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Freitag abends</title><lg><l type="x-leader">Himmlischer Vater</l><l type="x-all">Sei nahe</l></lg>
+<lg><l type="x-leader">Liebender Sohn</l><l type="x-all">Sei nahe</l></lg>
+<lg><l type="x-leader">Geist des Trostes</l><l type="x-all">Sei nahe</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist</l><l type="x-leader">und der die Tiefen unserer Herzen kennt.</l><l type="x-leader">Durch deine Gnade und Erbarmen liebst du uns.</l><l type="x-leader">Am Ende dieser Woche legen wir alle unsere Sorgen, Nöte und Ängste vor dich.</l><l type="x-leader">Ermögliche uns, dass wir uns erholen und Ruhe finden.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater im Himmel,</l><l type="x-leader">wenn es uns gut geht und wenn wir Sorgen haben,</l><l type="x-leader">dürfen wir uns an dich und deine Werke erinnern.</l><l type="x-leader">Wir beten deshalb für die Menschen, die wir lieben.</l><l type="x-leader">Wir erkennen deine Handschrift in den vielen Situationen und Begegnungen dieser Woche.</l><l type="x-leader">Und wir wollen immer mehr auf dich und deinen Geist achten.</l><l type="x-leader">Danke für das, was wir in dieser Woche durch dich geschenkt bekommen haben.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Freitag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Du Ursprung der Ewigkeit,</l><l type="x-leader">Die Stolperfallen in unserem Leben</l><l type="x-leader">verdunkeln unsere Herzen und Gedanken.</l><l type="x-leader">Hilf uns all das abzulegen,</l><l type="x-leader">was uns behindert, frustriert und blockiert.</l><l type="x-leader">Damit wir in dir Trost finden.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Du Ursprung der Ewigkeit,</l><l type="x-leader">heile unseren wunden Herzen</l><l type="x-leader">und verschaffe unseren unruhigen Gemütern Ruhe.</l><l type="x-leader">Damit wir gut einschlafen</l><l type="x-leader">und eine erholsame Nacht verbringen können.</l><l type="x-leader">Und damit wir morgen gestärkt aufwachen,</l><l type="x-leader">um dir zu dienen</l><l type="x-leader">in allem was auf uns zukommt.</l><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Samstag"><title>Samstag</title>
+<div osisID="Morgens"><title>Samstag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">Lebendiges Wort und Wort des Lebens.</l><l type="x-leader">Du warst da, als alles entstand, der Raum und die Zeit.</l><l type="x-leader">Und du wirst da sein, wenn am Ende alles zusammen kommt.</l><l type="x-leader">Hilf uns, immer ein Auge dafür zu haben,</l><l type="x-leader">wie du uns segnest und beschenkst.</l><l type="x-leader">Gib uns Mut und Kraft für ein Leben als deine Jünger.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir denken an diejenigen, die von Menschenhandel und Sklaverei betroffen, gequält und entwürdigt werden. Wir beten für die Menschen, die gegen ihren Willen in systematischem Missbrauch ausgesetzt sind.</l><l type="x-leader">Wir beten für die Menschen, die in Arbeitszusammenhängen misshandelt werden und für die, deren Arbeitsbedingungen unsicher, illegal und unmoralisch sind. Wir rufen uns ins Bewusstsein, welche Rolle wir als Kunden, als Konsumenten dabei spielen.</l><l type="x-leader">Hilf uns ein ethisches Bewusstsein zu entwickeln, wenn wir Lebensmittel, Kleidung und Möbel kaufen. Erinnere uns daran, dass unser Konsum und wie wir unser Geld ausgeben, eine bewusste Entscheidung ist.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">verändere uns und erneuere uns.</l><l type="x-leader">Befreie uns, damit wir für dich leben können.</l><l type="x-leader">Damit wir dein Licht überbringen</l><l type="x-leader">und von deinem Reich erzählen.</l><l type="x-leader">Sende uns hinaus, um dich zu verkünden.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Samstag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Heiliger und ungezähmter Geist unserer Sehnsucht.</l><l type="x-leader">Du forderst uns heraus, unzufrieden zu sein.</l><l type="x-leader">Unzufrieden mit unserer Bequemlichkeit, mit sicheren Routinen</l><l type="x-leader">und dem Weg des geringsten Widerstands.</l><l type="x-leader">Du forderst uns auch heraus,</l><l type="x-leader">unsere Flügel auszubreiten und</l><l type="x-leader">in neue Himmelsrichtungen zu fliegen.</l><l type="x-leader">Getragen von den Winden des Glaubens.</l><l type="x-leader">Nicht umsonst kennen wir Bilder von dir als</l><l type="x-leader">geheimnisvolle himmlische Taube.</l><l type="x-leader">Wir folgen dir.</l><l type="x-leader">Zeige uns, wie wir auf dem Weg himmelwärts vorankommen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für alle, die einer Berufung nachfolgen,</l><l type="x-leader">die weit über ihre Komfortzone hinausragt.</l><l type="x-leader">Für Missionare, Gemeindegründer, für Entwicklungshelfer,</l><l type="x-leader">für Militärseelsorger, Ärzte und Missionare auf Zeit.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Du hast deine Arme geöffnet, sie wie Flügel ausgebreitet,</l><l type="x-leader">und uns und alle am Kreuz empfangen.</l><l type="x-leader">Danke, dass Du an uns glaubst.</l><l type="x-leader">So mag es uns gelingen, dass wir ein Abbild deiner Herrlichkeit auf der Welt werden.</l><l type="x-leader">Erinnere uns daran, dass wir Dir ins Gesicht sehen,</l><l type="x-leader">wenn wir einem Bruder oder einer Schwester in Not begegnen.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Samstag abends</title><lg><l type="x-leader">Gott, unser Schöpfer</l><l type="x-all">Mache uns neu</l></lg>
+<lg><l type="x-leader">Herr des Lebens</l><l type="x-all">Mache uns neu</l></lg>
+<lg><l type="x-leader">Geist des Lebens</l><l type="x-all">Mache uns neu</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Gott, der die Liebe ist</l><l type="x-leader">und der die Tiefen unserer Herzen kennt.</l><l type="x-leader">Durch deine Gnade und Erbarmen liebst du uns.</l><l type="x-leader">Am Ende dieser Woche legen wir alle unsere Sorgen, Nöte und Ängste vor dich.</l><l type="x-leader">Ermögliche uns, dass wir uns erholen und Ruhe finden.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater im Himmel,</l><l type="x-leader">am Ende dieses Tages, danken wir für all den Segen, den wir heute von dir empfangen durften.</l><l type="x-leader">Wir erinnern uns an diejenigen, die damit ringen, dich und deinen Segen in ihrem Leben wahrzunehmen.</l><l type="x-leader">Sei mit den Menschen, die sich einsam fühlen und die in diesen Tagen trauern. Tröste sie und sei ihnen nahe, damit ihre Herzen und Gedanken mit neuem Leben erfüllt werden.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Samstag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Du Ursprung der Ewigkeit,</l><l type="x-leader">Die Stolperfallen in unserem Leben</l><l type="x-leader">verdunkeln unsere Herzen und Gedanken.</l><l type="x-leader">Hilf uns all das abzulegen,</l><l type="x-leader">was uns behindert, frustriert und blockiert.</l><l type="x-leader">Damit wir in dir Trost finden.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Allmächtiger Retter,</l><l type="x-leader">wenn wir jetzt am Ende dieses hektischen Tages</l><l type="x-leader">die Augen schließen,</l><l type="x-leader">hilf uns alles abzulegen</l><l type="x-leader">und gut zu schlafen.</l><l type="x-leader">Im Wissen um deine wunderbare Liebe.</l><l type="x-all">Amen</l></lg></div>
+</div>
+<div osisID="Sonntag"><title>Sonntag</title>
+<div osisID="Morgens"><title>Sonntag morgens</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l><l type="x-leader">Um Gott zu loben</l><l type="x-all">Um Gottes Blick zu suchen</l><l type="x-leader">um unsere Tage vor ihn zu bringen</l><l type="x-all">und unser ganzes Leben</l><l type="x-leader">Vater, Sohn und Heiliger Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Jesus,</l><l type="x-leader">Wir fühlen uns wie globale Bürger.</l><l type="x-leader">Wir leben in einer Welt mit grenzenlosen Möglichkeiten</l><l type="x-leader">und gleichzeitig in einer Welt voller Gewalt und Ungerechtigkeit.</l><l type="x-leader">Wenn wir diesen Tag nun beginnen,</l><l type="x-leader">hilf uns unsere Berufung zu leben,</l><l type="x-leader">als deine Nachfolger.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-ot">Lesung aus dem Ersten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Wir beten für diese Welt. Wir beten für die Orte, die durch Krieg und Unterdrückung zerstört wurden und heute noch werden. Wir beten für die Hilfsorganisationen, für Caritas und Diakonie. Für die Organisationen, die für Gerechtigkeit einstehen.</l><l type="x-leader">Wir rufen uns ins Bewusstsein, dass die Welt eine globalisierte ist und bringen vor Gott diese Komplexität internationaler Beziehungen.</l><l type="x-leader">Und wir werden uns bewusst, welche Rolle wir als globale Bürger und Konsumenten haben.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel…</l></lg>
+<lg><l type="x-leader">Vater, Sohn und heiliger Geist,</l><l type="x-leader">sende uns hinaus, ein Leben zu führen, das dich ehrt und rühmt.</l><l type="x-leader">Hilf uns Menschen des Friedens zu sein.</l><l type="x-leader">Stärke uns, deinen Ruf zu erkennen</l><l type="x-leader">in unseren Familien,</l><l type="x-leader">in unseren Gemeinschaften,</l><l type="x-leader">an unserem Arbeitsplatz und in unseren Schulen</l><l type="x-leader">in unseren Kirchen und Gemeinden und in unserer Welt.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Mittags"><title>Sonntag mittags</title><lg><l type="x-leader">Wir kommen zusammen um Gott zu entdecken</l><l type="x-all">Gott Vater, Sohn und heiliger Geist</l></lg>
+<lg><l type="x-leader">Um uns deiner Gegenwart an diesem Tag bewusst zu werden.</l><l type="x-all">Für dich sind wir jetzt hier. Dein Geist ist uns nahe.</l></lg>
+<lg><l type="x-leader">Wir beten zu dir.</l><l type="x-all">Wir loben dich.</l></lg>
+<lg><l type="x-leader">Wir machen uns bewusst, dass du bei uns bist</l><l type="x-all">und dass wir nicht alleine sind.</l></lg>
+<lg><l type="x-leader">Vater, Sohn und Heilige Geist, sei uns nah</l><l type="x-all">wie wir uns dir nähern dürfen</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Himmlischer Vater,</l><l type="x-leader">wir ruhen uns heute aus in deiner Gegenwart.</l><l type="x-leader">Um uns für deine Bestimmung zu stärken,</l><l type="x-leader">Wir lehnen uns müde bei dir an</l><l type="x-leader">und sehnen uns nach deinem Wort,</l><l type="x-leader">wenn die Arbeit heute ruht.</l><l type="x-all">Amen</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-day">Lesung</p>
+<lg><l type="x-leader">Wir beten für die Kirche, in ihrer vielfältigen Form. Wir beten für die Gemeinden aus denen wir kommen und die Gemeinden, deren Mitglieder wir einmal waren. Wir beten für die Heiligen und Seeligen. Für die Lebenden und die Toten.</l></lg>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Wir danken dir für dein lebendiges Wort</l><l type="x-leader">durch das wir satt und gestärkt werden.</l><l type="x-leader">Befähige und ermutige uns durch alles, was uns gut tut.</l><l type="x-leader">Lehre uns auf das zu vertrauen, was wir glauben.</l><l type="x-leader">Teile deine Leidenschaft mit uns und unseren Herzen.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Abends"><title>Sonntag abends</title><lg><l type="x-leader">Himmlischer Vater</l><l type="x-all">Wir ruhen in dir</l></lg>
+<lg><l type="x-leader">Jesus Christus</l><l type="x-all">Wir ruhen in dir</l></lg>
+<lg><l type="x-leader">Heiliger Geist</l><l type="x-all">Wir ruhen in dir</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Liebender Vater,</l><l type="x-leader">für die Dinge, die uns heute Freude gemacht haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, der gesund macht,</l><l type="x-leader">für die Dinge, die uns heute Schmerz und Kummer gebracht haben</l><l type="x-all">bitten wir um Frieden und Heilung.</l></lg>
+<lg><l type="x-leader">Geist des Lebens,</l><l type="x-leader">am Ende dieses Tages</l><l type="x-all">gib uns Ruhe und Erholung.</l></lg>
+<lg><l type="x-leader">Gott,</l><l type="x-leader">Du schaffst alle Dinge und Du ziehst sie an.</l><l type="x-leader">Du hast die Zeit und den Raum geschaffen,</l><l type="x-leader">die Materie aus dem Nichts.</l><l type="x-leader">Durch Dich lebt alles und bekommt Bedeutung.</l><l type="x-leader">Wir hoffen, dass die Worte unserer Gebete,</l><l type="x-leader">auch aus dem Nichts heraus, zu Dir hinaufsteigen</l><l type="x-leader">und Dir zum Lob und Dank genügen.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Himmlischer Vater,</l><l type="x-leader">wenn wir den Vorhang dieser Woche nun zuziehen, und der Scheinwerfer auf die kommende Woche scheint, beten wir, dass du das Licht bist, das unser Leben erleuchtet.</l><l type="x-leader">Leite, stärke und ermutige deine Menschen in der kommenden Woche.</l><l type="x-leader">Damit sie zu deinem Ruhm und zu deiner Ehre leben und arbeiten.</l><l type="x-all">Amen</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Alles Lob dir, Vater, Sohn und Heiliger Geist.</l><l type="x-leader">Und wenn dieser Tag nun ein Ende findet,</l><l type="x-leader">sei uns nah.</l><l type="x-all">Amen</l></lg></div>
+<div osisID="Nachts"><title>Sonntag nachts</title><lg><l type="x-leader">Der Tag neigt sich dem Ende</l><l type="x-leader">und der Himmel verdunkelt sich.</l><l type="x-leader">Die Sonne geht am Horizont unter</l><l type="x-leader">und der Mond nimmt seinen Platz am Himmel ein.</l><l type="x-leader">Beten wir und halten vor Gott,</l><l type="x-leader">was uns am Tag begegnet ist und in der Nacht sein mag.</l></lg>
+<lg><l type="x-leader">Wunderbarer Schöpfer,</l><l type="x-leader">die Erde und die Ewigkeit erfreuen sich in Dir.</l><l type="x-leader">Die Schöpfung singt dir eine Hymne.</l><l type="x-leader">Wenn wir jetzt die Gedanken des Tages niederlegen,</l><l type="x-leader">hilf uns auf dich zu schauen.</l><l type="x-leader">Denn dir gebührt Ruhm und Ehre,</l><l type="x-leader">und in dir finden wir Ruhe und Frieden.</l><l type="x-all">Amen</l></lg>
+<lg><l type="x-leader">Als Einzelne und als Gemeinschaft halten wir Gott unser Bedauern und unsere Schwächen hin</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<lg><l type="x-leader">Ich wende mich an Christus</l><l type="x-all">Ich wende mich an Christus</l></lg>
+<lg><l type="x-leader">Wir wenden uns an Christus</l><l type="x-all">Wir wenden uns an Christus</l></lg>
+<p type="x-phos-reading" subType="x-psalm">Lesung aus dem Psalter</p>
+<p type="x-rubric">Stille</p>
+<p type="x-phos-reading" subType="x-nt">Lesung aus dem Zweiten Testament</p>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">In der Stille halten wir nun den vergangenen Tag vor Gott und danken ihm dafür.</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, für diesen Tag</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Momente, in denen wir Gnade und Schönheit begegnet sind</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr, für die Gespräche, die in unserem Leben heute Eindruck hinterlassen haben</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">Herr für die Momente, in denen wir bemerkt haben, dass du am Werk bist</l><l type="x-all">danken wir dir.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir vor Gott, was uns heute weh getan hat</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir deine Liebe nicht geteilt haben in Gedanken, Worten und Werken</l></lg>
+<lg><l type="x-all">Wir bitten um Vergebung.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir durch die Worte und Werke anderer verletzt wurden.</l></lg>
+<lg><l type="x-all">Hilf uns zu Vergeben.</l></lg>
+<lg><l type="x-leader">Herr, wir erinnern uns an die Momente, in denen wir abgelenkt waren und nicht nach dir gesucht haben.</l></lg>
+<lg><l type="x-all">Herr, zeige dich uns und hilf uns dich mitten im Lärm und Geschrei dieser Welt zu entdecken.</l></lg>
+<lg><l type="x-leader">In der Stille halten wir den morgigen Tag und all seine Möglichkeiten vor Gott</l></lg>
+<p type="x-rubric">Stille</p>
+<lg><l type="x-leader">Herr, wir bitten, dass uns dein Heiliger Geist auf dem Weg der Gerechtigkeit leite</l></lg>
+<lg><l type="x-all">Dass du uns für unseren Weg stärkst</l></lg>
+<lg><l type="x-leader">Herr, du weißt von unserem Leben, du weißt, was uns gut tut und was uns unter Druck setzt.</l></lg>
+<lg><l type="x-all">Sei uns ein guter Begleiter und gibt uns die Weisheit, deinen Willen zu erkennen und die Kraft deinem Ruf zu folgen</l></lg>
+<lg><l type="x-leader">Herr, zeige dich in den vielen Alltäglichkeiten unseres Lebens</l></lg>
+<lg><l type="x-all">Hilf uns, die vielen Gelegenheiten zu gutem Handeln zu erkennen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns vertrauensvoll inmitten aller Unsicherheit zu leben</l></lg>
+<lg><l type="x-all">Stärke uns dir nachzufolgen</l></lg>
+<lg><l type="x-leader">Herr, hilf uns nicht isoliert und anonym zu leben</l></lg>
+<lg><l type="x-all">sondern als gute Nachbarn, freundliche Kollegen und hilfsbereite Menschen.</l></lg>
+<lg><l type="x-leader">Herr, stärke die Gemeinschaften und Nachbarschaften, in denen wir leben</l></lg>
+<lg><l type="x-all">Und forme sie im Zeichen des Kreuzes deines Sohnes Jesus Christus</l></lg>
+<lg><l type="x-leader">Herr, wenn wir jetzt schlafen gehen, lass uns im Wissen um deine unendliche Liebe Ruhe finden</l></lg>
+<lg><l type="x-all">und wenn wir morgen aufwachen, lass uns bereit sein für das, was auf uns zukommt.</l></lg>
+<p type="x-phos-intercession">Fürbitten</p>
+<lg><l type="x-all">Vater unser im Himmel...</l></lg>
+<lg><l type="x-leader">Wunderbarer Schöpfer,</l><l type="x-leader">Steh uns bei, wenn wir jetzt versuchen Schlaf zu finden und zur Ruhe zu kommen.</l><l type="x-leader">Sei bei uns in der Dunkelheit der Nacht,</l><l type="x-leader">in die Dämmerung und in den Sonnenaufgang hinein</l><l type="x-leader">und darüber hinaus.</l><l type="x-all">Amen</l></lg></div>
+</div>
+</div>
+</osisText>
+</osis>

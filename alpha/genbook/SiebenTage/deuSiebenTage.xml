@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<osis xmlns="http://www.bibletechnologies.net/2003/OSIS/namespace">
+<osisText osisIDWork="SiebenTage" osisRefWork="Bible" xml:lang="de">
+<header><work osisWork="SiebenTage"><title>Sieben Tage mit der alten Kirche</title></work></header>
+
+<div type="x-phos-liturgy" osisID="Woche"><title>Woche</title>
+  <div osisID="Sonntag"><title>Sonntag – Christus ist auferstanden</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Heute ist der erste Tag. An ihm begann Gott, die Welt zu schaffen. An ihm fanden Frauen ein leeres Grab. Darum kamen die ersten Christen am Sonntag zusammen. Bevor du etwas leistest, ist schon alles vollbracht.</p>
+      <p type="x-rubric">Drei ruhige Atemzüge.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Christus ist auferstanden.</l><l type="x-all">Er ist wahrhaftig auferstanden.</l></lg>
+      <p type="x-rubric">Psalm 118,14.17.24</p>
+      <lg><l type="x-leader">Der Herr ist meine Kraft und mein Lied, er ist meine Rettung geworden.</l><l type="x-all">Ich werde nicht sterben, sondern leben und erzählen, was der Herr getan hat.</l><l type="x-leader">Dies ist der Tag, den der Herr gemacht hat.</l><l type="x-all">Wir wollen jubeln und uns an ihm freuen.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Lesung <reference osisRef="Luke.24.1-Luke.24.6">Lk 24,1–6</reference></p>
+      <p type="x-rubric">Stille</p>
+      <lg><l>Wo suche ich Leben, wo keines ist?</l><l>Was verändert sich, wenn Jesus heute lebt?</l></lg>
+      <p type="x-rubric">Zwei Minuten Stille.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach Didache 9–10)</p>
+      <lg><l type="x-leader">Wir danken dir, unser Vater, für das Leben und die Erkenntnis, die du uns durch Jesus geschenkt hast.</l><l type="x-all">Dir gehört die Ehre in Ewigkeit.</l></lg>
+      <lg><l type="x-leader">Du, Herr über alles, hast alles geschaffen. Du gibst den Menschen Speise und Trank. Uns aber hast du durch Jesus das ewige Leben geschenkt.</l><l type="x-all">Dir gehört die Ehre in Ewigkeit.</l></lg>
+      <lg><l type="x-leader">Wie das Korn auf den Hügeln verstreut war und zu einem Brot wurde, so sammle deine Gemeinde von den Enden der Erde in dein Reich.</l><l type="x-all">Dir gehört die Ehre in Ewigkeit.</l></lg>
+      <lg><l type="x-leader">Denke, Herr, an deine Gemeinde. Befreie sie von allem Bösen und vollende sie in deiner Liebe.</l><l type="x-all">Deine Gnade komme. Maranatha, komm, Herr Jesus! Amen.<note type="study">Originaltext: Didache 9,3–4 und 10,3.5–6 (griechisch)<lb/>9,3 Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ζωῆς καὶ γνώσεως, ἧς ἐγνώρισας ἡμῖν διὰ Ἰησοῦ τοῦ παιδός σου. σοὶ ἡ δόξα εἰς τοὺς αἰῶνας. 9,4 ὥσπερ ἦν τοῦτο τὸ κλάσμα διεσκορπισμένον ἐπάνω τῶν ὀρέων καὶ συναχθὲν ἐγένετο ἕν, οὕτω συναχθήτω σου ἡ ἐκκλησία ἀπὸ τῶν περάτων τῆς γῆς εἰς τὴν σὴν βασιλείαν. ὅτι σοῦ ἐστιν ἡ δόξα καὶ ἡ δύναμις διὰ Ἰησοῦ Χριστοῦ εἰς τοὺς αἰῶνας.<lb/>10,3 σύ, δέσποτα παντοκράτορ, ἔκτισας τὰ πάντα ἕνεκεν τοῦ ὀνόματός σου, τροφήν τε καὶ ποτὸν ἔδωκας τοῖς ἀνθρώποις εἰς ἀπόλαυσιν, ἵνα σοι εὐχαριστήσωσιν, ἡμῖν δὲ ἐχαρίσω πνευματικὴν τροφὴν καὶ ποτὸν καὶ ζωὴν αἰώνιον διὰ τοῦ παιδός σου. 10,5 μνήσθητι, κύριε, τῆς ἐκκλησίας σου, τοῦ ῥύσασθαι αὐτὴν ἀπὸ παντὸς πονηροῦ καὶ τελειῶσαι αὐτὴν ἐν τῇ ἀγάπῃ σου, καὶ σύναξον αὐτὴν ἀπὸ τῶν τεσσάρων ἀνέμων, τὴν ἁγιασθεῖσαν, εἰς τὴν σὴν βασιλείαν, ἣν ἡτοίμασας αὐτῇ· ὅτι σοῦ ἐστιν ἡ δύναμις καὶ ἡ δόξα εἰς τοὺς αἰῶνας. 10,6 ἐλθέτω χάρις καὶ παρελθέτω ὁ κόσμος οὗτος. Ὡσαννὰ τῷ θεῷ Δαυείδ. εἴ τις ἅγιός ἐστιν, ἐρχέσθω· εἴ τις οὐκ ἔστι, μετανοείτω· μαρὰν ἀθά· ἀμήν.<lb/>Wörtlich: 9,3 Wir danken dir, unser Vater, für das Leben und die Erkenntnis, die du uns kundgetan hast durch Jesus, deinen Knecht. Dir die Ehre in Ewigkeit. 9,4 Wie dieses gebrochene Brot zerstreut war auf den Bergen und, zusammengebracht, eins wurde, so werde deine Kirche zusammengebracht von den Enden der Erde in dein Reich. Denn dein ist die Ehre und die Kraft durch Jesus Christus in Ewigkeit. 10,3 Du, Herrscher, Allmächtiger, hast alles geschaffen um deines Namens willen. Speise und Trank hast du den Menschen zum Genuss gegeben, damit sie dir danken. Uns aber hast du geistliche Speise und geistlichen Trank geschenkt und ewiges Leben durch deinen Knecht. 10,5 Gedenke, Herr, deiner Kirche, sie zu erlösen von allem Bösen und sie zu vollenden in deiner Liebe, und führe sie zusammen von den vier Winden, die geheiligte, in dein Reich, das du ihr bereitet hast. Denn dein ist die Kraft und die Ehre in Ewigkeit. 10,6 Es komme die Gnade, und es vergehe diese Welt. Hosanna dem Gott Davids. Ist einer heilig, so komme er; ist er es nicht, so kehre er um. Maranatha. Amen.<lb/>In der Fassung oben geändert: Reihenfolge umgestellt; „geistliche Speise und Trank“ und die Einladung in 10,6 fehlen, weil sie zum Mahl gehören.</note></l></lg>
+      <p type="x-rubric">Bekenntnis (nach dem altrömischen Bekenntnis, einer Vorform des Apostolikums)</p>
+      <lg><l>Ich glaube an Gott, den Vater, den Allmächtigen,</l><l>und an Christus Jesus, seinen einzigen Sohn, unsern Herrn,</l><l>geboren vom Heiligen Geist und der Jungfrau Maria,</l><l>unter Pontius Pilatus gekreuzigt und begraben,</l><l>am dritten Tag auferstanden von den Toten,</l><l>aufgefahren in den Himmel, er sitzt zur Rechten des Vaters.</l><l>Von dort wird er kommen, zu richten die Lebenden und die Toten.</l><l>Und an den Heiligen Geist, die heilige Kirche,</l><l>die Vergebung der Sünden, die Auferstehung des Fleisches. Amen.<note type="study">Originaltext: Altrömisches Bekenntnis nach Rufin (lateinisch)<lb/>Credo in deum patrem omnipotentem; et in Christum Iesum filium eius unicum, dominum nostrum, qui natus est de Spiritu sancto et Maria virgine, qui sub Pontio Pilato crucifixus est et sepultus, tertia die resurrexit a mortuis, ascendit in caelos, sedet ad dexteram patris, unde venturus est iudicare vivos et mortuos; et in Spiritum sanctum, sanctam ecclesiam, remissionem peccatorum, carnis resurrectionem.<lb/>Wörtlich: wie oben. Manche Abdrucke lesen „ex Maria virgine“ (aus der Jungfrau Maria) statt „et“. Das „Amen“ ist ergänzt.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Danke Gott für drei Dinge aus der letzten Woche. Bitte ihn für deine Gemeinde und für alle, die heute das Evangelium weitersagen.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen (nach Hebräer 13,20–21)</p>
+      <p>Der Gott des Friedens hat unsern Herrn Jesus von den Toten heraufgeführt. Er mache uns bereit zu allem Guten und wirke in uns, was ihm gefällt.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+  </div>
+  <div osisID="Montag"><title>Montag – Gott schafft und formt</title>
+    <div osisID="Morgens"><title>Montag morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Eine neue Woche beginnt. Vielleicht wartet schon eine lange Liste. Bevor du an die Arbeit gehst, erinnere dich: Gott arbeitet schon länger. Und du selbst bist sein Werk.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Herr, öffne meine Lippen.</l><l type="x-all">Mein Mund soll dein Lob verkünden.</l></lg>
+      <p type="x-rubric">Psalm 90,14.17</p>
+      <lg><l type="x-leader">Sättige uns am Morgen mit deiner Gnade.</l><l type="x-all">Dann wollen wir jubeln und uns freuen alle unsere Tage.</l><l type="x-leader">Der Herr, unser Gott, sei uns freundlich.</l><l type="x-all">Ja, das Werk unserer Hände wollest du fördern!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Lesung <reference osisRef="Eph.2.8-Eph.2.10">Eph 2,8–10</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Was will ich heute beweisen? Was ist mir schon geschenkt?</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach den Apostolischen Konstitutionen VIII 38)</p>
+      <p>Gott, dir ist niemand gleich, und dir fehlt nichts. Du hast der Sonne den Tag gegeben, dem Mond und den Sternen die Nacht. Sieh uns freundlich an und nimm unseren Morgendank an. Durch Christus hast du uns das Leben gegeben. Schenke uns durch ihn auch das ewige Leben.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Apostolische Konstitutionen VIII 38 (griechisch)<lb/>Ὁ Θεὸς τῶν πνευμάτων καὶ πάσης σαρκός, ὁ ἀσύγκριτος καὶ ἀπροσδεής, ὁ δοὺς τὸν ἥλιον εἰς ἐξουσίαν τῆς ἡμέρας, τὴν δὲ σελήνην καὶ τὰ ἄστρα εἰς ἐξουσίαν τῆς νυκτός· αὐτὸς καὶ νῦν ἔπιδε ἐφ’ ἡμᾶς εὐμενέσιν ὀφθαλμοῖς καὶ πρόσδεξαι τὰς ἑωθινὰς ἡμῶν εὐχαριστίας καὶ ἐλέησον ἡμᾶς· οὐ γὰρ διεπετάσαμεν τὰς χεῖρας ἡμῶν πρὸς θεὸν ἀλλότριον· οὐ γὰρ ἔστιν ἐν ἡμῖν θεὸς πρόσφατος, ἀλλὰ σὺ ὁ αἰώνιος καὶ ἀτελεύτητος· ὁ τὸ εἶναι ἡμῖν διὰ Χριστοῦ παρασχόμενος καὶ τὸ εὖ εἶναι δι’ αὐτοῦ δωρησάμενος, αὐτὸς ἡμᾶς δι’ αὐτοῦ καταξίωσον καὶ τῆς αἰωνίου ζωῆς, δι’ οὗ σοὶ δόξα, τιμὴ καὶ σέβας ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb/>Wörtlich: Gott der Geister und allen Fleisches, Unvergleichlicher und Bedürfnisloser, der du die Sonne zur Herrschaft über den Tag gegeben hast, den Mond und die Sterne zur Herrschaft über die Nacht: Blicke auch jetzt auf uns mit wohlwollenden Augen, nimm unsere morgendlichen Danksagungen an und erbarme dich unser. Denn wir haben unsere Hände nicht zu einem fremden Gott ausgebreitet. Denn unter uns ist kein neuer Gott, sondern du, der Ewige und Unendliche. Du hast uns durch Christus das Sein gewährt und durch ihn das Wohlsein geschenkt; würdige uns durch ihn auch des ewigen Lebens. Durch ihn sei dir Ehre, Ruhm und Anbetung im Heiligen Geist in Ewigkeit. Amen.<lb/>In der Fassung oben geändert: gekürzt; der Satz über den fremden Gott fehlt.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Nenne Gott die Aufgaben dieses Tages. Bitte ihn für die Menschen, mit denen du arbeitest.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Geh in diesen Tag als Gottes Werk, nicht als dein eigenes. Der Herr fördere, was deine Hände tun.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Montag mittags</title>
+      <p type="x-rubric">Lege aus der Hand, was du gerade hältst.</p>
+      <p type="x-phos-reading" subType="x-psalm">Bibelwort <reference osisRef="Ps.100.3">Ps 100,3</reference></p>
+      <p type="x-rubric">Stimme der alten Kirche (nach Irenäus, Gegen die Häresien IV 39,2)</p>
+      <p>Nicht du machst Gott, Gott macht dich. Bist du sein Werk, dann warte auf die Hand deines Künstlers. Er tut alles zur rechten Zeit. Halte ihm ein weiches, formbares Herz hin.<note type="study">Originaltext: Irenäus, Gegen die Häresien IV 39,2 (lateinisch)<lb/>Non enim tu Deum facis, sed Deus te facit. Si ergo opera Dei es, manum artificis tui expecta, opportune omnia facientem: opportune autem, quantum ad te attinet, qui efficeris. Praesta autem ei cor tuum molle et tractabile, et custodi figuram, qua te figuravit artifex, habens in temetipso humorem, ne induratus amittas vestigia digitorum ejus.<lb/>Wörtlich: Denn nicht du machst Gott, sondern Gott macht dich. Wenn du also Gottes Werk bist, erwarte die Hand deines Künstlers, die alles zur rechten Zeit tut: zur rechten Zeit aber für dich, der du gemacht wirst. Halte ihm dein Herz weich und fügsam hin und bewahre die Gestalt, in der dich der Künstler gestaltet hat. Behalte die Feuchtigkeit in dir, damit du nicht verhärtest und die Spuren seiner Finger verlierst.<lb/>Hinweis: Irenäus schrieb griechisch. Das ganze Werk ist nur in alter lateinischer Übersetzung erhalten.</note></p>
+      <p type="x-rubric">Eine Minute Stille mit offenen Händen.</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, wo ich heute hart geworden bin, mach mich weich. Forme mich weiter.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Montag abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Die Arbeit ruht, auch wenn nicht alles fertig ist. Du darfst aufhören. Gott hört nicht auf, für dich zu sorgen.</p>
+      <p type="x-rubric">Psalm 121,1–4</p>
+      <lg><l type="x-leader">Ich hebe meine Augen auf zu den Bergen. Woher kommt meine Hilfe?</l><l type="x-all">Meine Hilfe kommt vom Herrn, der Himmel und Erde gemacht hat.</l><l type="x-leader">Er lässt deinen Fuß nicht gleiten, der dich behütet, schläft nicht.</l><l type="x-all">Siehe, der Hüter Israels schläft und schlummert nicht.</l></lg>
+      <p type="x-rubric">Rückblick in Stille</p>
+      <lg><l>Was ist heute gelungen? Wofür danke ich?</l><l>Was ist liegen geblieben? Ich gebe es Gott.</l><l>Wo bin ich schuldig geworden? Ich sage es ihm offen.</l></lg>
+      <p type="x-rubric">Zuspruch: 1. Johannes 1,9</p>
+      <p>Wenn wir unsere Sünden bekennen, ist Gott treu und gerecht. Er vergibt uns die Sünden und reinigt uns von allem Unrecht.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach den Apostolischen Konstitutionen VIII 37)</p>
+      <p>Gott, du hast den Tag gemacht für die Arbeit im Licht und die Nacht zur Ruhe für uns schwache Menschen. Dein ist der Tag, und dein ist die Nacht. Du hast uns durch diesen Tag geführt. Behüte uns durch Christus. Gib uns einen ruhigen Abend, eine Nacht ohne Sünde und das ewige Leben.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Apostolische Konstitutionen VIII 37 (griechisch)<lb/>Ὁ ἄναρχος Θεὸς καὶ ἀτελεύτητος, ὁ τῶν ὅλων ποιητὴς διὰ Χριστοῦ καὶ κηδεμών, πρὸ δὲ πάντων αὐτοῦ Θεὸς καὶ Πατήρ, ὁ τοῦ Πνεύματος Κύριος καὶ τῶν νοητῶν καὶ αἰσθητῶν βασιλεύς, ὁ ποιήσας ἡμέραν πρὸς ἔργα φωτὸς καὶ νύκτα εἰς ἀνάπαυσιν τῆς ἀσθενείας ἡμῶν· «Σὴ γάρ ἐστιν ἡ ἡμέρα καὶ σή ἐστιν ἡ νύξ, σὺ κατηρτίσω φαῦσιν καὶ ἥλιον». Αὐτὸς καὶ νῦν, δέσποτα φιλάνθρωπε καὶ πανάγαθε, εὐμενῶς πρόσδεξαι τὴν ἑσπερινὴν εὐχαριστίαν ἡμῶν ταύτην. Ὁ διαγαγὼν ἡμᾶς τὸ μῆκος τῆς ἡμέρας καὶ ἀγαγὼν ἐπὶ τὰς ἀρχὰς τῆς νυκτός, φύλαξον ἡμᾶς διὰ τοῦ Χριστοῦ σου· εἰρηνικὴν παράσχου τὴν ἑσπέραν καὶ τὴν νύκτα ἀναμάρτητον καὶ ἀφαντασίαστον καὶ καταξίωσον ἡμᾶς τῆς αἰωνίου ζωῆς διὰ τοῦ Χριστοῦ σου, δι’ οὗ σοι δόξα, τιμὴ καὶ κράτος ἐν ἁγίῳ Πνεύματι εἰς τοὺς αἰῶνας· ἀμήν.<lb/>Wörtlich: Gott ohne Anfang und ohne Ende, Schöpfer aller Dinge durch Christus und ihr Fürsorger, vor allem aber sein Gott und Vater, Herr des Geistes und König des Geistigen und des Sinnlichen, der du den Tag gemacht hast für Werke des Lichts und die Nacht zur Erholung unserer Schwachheit: „Denn dein ist der Tag und dein ist die Nacht, du hast Licht und Sonne bereitet.“ Nimm auch jetzt, menschenfreundlicher und ganz gütiger Herrscher, diese unsere abendliche Danksagung gnädig an. Du hast uns durch die Länge des Tages geführt und an die Anfänge der Nacht gebracht: Bewahre uns durch deinen Christus. Gewähre einen friedlichen Abend und eine Nacht ohne Sünde und ohne Trugbilder, und würdige uns des ewigen Lebens durch deinen Christus. Durch ihn sei dir Ehre, Ruhm und Macht im Heiligen Geist in Ewigkeit. Amen.<lb/>In der Fassung oben geändert: Die lange Anrede und die Bitte um Annahme des Dankes sind gekürzt.</note></l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Herr behüte dich vor allem Bösen. Er behüte dein Leben, von nun an bis in Ewigkeit.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Dienstag"><title>Dienstag – Gott sucht mich</title>
+    <div osisID="Morgens"><title>Dienstag morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Manche Tage beginnen mit Unruhe. Augustinus kannte das. Er suchte lange, bis er merkte: Gott hatte ihn längst gesucht. Du musst Gott heute Morgen nicht herbeirufen. Er ist da.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Herr, ich suche dein Angesicht.</l><l type="x-all">Verbirg dich nicht vor mir.</l></lg>
+      <p type="x-rubric">Psalm 63,2–4</p>
+      <lg><l type="x-leader">Gott, du bist mein Gott, dich suche ich.</l><l type="x-all">Meine Seele dürstet nach dir wie trockenes Land ohne Wasser.</l><l type="x-leader">Deine Güte ist besser als Leben.</l><l type="x-all">Meine Lippen sollen dich preisen.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Lesung <reference osisRef="Luke.15.3-Luke.15.7">Lk 15,3–7</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Wo suche ich Ruhe? Wo lasse ich mich finden?</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach Augustinus, Bekenntnisse I 1)</p>
+      <p>Groß bist du, Herr, und hoch zu loben. Ein Mensch will dich loben, ein kleines Stück deiner Schöpfung, der seine Sterblichkeit und seine Sünde mit sich trägt. Du selbst weckst in ihm die Freude, dich zu loben. Denn du hast uns zu dir hin geschaffen, und unruhig ist unser Herz, bis es Ruhe findet in dir.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Augustinus, Bekenntnisse I 1 (lateinisch)<lb/>Magnus es, domine, et laudabilis valde: magna virtus tua, et sapientiae tuae non est numerus. et laudare te vult homo, aliqua portio creaturae tuae, et homo circumferens mortalitatem suam, circumferens testimonium peccati sui et testimonium, quia superbis resistis: et tamen laudare te vult homo, aliqua portio creaturae tuae. tu excitas, ut laudare te delectet, quia fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te.<lb/>Wörtlich: Groß bist du, Herr, und sehr zu loben. Groß ist deine Kraft, und deine Weisheit ist ohne Zahl. Und loben will dich ein Mensch, irgendein Teil deiner Schöpfung, ein Mensch, der seine Sterblichkeit mit sich herumträgt, der das Zeugnis seiner Sünde herumträgt und das Zeugnis, dass du den Stolzen widerstehst. Und doch will dich loben ein Mensch, irgendein Teil deiner Schöpfung. Du weckst ihn, dass es ihn freut, dich zu loben. Denn du hast uns auf dich hin gemacht, und unruhig ist unser Herz, bis es ruht in dir.<lb/>In der Fassung oben geändert: gekürzt; das Zeugnis gegen die Stolzen fehlt. Das „Amen“ ist ergänzt.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Sag Gott, was dich unruhig macht. Bete für einen Menschen, der ihn noch nicht kennt.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der gute Hirte geht dir voran und geht dir nach. Bei ihm finde dein Herz Ruhe.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Dienstag mittags</title>
+      <p type="x-rubric">Atme aus. Lass die Schultern sinken.</p>
+      <p type="x-rubric">Psalm 62,6–7</p>
+      <p>Sei still vor Gott, meine Seele, von ihm kommt meine Hoffnung. Er ist mein Fels, meine Hilfe und meine Burg.</p>
+      <p type="x-rubric">Stimme der alten Kirche (nach Augustinus, Bekenntnisse X 29)</p>
+      <p>Meine ganze Hoffnung ist dein großes Erbarmen. Gib, was du forderst, und dann fordere, was du willst.<note type="study">Originaltext: Augustinus, Bekenntnisse X 29 (lateinisch)<lb/>Et tota spes mea non nisi in magna misericordia tua. da quod iubes et iube quod vis.<lb/>Wörtlich: Und meine ganze Hoffnung ruht allein auf deiner großen Barmherzigkeit. Gib, was du befiehlst, und befiehl, was du willst.</note></p>
+      <p type="x-rubric">Eine Minute Stille.</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, was du heute von mir willst, das gib mir auch.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Dienstag abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Der Tag war voller Stimmen. Jetzt wird es leiser. Eine Stimme bleibt, die dich beim Namen ruft.</p>
+      <p type="x-rubric">Psalm 139,1–3.23–24</p>
+      <lg><l type="x-leader">Herr, du erforschst mich und kennst mich.</l><l type="x-all">Ob ich sitze oder stehe, du weißt es.</l><l type="x-leader">Erforsche mich, Gott, und erkenne mein Herz.</l><l type="x-all">Sieh, ob ich auf falschem Weg bin, und leite mich auf ewigem Weg.</l></lg>
+      <p type="x-rubric">Rückblick in Stille</p>
+      <lg><l>Wo war mir Gott heute nah?</l><l>Wo bin ich an ihm vorbeigelaufen?</l><l>Was soll er mir vergeben?</l></lg>
+      <p type="x-rubric">Zuspruch: Jesaja 43,1</p>
+      <p>Fürchte dich nicht, denn ich habe dich erlöst. Ich habe dich bei deinem Namen gerufen, du bist mein.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach Augustinus, Bekenntnisse X 27)</p>
+      <p>Spät habe ich dich geliebt, du Schönheit, so alt und so neu, spät habe ich dich geliebt. Du warst in mir, und ich war draußen und suchte dich dort. Du warst bei mir, aber ich war nicht bei dir. Du hast gerufen und meine Taubheit durchbrochen. Du hast geleuchtet und meine Blindheit vertrieben. Du hast mich berührt, und ich sehne mich nach deinem Frieden.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Augustinus, Bekenntnisse X 27 (lateinisch)<lb/>Sero te amavi, pulchritudo tam antiqua et tam nova, sero te amavi! et ecce intus eras et ego foris, et ibi te quaerebam, et in ista formosa, quae fecisti, deformis inruebam. mecum eras, et tecum non eram. ea me tenebant longe a te, quae si in te non essent, non essent. vocasti et clamasti et rupisti surditatem meam: coruscasti, splenduisti et fugasti caecitatem meam: fragrasti, et duxi spiritum, et anhelo tibi, gustavi et esurio et sitio, tetigisti me, et exarsi in pacem tuam.<lb/>Wörtlich: Spät habe ich dich geliebt, Schönheit, so alt und so neu, spät habe ich dich geliebt! Und siehe, du warst drinnen und ich draußen, und dort suchte ich dich, und auf das Schöngestaltete, das du gemacht hast, stürzte ich mich Missgestalteter. Du warst bei mir, und ich war nicht bei dir. Fern von dir hielten mich die Dinge, die nicht wären, wären sie nicht in dir. Du hast gerufen und geschrien und meine Taubheit zerrissen. Du hast geblitzt, geleuchtet und meine Blindheit verjagt. Du hast geduftet, ich habe den Atem eingezogen, und nun lechze ich nach dir. Ich habe geschmeckt, und nun hungere und dürste ich. Du hast mich berührt, und ich bin entbrannt nach deinem Frieden.<lb/>In der Fassung oben geändert: Die Sätze über die schönen Dinge, den Duft und den Geschmack fehlen. Das „Amen“ ist ergänzt.</note></l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Herr hat dich gesucht und gefunden. In seinem Frieden schlafe ein.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Mittwoch"><title>Mittwoch – Beten für andere</title>
+    <div osisID="Morgens"><title>Mittwoch morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Die Mitte der Woche. Heute geht der Blick weg von dir. Eines der ältesten Gebete der Christenheit nach dem Neuen Testament ist eine lange Fürbitte aus Rom. Du reihst dich ein.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Herr, höre mein Gebet.</l><l type="x-all">Lass mein Rufen zu dir kommen.</l></lg>
+      <p type="x-rubric">Psalm 67,2–4</p>
+      <lg><l type="x-leader">Gott sei uns gnädig und segne uns.</l><l type="x-all">Er lasse sein Angesicht über uns leuchten.</l><l type="x-leader">So erkennt man auf der Erde deinen Weg und unter allen Völkern dein Heil.</l><l type="x-all">Die Völker sollen dir danken, Gott, alle Völker sollen dir danken.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Lesung <reference osisRef="1Tim.2.1-1Tim.2.6">1. Tim 2,1–6</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Wer braucht heute mein Gebet? Lass Gesichter kommen, ohne zu suchen.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem 1. Clemensbrief 59)</p>
+      <lg><l type="x-leader">Herr, du hast uns durch Jesus Christus aus der Finsternis ins Licht gerufen. Du hast die Augen unseres Herzens geöffnet, damit wir dich erkennen.</l><l type="x-all">Wir bitten dich, sei unsere Hilfe.</l></lg>
+      <lg><l type="x-leader">Rette, die in Not sind. Richte die Gefallenen auf.</l><l type="x-all">Wir bitten dich, sei unsere Hilfe.</l></lg>
+      <lg><l type="x-leader">Zeige dich denen, die bitten. Heile die Kranken. Bring zurück, die sich verirrt haben.</l><l type="x-all">Wir bitten dich, sei unsere Hilfe.</l></lg>
+      <lg><l type="x-leader">Mach die Hungrigen satt. Befreie die Gefangenen. Tröste die Mutlosen.</l><l type="x-all">Alle Völker sollen erkennen: Du allein bist Gott, und Jesus Christus ist dein Sohn. Amen.<note type="study">Originaltext: 1. Clemensbrief 59,2–4 in Auszügen (griechisch)<lb/>59,2 … διὰ τοῦ ἠγαπημένου παιδὸς αὐτοῦ Ἰησοῦ Χριστοῦ, δι’ οὗ ἐκάλεσεν ἡμᾶς ἀπὸ σκότους εἰς φῶς, ἀπὸ ἀγνωσίας εἰς ἐπίγνωσιν δόξης ὀνόματος αὐτοῦ, 59,3 … ἐλπίζειν ἐπὶ τὸ ἀρχεγόνον πάσης κτίσεως ὄνομά σου, ἀνοίξας τοὺς ὀφθαλμοὺς τῆς καρδίας ἡμῶν εἰς τὸ γινώσκειν σε …<lb/>59,4 ἀξιοῦμέν σε, δέσποτα, βοηθὸν γενέσθαι καὶ ἀντιλήπτορα ἡμῶν. τοὺς ἐν θλίψει ἡμῶν σῶσον, τοὺς ταπεινοὺς ἐλέησον, τοὺς πεπτωκότας ἔγειρον, τοῖς δεομένοις ἐπιφάνηθι, τοὺς ἀσθενεῖς ἴασαι, τοὺς πλανωμένους τοῦ λαοῦ σου ἐπίστρεψον· χόρτασον τοὺς πεινῶντας, λύτρωσαι τοὺς δεσμίους ἡμῶν, ἐξανάστησον τοὺς ἀσθενοῦντας, παρακάλεσον τοὺς ὀλιγοψυχοῦντας· γνώτωσάν σε ἅπαντα τὰ ἔθνη, ὅτι σὺ εἶ ὁ θεὸς μόνος καὶ Ἰησοῦς Χριστὸς ὁ παῖς σου καὶ ἡμεῖς λαός σου καὶ πρόβατα τῆς νομῆς σου.<lb/>Wörtlich: 59,2 … durch seinen geliebten Knecht Jesus Christus, durch den er uns berufen hat aus Finsternis ins Licht, aus Unwissenheit zur Erkenntnis der Herrlichkeit seines Namens, 59,3 … zu hoffen auf deinen Namen, den Ursprung aller Schöpfung. Du hast die Augen unseres Herzens geöffnet, dich zu erkennen … 59,4 Wir bitten dich, Herrscher, werde uns Helfer und Beistand. Die unter uns in Bedrängnis sind, rette; der Niedrigen erbarme dich; die Gefallenen richte auf; den Bittenden zeige dich; die Kranken heile; die Irrenden deines Volkes führe zurück. Sättige die Hungernden, erlöse unsere Gefangenen, richte die Schwachen auf, tröste die Kleinmütigen. Alle Völker sollen dich erkennen, dass du allein Gott bist und Jesus Christus dein Knecht und wir dein Volk und die Schafe deiner Weide.<lb/>In der Fassung oben geändert: Der wiederkehrende Ruf „sei unsere Hilfe“ ist aus dem ersten Satz von 59,4 gebildet. Das griechische Wort pais bedeutet Knecht oder Kind; oben steht „Sohn“.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Nenne drei Menschen mit Namen. Bitte für verfolgte Christen.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Gott segne dich und mache dich heute für jemanden zum Segen.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Mittwoch mittags</title>
+      <p type="x-rubric">Schau dich um. Wer ist gerade in deiner Nähe?</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelwort <reference osisRef="Gal.6.2">Gal 6,2</reference></p>
+      <p type="x-rubric">Stimme der alten Kirche (nach dem 1. Clemensbrief 59)</p>
+      <p>Helfer in der Gefahr, Retter der Hoffnungslosen, du siehst, was Menschen tun.<note type="study">Originaltext: 1. Clemensbrief 59,3 im Auszug (griechisch)<lb/>… τὸν ἐπόπτην ἀνθρωπίνων ἔργων, τὸν τῶν κινδυνευόντων βοηθόν, τὸν τῶν ἀπηλπισμένων σωτῆρα …<lb/>Wörtlich: … den, der auf die Werke der Menschen schaut, den Helfer derer in Gefahr, den Retter der Hoffnungslosen …</note></p>
+      <p type="x-rubric">Eine Minute Stille. Denke an einen Menschen, der es heute schwer hat.</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, sei bei ihm. Und wenn ich helfen kann, zeig mir wie.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Mittwoch abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Du hast heute an andere gedacht. Jetzt darfst du sie loslassen. Du bist nicht ihr Retter. Sie haben einen.</p>
+      <p type="x-rubric">Psalm 130,1–5</p>
+      <lg><l type="x-leader">Aus der Tiefe rufe ich, Herr, zu dir.</l><l type="x-all">Herr, höre meine Stimme.</l><l type="x-leader">Wenn du Sünden anrechnen willst, Herr, wer kann bestehen?</l><l type="x-all">Doch bei dir ist die Vergebung. Ich hoffe auf den Herrn und warte auf sein Wort.</l></lg>
+      <p type="x-rubric">Rückblick in Stille</p>
+      <lg><l>Wer hat mir heute gutgetan?</l><l>Wem bin ich etwas schuldig geblieben?</l><l>Mit wem brauche ich Frieden?</l></lg>
+      <p type="x-rubric">Zuspruch: Kolosser 2,14</p>
+      <p>Gott hat den Schuldschein, der gegen uns sprach, getilgt und ans Kreuz geheftet.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem 1. Clemensbrief 60)</p>
+      <p>Barmherziger Gott, vergib uns, was wir falsch gemacht und versäumt haben. Rechne uns unsere Sünden nicht an, sondern reinige uns durch deine Wahrheit. Lenke unsere Schritte, damit wir tun, was gut ist und dir gefällt. Lass dein Angesicht über uns leuchten und schütze uns mit deiner starken Hand. Gib uns und allen, die auf der Erde wohnen, Eintracht und Frieden.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: 1. Clemensbrief 60,1–4 in Auszügen (griechisch)<lb/>60,1 … ἐλεῆμον καὶ οἰκτίρμον, ἄφες ἡμῖν τὰς ἀνομίας ἡμῶν καὶ τὰς ἀδικίας καὶ τὰ παραπτώματα καὶ πλημμελείας. 60,2 μὴ λογίσῃ πᾶσαν ἁμαρτίαν δούλων σου καὶ παιδισκῶν, ἀλλὰ καθάρισον ἡμᾶς τὸν καθαρισμὸν τῆς σῆς ἀληθείας, καὶ κατεύθυνον τὰ διαβήματα ἡμῶν ἐν ὁσιότητι καρδίας πορεύεσθαι καὶ ποιεῖν τὰ καλὰ καὶ εὐάρεστα ἐνώπιόν σου καὶ ἐνώπιον τῶν ἀρχόντων ἡμῶν. 60,3 ναί, δέσποτα, ἐπίφανον τὸ πρόσωπόν σου ἐφ’ ἡμᾶς εἰς ἀγαθὰ ἐν εἰρήνῃ, εἰς τὸ σκεπασθῆναι ἡμᾶς τῇ χειρί σου τῇ κραταιᾷ καὶ ῥυσθῆναι ἀπὸ πάσης ἁμαρτίας τῷ βραχίονί σου τῷ ὑψηλῷ, καὶ ῥῦσαι ἡμᾶς ἀπὸ τῶν μισούντων ἡμᾶς ἀδίκως. 60,4 δὸς ὁμόνοιαν καὶ εἰρήνην ἡμῖν τε καὶ πᾶσιν τοῖς κατοικοῦσιν τὴν γῆν …<lb/>Wörtlich: 60,1 … Barmherziger und Mitleidiger, vergib uns unsere Gesetzlosigkeiten und Ungerechtigkeiten, Fehltritte und Verfehlungen. 60,2 Rechne keine Sünde deiner Knechte und Mägde an, sondern reinige uns mit der Reinigung deiner Wahrheit. Lenke unsere Schritte, dass wir in Heiligkeit des Herzens gehen und tun, was gut und wohlgefällig ist vor dir und vor denen, die uns regieren. 60,3 Ja, Herrscher, lass dein Angesicht über uns leuchten zum Guten in Frieden, damit wir beschirmt werden durch deine starke Hand und errettet von aller Sünde durch deinen erhobenen Arm. Und rette uns vor denen, die uns zu Unrecht hassen. 60,4 Gib Eintracht und Frieden uns und allen, die die Erde bewohnen …<lb/>In der Fassung oben geändert: Der Bezug auf die Regierenden und die Bitte um Rettung vor den Hassenden fehlen.</note></l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Herr lasse sein Angesicht leuchten über dir und über allen, für die du gebetet hast.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Donnerstag"><title>Donnerstag – Mutig glauben</title>
+    <div osisID="Morgens"><title>Donnerstag morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Polykarp war ein alter Mann, als man ihn vor Gericht stellte. Er sollte Christus absagen und blieb bei ihm. Sein letztes Gebet war ein Dank. Dein Tag wird wohl weniger verlangen. Aber du hast denselben Herrn.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Der Herr ist mein Licht und mein Heil.</l><l type="x-all">Vor wem sollte ich mich fürchten?</l></lg>
+      <p type="x-rubric">Psalm 27,1.13–14</p>
+      <lg><l type="x-leader">Der Herr ist die Kraft meines Lebens.</l><l type="x-all">Vor wem sollte mir grauen?</l><l type="x-leader">Ich glaube, dass ich die Güte des Herrn sehen werde im Land der Lebenden.</l><l type="x-all">Hoffe auf den Herrn, sei stark, dein Herz fasse Mut!</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Lesung <reference osisRef="Rom.8.31-Rom.8.39">Röm 8,31–39</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Wovor habe ich heute Angst? Was sagt Gottes Wort dazu?</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem Gebet Polykarps, Martyrium des Polykarp 14)</p>
+      <p>Herr, allmächtiger Gott, Vater deines geliebten Sohnes Jesus Christus, durch den wir dich kennen: Ich preise dich für diesen Tag und diese Stunde. Du hältst, was du versprichst, du wahrhaftiger Gott. Nimm mich heute an, mit allem, was ich bin. Für alles lobe ich dich, durch Jesus Christus, den ewigen Hohenpriester. Dir sei Ehre mit ihm und dem Heiligen Geist, jetzt und in Ewigkeit.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Martyrium des Polykarp 14 (griechisch)<lb/>14,1 … Κύριε ὁ θεὸς ὁ παντοκράτωρ, ὁ τοῦ ἀγαπητοῦ καὶ εὐλογητοῦ παιδός σου Ἰησοῦ Χριστοῦ πατήρ, δι’ οὗ τὴν περὶ σοῦ ἐπίγνωσιν εἰλήφαμεν, ὁ θεὸς ἀγγέλων καὶ δυνάμεων καὶ πάσης τῆς κτίσεως παντός τε τοῦ γένους τῶν δικαίων, οἳ ζῶσιν ἐνώπιόν σου· 14,2 εὐλογῶ σε, ὅτι ἠξίωσάς με τῆς ἡμέρας καὶ ὥρας ταύτης, τοῦ λαβεῖν με μέρος ἐν ἀριθμῷ τῶν μαρτύρων ἐν τῷ ποτηρίῳ τοῦ Χριστοῦ σου εἰς ἀνάστασιν ζωῆς αἰωνίου ψυχῆς τε καὶ σώματος ἐν ἀφθαρσίᾳ πνεύματος ἁγίου· ἐν οἷς προσδεχθείην ἐνώπιόν σου σήμερον ἐν θυσίᾳ πίονι καὶ προσδεκτῇ, καθὼς προητοίμασας καὶ προεφανέρωσας καὶ ἐπλήρωσας, ὁ ἀψευδὴς καὶ ἀληθινὸς θεός. 14,3 διὰ τοῦτο καὶ περὶ πάντων σὲ αἰνῶ, σὲ εὐλογῶ, σὲ δοξάζω διὰ τοῦ αἰωνίου καὶ ἐπουρανίου ἀρχιερέως Ἰησοῦ Χριστοῦ, ἀγαπητοῦ σου παιδός, δι’ οὗ σοὶ σὺν αὐτῷ καὶ πνεύματι ἁγίῳ δόξα καὶ νῦν καὶ εἰς τοὺς μέλλοντας αἰῶνας. ἀμήν.<lb/>Wörtlich: 14,1 Herr, Gott, Allmächtiger, Vater deines geliebten und gesegneten Knechtes Jesus Christus, durch den wir die Erkenntnis von dir empfangen haben, Gott der Engel und Mächte und der ganzen Schöpfung und des ganzen Geschlechts der Gerechten, die vor dir leben: 14,2 Ich preise dich, dass du mich dieses Tages und dieser Stunde gewürdigt hast, Anteil zu erhalten in der Zahl der Märtyrer am Kelch deines Christus, zur Auferstehung des ewigen Lebens der Seele und des Leibes in der Unvergänglichkeit des Heiligen Geistes. Unter ihnen möge ich heute vor dir angenommen werden als ein reiches und wohlgefälliges Opfer, wie du es vorbereitet und vorher offenbart und erfüllt hast, du truglos wahrhaftiger Gott. 14,3 Darum lobe ich dich auch für alles, ich preise dich, ich verherrliche dich durch den ewigen und himmlischen Hohenpriester Jesus Christus, deinen geliebten Knecht. Durch ihn sei dir mit ihm und dem Heiligen Geist Ehre jetzt und in die kommenden Zeiten. Amen.<lb/>In der Fassung oben geändert: Polykarp betet unmittelbar vor seiner Hinrichtung. Märtyrer, Kelch und Opfer fehlen oben, damit das Gebet zu einem gewöhnlichen Tag passt.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Bitte um Mut für ein bestimmtes Gespräch. Bete für Christen, die für ihren Glauben leiden.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Sei stark und mutig. Der Herr, dein Gott, ist mit dir, wohin du auch gehst.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Donnerstag mittags</title>
+      <p type="x-rubric">Stell dich aufrecht hin, beide Füße fest am Boden.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelwort <reference osisRef="1Pet.3.15">1. Petr 3,15</reference></p>
+      <p type="x-rubric">Stimme der alten Kirche (Polykarp vor Gericht, nach Martyrium des Polykarp 9)</p>
+      <p>Sechsundachtzig Jahre diene ich ihm, und er hat mir nie Unrecht getan. Wie könnte ich meinen König lästern, der mich gerettet hat?<note type="study">Originaltext: Martyrium des Polykarp 9,3 im Auszug (griechisch)<lb/>Ὀγδοήκοντα καὶ ἓξ ἔτη δουλεύω αὐτῷ, καὶ οὐδέν με ἠδίκησεν· καὶ πῶς δύναμαι βλασφημῆσαι τὸν βασιλέα μου τὸν σώσαντά με;<lb/>Wörtlich: Sechsundachtzig Jahre diene ich ihm, und er hat mir kein Unrecht getan. Und wie kann ich meinen König lästern, der mich gerettet hat?</note></p>
+      <p type="x-rubric">Eine Minute Stille. Wo war Christus dir treu?</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, du bist mir treu. Mach mich treu in dem, was jetzt kommt.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Donnerstag abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Es wird dunkel. Die ersten Christen brachten um diese Zeit ein Licht herein und dankten für Christus, das Licht, das nicht ausgeht.</p>
+      <p type="x-rubric">Wer mag, zündet eine Kerze an.</p>
+      <p type="x-rubric">Psalm 18,29.31</p>
+      <lg><l type="x-leader">Ja, Herr, du machst meine Lampe hell.</l><l type="x-all">Mein Gott erleuchtet meine Dunkelheit.</l><l type="x-leader">Gottes Weg ist vollkommen, sein Wort hält jeder Prüfung stand.</l><l type="x-all">Er ist ein Schild für alle, die bei ihm Schutz suchen.</l></lg>
+      <p type="x-rubric">Rückblick in Stille</p>
+      <lg><l>Wo war ich heute mutig?</l><l>Wo habe ich geschwiegen, obwohl ich hätte reden sollen?</l><l>Was soll Gott mir vergeben?</l></lg>
+      <p type="x-rubric">Zuspruch: 2. Timotheus 1,7</p>
+      <p>Gott hat uns nicht einen Geist der Furcht gegeben, sondern der Kraft, der Liebe und der Besonnenheit.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem Lichtdank der Traditio Apostolica)</p>
+      <p>Wir danken dir, Gott, durch deinen Sohn Jesus Christus, unsern Herrn. Durch ihn hast du uns erleuchtet und uns das Licht gezeigt, das nicht vergeht. Der Tag ist vollendet, die Nacht beginnt. Das Tageslicht, das du geschaffen hast, hat uns satt gemacht. Und auch jetzt am Abend fehlt uns dein Licht nicht. Darum loben und ehren wir dich, durch Jesus Christus.</p>
+      <lg><l type="x-all">Amen.<note type="study">Quellentext: Lichtdank der Traditio Apostolica (nur englisch verfügbar)<lb/>We give thee thanks, O God, because thou hast enlightened us by revealing the incorruptible light. So we, having finished the length of a day, and being come to the beginning of the night, satisfied with the light of the day that thou hast created for our satisfaction; and now, since by thy grace we lack not a light for the evening, we sanctify thee and we glorify thee. Through thine only Son our Lord Jesus Christ, through whom be to thee with him glory and might and honour with [the] Holy Spirit, now, etc.<lb/>Wörtlich aus dem Englischen: Wir sagen dir Dank, Gott, weil du uns erleuchtet hast, indem du das unvergängliche Licht offenbart hast. So haben wir die Länge eines Tages vollendet und sind an den Anfang der Nacht gekommen, gesättigt vom Licht des Tages, das du zu unserer Sättigung geschaffen hast. Und da uns nun durch deine Gnade ein Licht für den Abend nicht fehlt, heiligen und verherrlichen wir dich, durch deinen einzigen Sohn, unsern Herrn Jesus Christus. Durch ihn sei dir mit ihm Ehre und Macht und Ruhm mit dem Heiligen Geist, jetzt usw.<lb/>Hinweis: Dieser Abschnitt ist nur äthiopisch überliefert, ein griechischer oder lateinischer Wortlaut fehlt. Oben steht die Übersetzung von Burton Scott Easton (1934).</note></l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Christus, das Licht der Welt, leuchte dir auch in dieser Nacht.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Freitag"><title>Freitag – Christus für uns</title>
+    <div osisID="Morgens"><title>Freitag morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>An einem Freitag starb Jesus. Schon früh hielten Christen diesen Tag besonders. Heute zählt nicht, was du für Gott tust. Heute zählt, was er für dich getan hat.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Siehe, das Lamm Gottes,</l><l type="x-all">das die Sünde der Welt wegnimmt.</l></lg>
+      <p type="x-rubric">Jesaja 53,4–6</p>
+      <lg><l type="x-leader">Er trug unsere Krankheit und lud unsere Schmerzen auf sich.</l><l type="x-all">Er wurde durchbohrt für unsere Vergehen.</l><l type="x-leader">Die Strafe lag auf ihm, damit wir Frieden haben.</l><l type="x-all">Durch seine Wunden sind wir geheilt.</l></lg>
+      <p type="x-phos-reading" subType="x-nt">Lesung <reference osisRef="2Cor.5.17-2Cor.5.21">2. Kor 5,17–21</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Was trage ich noch selbst, obwohl Christus es getragen hat?</p>
+      <p type="x-rubric">Stimme der alten Kirche (nach dem Brief an Diognet 9)</p>
+      <p>Als das Maß unserer Schuld voll war, hat Gott uns nicht gehasst und nicht verstoßen. Er hatte Geduld und nahm unsere Sünden selbst auf sich. Er gab den eigenen Sohn als Lösegeld für uns: den Heiligen für die Schuldigen, den Gerechten für die Ungerechten, den Unsterblichen für die Sterblichen. Was sonst konnte unsere Sünden bedecken als seine Gerechtigkeit?<note type="study">Originaltext: Brief an Diognet 9,2–3 (griechisch)<lb/>9,2 ἐπεὶ δὲ πεπλήρωτο μὲν ἡ ἡμετέρα ἀδικία καὶ τελείως πεφανέρωτο, ὅτι ὁ μισθὸς αὐτῆς κόλασις καὶ θάνατος προσεδοκᾶτο, ἦλθε δὲ ὁ καιρός, ὃν θεὸς προέθετο λοιπὸν φανερῶσαι τὴν ἑαυτοῦ χρηστότητα καὶ δύναμιν (ὢ τῆς ὑπερβαλλούσης φιλανθρωπίας καὶ ἀγάπης τοῦ θεοῦ), οὐκ ἐμίσησεν ἡμᾶς οὐδὲ ἀπώσατο οὐδὲ ἐμνησικάκησεν, ἀλλὰ ἐμακροθύμησεν, ἠνέσχετο, ἐλεῶν αὐτὸς τὰς ἡμετέρας ἁμαρτίας ἀνεδέξατο, αὐτὸς τὸν ἴδιον υἱὸν ἀπέδοτο λύτρον ὑπὲρ ἡμῶν, τὸν ἅγιον ὑπὲρ ἀνόμων, τὸν ἄκακον ὑπὲρ τῶν κακῶν, τὸν δίκαιον ὑπὲρ τῶν ἀδίκων, τὸν ἄφθαρτον ὑπὲρ τῶν φθαρτῶν, τὸν ἀθάνατον ὑπὲρ τῶν θνητῶν. 9,3 τί γὰρ ἄλλο τὰς ἁμαρτίας ἡμῶν ἠδυνήθη καλύψαι ἢ ἐκείνου δικαιοσύνη;<lb/>Wörtlich: 9,2 Als aber unsere Ungerechtigkeit voll geworden war und ganz offenbar, dass als ihr Lohn Strafe und Tod zu erwarten waren, und als die Zeit kam, die Gott bestimmt hatte, um nun seine Güte und Macht zu zeigen (o überragende Menschenfreundlichkeit und Liebe Gottes!), da hasste er uns nicht, stieß uns nicht weg und trug das Böse nicht nach, sondern war langmütig und ertrug es. Aus Erbarmen nahm er selbst unsere Sünden auf sich, er selbst gab den eigenen Sohn als Lösegeld für uns: den Heiligen für Gesetzlose, den Arglosen für die Bösen, den Gerechten für die Ungerechten, den Unvergänglichen für die Vergänglichen, den Unsterblichen für die Sterblichen. 9,3 Denn was anderes konnte unsere Sünden bedecken als seine Gerechtigkeit?<lb/>In der Fassung oben geändert: gekürzt; von den fünf Gegensatzpaaren stehen oben drei.</note></p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr Jesus Christus, du hast meinen Platz eingenommen. Ich bringe dir meine Schuld und nehme deine Gerechtigkeit an. Danke.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Danke Jesus in eigenen Worten für das Kreuz. Bete für Menschen, die sich ihre Schuld nicht vergeben können.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Friede, den Christus am Kreuz erworben hat, bewahre dein Herz und deine Gedanken.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Freitag mittags</title>
+      <p type="x-rubric">Halte inne. Um die Mittagszeit wurde es dunkel über Golgatha.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelwort <reference osisRef="Rom.5.8">Röm 5,8</reference></p>
+      <p type="x-rubric">Stimme der alten Kirche (nach dem Brief an Diognet 9)</p>
+      <p>Welch süßer Tausch! Die Schuld vieler wird bedeckt durch einen Gerechten, und die Gerechtigkeit des Einen macht viele Sünder gerecht.<note type="study">Originaltext: Brief an Diognet 9,5 (griechisch)<lb/>ὢ τῆς γλυκείας ἀνταλλαγῆς, ὢ τῆς ἀνεξιχνιάστου δημιουργίας, ὢ τῶν ἀπροσδοκήτων εὐεργεσιῶν· ἵνα ἀνομία μὲν πολλῶν ἐν δικαίῳ ἑνὶ κρυβῇ, δικαιοσύνη δὲ ἑνὸς πολλοὺς ἀνόμους δικαιώσῃ.<lb/>Wörtlich: O süßer Tausch, o unerforschliches Schaffen, o unerwartete Wohltaten: dass die Gesetzlosigkeit vieler in einem Gerechten verborgen werde, die Gerechtigkeit eines Einzigen aber viele Gesetzlose gerecht mache.</note></p>
+      <p type="x-rubric">Eine Minute Stille.</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, ich habe nichts zu bringen als mich selbst. Du hast alles gegeben.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Freitag abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Der Tag geht zu Ende. „Es ist vollbracht“, sagte Jesus. Auch über deinem Tag darf dieses Wort stehen.</p>
+      <p type="x-rubric">Psalm 51,3–4.12</p>
+      <lg><l type="x-leader">Gott, sei mir gnädig nach deiner Güte.</l><l type="x-all">Tilge meine Schuld nach deiner großen Barmherzigkeit.</l><l type="x-leader">Wasche mich rein von meiner Sünde.</l><l type="x-all">Schaffe in mir, Gott, ein reines Herz und gib mir einen neuen, beständigen Geist.</l></lg>
+      <p type="x-rubric">Rückblick in Stille</p>
+      <lg><l>Welche Schuld lege ich heute ans Kreuz?</l><l>Wem will ich vergeben, weil mir vergeben ist?</l><l>Wofür danke ich?</l></lg>
+      <p type="x-rubric">Zuspruch: Römer 8,1</p>
+      <p>So gibt es nun keine Verurteilung mehr für die, die in Christus Jesus sind.</p>
+      <p type="x-rubric">Stimme der alten Kirche (nach dem Brief an Diognet 7)</p>
+      <p>Gott sandte seinen Sohn nicht, um zu herrschen und Angst zu verbreiten. Er sandte ihn in Güte, wie ein König seinen Sohn sendet. Er wollte retten und überzeugen, nicht zwingen. Denn Zwang ist nicht Gottes Art. Er sandte ihn, um zu lieben, nicht um zu richten.<note type="study">Originaltext: Brief an Diognet 7,3–6 (griechisch)<lb/>7,3 ἆρά γε, ὡς ἀνθρώπων ἄν τις λογίσαιτο, ἐπὶ τυραννίδι καὶ φόβῳ καὶ καταπλήξει; 7,4 οὐ μὲν οὖν· ἀλλ’ ἐν ἐπιεικείᾳ καὶ πραΰτητι ὡς βασιλεὺς πέμπων υἱὸν βασιλέα ἔπεμψεν, ὡς θεὸν ἔπεμψεν, ὡς ἄνθρωπον πρὸς ἀνθρώπους ἔπεμψεν, ὡς σώζων ἔπεμψεν, ὡς πείθων, οὐ βιαζόμενος· βία γὰρ οὐ πρόσεστι τῷ θεῷ. 7,5 ἔπεμψεν ὡς καλῶν, οὐ διώκων· ἔπεμψεν ὡς ἀγαπῶν, οὐ κρίνων. 7,6 πέμψει γὰρ αὐτὸν κρίνοντα· καὶ τίς αὐτοῦ τὴν παρουσίαν ὑποστήσεται; …<lb/>Wörtlich: 7,3 Etwa, wie ein Mensch denken könnte, zu Tyrannei, Furcht und Schrecken? 7,4 Keineswegs! Sondern in Milde und Sanftmut sandte er ihn, wie ein König seinen Sohn, einen König, sendet. Als Gott sandte er ihn, als Mensch zu Menschen sandte er ihn, als Rettender sandte er ihn, als Überzeugender, nicht als Zwingender; denn Zwang ist Gott nicht eigen. 7,5 Er sandte ihn als Rufender, nicht als Verfolgender; er sandte ihn als Liebender, nicht als Richtender. 7,6 Denn er wird ihn einst als Richtenden senden; und wer wird seine Ankunft bestehen? …<lb/>In der Fassung oben geändert: gekürzt; „als Gott“ und „als Mensch zu Menschen“ fehlen. Das Gericht aus 7,6 nimmt das folgende Gebet auf.</note></p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr Jesus, du wirst wiederkommen und richten. Doch ich gehöre dir und muss mich nicht fürchten. In deine Hände lege ich diesen Tag und mein Leben.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Die Gnade unseres Herrn Jesus Christus und die Liebe Gottes und die Gemeinschaft des Heiligen Geistes sei mit uns allen.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+  <div osisID="Samstag"><title>Samstag – Ruhen und hoffen</title>
+    <div osisID="Morgens"><title>Samstag morgens</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Der Samstag liegt zwischen Karfreitag und Ostern. Jesus lag im Grab, und niemand konnte etwas tun. Auch du darfst heute nichts tun müssen. Die Hoffnung hängt nicht an dir.</p>
+      <p type="x-rubric">Eröffnung</p>
+      <lg><l type="x-leader">Kommt her zu mir, alle, die ihr müde seid und schwer tragt.</l><l type="x-all">Ich will euch Ruhe geben, spricht der Herr.</l></lg>
+      <p type="x-rubric">Psalm 16,8–11</p>
+      <lg><l type="x-leader">Ich habe den Herrn immer vor Augen.</l><l type="x-all">Er steht mir zur Seite, darum wanke ich nicht.</l><l type="x-leader">Du überlässt mich nicht dem Tod.</l><l type="x-all">Du zeigst mir den Weg zum Leben, vor dir ist Freude in Fülle.</l></lg>
+      <p type="x-phos-reading" subType="x-gospel">Lesung <reference osisRef="John.11.25-John.11.26">Joh 11,25–26</reference></p>
+      <p type="x-rubric">Stille</p>
+      <p>Jesus fragt auch mich: Glaubst du das?</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem Sterbegebet der Makrina, aufgezeichnet von ihrem Bruder Gregor von Nyssa)</p>
+      <p>Herr, du hast uns die Angst vor dem Tod genommen. Das Ende dieses Lebens hast du zum Anfang des wahren Lebens gemacht. Du lässt unseren Leib eine Weile ruhen und weckst ihn wieder, wenn die letzte Posaune klingt. Was du aus Erde geformt hast, vertraust du der Erde an. Einmal holst du es zurück und kleidest es in Unvergänglichkeit. Du hast uns von Fluch und Sünde befreit und uns den Weg zur Auferstehung geöffnet.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Gregor von Nyssa, Leben der Makrina, Sterbegebet, erster Teil (griechisch)<lb/>Σύ, φησίν, ἔλυσας ἡμῖν, κύριε, «τοῦ θανάτου τὸν φόβον». Σὺ ζωῆς ἀληθινῆς ἀρχὴν ἡμῖν ἐποίησας τὸ τέλος τῆς ἐνταῦθα ζωῆς. Σὺ πρὸς καιρὸν ἡμῶν ὕπνῳ διαναπαύεις τὰ σώματα καὶ πάλιν ἀφυπνίζεις «ἐν τῇ ἐσχάτῃ σάλπιγγι». Σὺ δίδως παρακαταθήκην τῇ γῇ τὴν ἡμετέραν γῆν, ἣν ταῖς σαῖς χερσὶ διεμόρφωσας, καὶ πάλιν ἀνακωμίζῃ ὃ ἔδωκας, ἀφθαρσίᾳ καὶ χάριτι μεταμορφώσας τὸ θνητὸν ἡμῶν καὶ ἄσχημον. Σὺ ἐρρύσω ἡμᾶς ἐκ τῆς κατάρας καὶ τῆς ἁμαρτίας, ἀμφότερα ὑπὲρ ἡμῶν γενόμενος. Σὺ «συνέθλασας τὰς κεφαλὰς τοῦ δράκοντος» τοῦ διὰ τοῦ χάσματος τῆς παρακοῆς τῷ λαιμῷ διαλαβόντος τὸν ἄνθρωπον. Σὺ ὡδοποίησας ἡμῖν τὴν ἀνάστασιν, συντρίψας τὰς πύλας τοῦ ᾅδου καὶ «καταργήσας τὸν τὸ κράτος ἔχοντα τοῦ θανάτου». Σὺ «ἔδωκας τοῖς φοβουμένοις σε σημείωσιν» τὸν τύπον τοῦ ἁγίου σταυροῦ εἰς καθαίρεσιν τοῦ ἀντικειμένου καὶ ἀσφάλειαν τῆς ἡμετέρας ζωῆς.<lb/>Wörtlich: Du, sagte sie, hast uns, Herr, „die Furcht des Todes“ gelöst. Du hast das Ende des hiesigen Lebens für uns zum Anfang wahren Lebens gemacht. Du lässt unsere Leiber eine Zeit lang im Schlaf ruhen und weckst sie wieder auf „bei der letzten Posaune“. Du gibst der Erde unsere Erde, die du mit deinen Händen geformt hast, als anvertrautes Gut und holst wieder zurück, was du gegeben hast, und verwandelst unser Sterbliches und Unansehnliches durch Unvergänglichkeit und Gnade. Du hast uns errettet aus dem Fluch und der Sünde, indem du beides für uns geworden bist. Du „hast die Köpfe des Drachen zerschmettert“, der durch den Abgrund des Ungehorsams den Menschen mit seinem Rachen gepackt hatte. Du hast uns den Weg zur Auferstehung gebahnt, indem du die Tore der Unterwelt zerbrachst und „den zunichtemachtest, der die Macht des Todes hatte“. Du „hast denen, die dich fürchten, ein Zeichen gegeben“, die Gestalt des heiligen Kreuzes, zur Vernichtung des Widersachers und zur Sicherheit unseres Lebens.<lb/>In der Fassung oben geändert: Der Drache, die Tore der Unterwelt und das Kreuzzeichen fehlen. Das „Amen“ ist ergänzt.</note></l></lg>
+      <p type="x-rubric">Freies Gebet</p>
+      <p>Bete für Trauernde und Kranke. Danke Gott für die Hoffnung, die du hast.</p>
+      <p type="x-phos-intercession">Fürbitten</p>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Gott der Hoffnung erfülle dich mit Freude und Frieden im Glauben.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Mittags"><title>Samstag mittags</title>
+      <p type="x-rubric">Setz dich. Du musst jetzt nirgendwo hin.</p>
+      <p type="x-phos-reading" subType="x-nt">Bibelwort <reference osisRef="Heb.4.9-Heb.4.10">Hebr 4,9–10</reference></p>
+      <p type="x-rubric">Stimme der alten Kirche (nach Augustinus, Bekenntnisse XIII 35)</p>
+      <p>Herr und Gott, gib uns Frieden, denn alles hast du uns gegeben. Gib uns den Frieden der Ruhe, den Frieden des Sabbats, den Frieden ohne Abend.<note type="study">Originaltext: Augustinus, Bekenntnisse XIII 35 (lateinisch)<lb/>Domine deus, pacem da nobis — omnia enim praestitisti nobis — pacem quietis, pacem sabbati, pacem sine vespera.<lb/>Wörtlich: Herr, Gott, gib uns Frieden – denn alles hast du uns gewährt –, den Frieden der Ruhe, den Frieden des Sabbats, den Frieden ohne Abend.</note></p>
+      <p type="x-rubric">Eine Minute Stille.</p>
+      <p type="x-rubric">Gebet</p>
+      <p>Herr, lehre mich aufzuhören.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+    <div osisID="Abends"><title>Samstag abends</title>
+      <p type="x-rubric">Ankommen</p>
+      <p>Die Woche ist zu Ende. Morgen ist der Tag der Auferstehung. Lege ab, was war, und warte auf den Morgen.</p>
+      <p type="x-rubric">Psalm 4,8–9</p>
+      <lg><l type="x-leader">Du legst mir größere Freude ins Herz, als andere sie haben bei reicher Ernte.</l><l type="x-all">In Frieden will ich mich hinlegen und schlafen.</l><l type="x-leader">Denn du allein, Herr,</l><l type="x-all">lässt mich sicher wohnen.</l></lg>
+      <p type="x-rubric">Rückblick auf die Woche in Stille</p>
+      <lg><l>Was war das Schönste in dieser Woche?</l><l>Was war schwer?</l><l>Was nehme ich nicht mit in die neue Woche?</l></lg>
+      <p type="x-rubric">Zuspruch: Klagelieder 3,22–23</p>
+      <p>Die Güte des Herrn ist nicht zu Ende, sein Erbarmen hört nicht auf. Es ist jeden Morgen neu, und deine Treue ist groß.</p>
+      <p type="x-rubric">Mit der alten Kirche beten (nach dem Sterbegebet der Makrina, gekürzt)</p>
+      <p>Herr, du hast dem Mann, der neben dir gekreuzigt wurde und um Erbarmen bat, das Paradies geöffnet. Denke auch an mich in deinem Reich. Vergib mir, was ich aus Schwachheit gesündigt habe, in Worten, Taten und Gedanken. Nichts soll mich von dir trennen. Nimm mein Leben an aus deiner Hand in deine Hand.</p>
+      <lg><l type="x-all">Amen.<note type="study">Originaltext: Gregor von Nyssa, Leben der Makrina, Sterbegebet, zweiter Teil (griechisch)<lb/>… σύ μοι παρακατάστησον φωτεινὸν ἄγγελον τὸν χειραγωγοῦντά με πρὸς τὸν τόπον τῆς ἀναψύξεως, ὅπου «τὸ ὕδωρ τῆς ἀναπαύσεως», παρὰ τοὺς κόλπους τῶν ἁγίων πατέρων. Ὁ διακόψας τὴν φλόγα τῆς πυρίνης ῥομφαίας, καὶ ἀποδοὺς τῷ παραδείσῳ τὸν ἄνθρωπον τὸν συσταυρωθέντα σοι καὶ ὑποπεσόντα τοῖς οἰκτιρμοῖς σου, κἀμοῦ «μνήσθητι ἐν τῇ βασιλείᾳ σου», ὅτι κἀγὼ σοὶ συνεσταυρώθην, «καθηλώσασα ἐκ τοῦ φόβου σου τὰς σάρκας μου καὶ ἀπὸ τῶν κριμάτων σου φοβηθεῖσα». Μὴ διαχωρισάτω με τὸ χάσμα τὸ φοβερὸν ἀπὸ τῶν ἐκλεκτῶν σου, μηδὲ ἀντιστήτω ὁ βάσκανος τῇ ὁδῷ μου μηδὲ εὑρεθείη κατενώπιον τῶν ὀφθαλμῶν σου ἡ ἁμαρτία μου, εἴ τι σφαλεῖσα διὰ τὴν ἀσθένειαν τῆς φύσεως ἡμῶν ἐν λόγῳ ἢ ἐν ἔργῳ ἢ κατὰ διάνοιαν ἥμαρτον. Ὁ ἔχων ἐπὶ γῆς ἐξουσίαν ἀφιέναι ἁμαρτίας, «ἄνες μοι, ἵνα ἀναψύξω» καὶ εὑρεθῶ ἐνώπιόν σου «ἐν τῇ ἀπεκδύσει τοῦ σώματός» μου «μὴ ἔχουσα σπίλον ἢ ῥυτίδα» ἐν τῇ μορφῇ τῆς ψυχῆς μου, ἀλλ’ ἄμωμος καὶ ἀκηλίδωτος προσδεχθείη ἡ ψυχή μου ἐν ταῖς χερσί σου «ὡς θυμίαμα ἐνώπιόν σου».<lb/>Wörtlich: … Stelle du mir einen lichten Engel zur Seite, der mich an der Hand zum Ort der Erquickung führt, wo „das Wasser der Ruhe“ ist, beim Schoß der heiligen Väter. Du hast die Flamme des feurigen Schwertes zerteilt und dem Paradies den Menschen zurückgegeben, der mit dir gekreuzigt wurde und sich deinem Erbarmen unterwarf: „Gedenke“ auch meiner „in deinem Reich“. Denn auch ich bin mit dir gekreuzigt, ich „habe aus Furcht vor dir mein Fleisch angenagelt und mich vor deinen Gerichten gefürchtet“. Der furchtbare Abgrund trenne mich nicht von deinen Erwählten. Der Neider trete mir nicht in den Weg. Meine Sünde werde nicht vor deinen Augen gefunden, wenn ich durch die Schwachheit unserer Natur gestrauchelt bin und in Wort, Tat oder Gedanken gesündigt habe. Du hast auf Erden Vollmacht, Sünden zu vergeben: „Vergib mir, damit ich aufatme“ und vor dir gefunden werde „beim Ablegen meines Leibes“, „ohne Flecken oder Falte“ an der Gestalt meiner Seele. Untadelig und makellos werde meine Seele in deinen Händen aufgenommen „wie Räucherwerk vor dir“.<lb/>In der Fassung oben geändert: Der Engel, der Schoß der Väter, der Abgrund und der Neider fehlen. „Aus deiner Hand in deine Hand“ ist frei formuliert.</note></l></lg>
+      <p type="x-rubric">Vaterunser</p>
+      <lg><l type="x-all">Vater unser im Himmel, geheiligt werde dein Name.</l><l type="x-all">Dein Reich komme.</l><l type="x-all">Dein Wille geschehe, wie im Himmel, so auf Erden.</l><l type="x-all">Unser tägliches Brot gib uns heute.</l><l type="x-all">Und vergib uns unsere Schuld, wie auch wir vergeben unsern Schuldigern.</l><l type="x-all">Und führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen.</l><l type="x-all">Denn dein ist das Reich und die Kraft und die Herrlichkeit in Ewigkeit. Amen.</l></lg>
+      <p type="x-rubric">Segen</p>
+      <p>Der Herr schenke dir eine ruhige Nacht und wecke dich zum Tag der Auferstehung.</p>
+      <lg><l type="x-all">Amen.</l></lg>
+    </div>
+  </div>
+</div>
+</osisText>
+</osis>
